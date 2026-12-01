@@ -2024,6 +2024,7 @@ import {
     FaFlask,
     FaPlus,
     FaMinus,
+    FaSearchPlus,
 } from "react-icons/fa";
 import { useCart, BULK_KG_OPTIONS, MAX_PACK_KG, MAX_QTY } from "@/context/CartContext";
 import { useAuth, apiRequest } from "@/context/AuthContext";
@@ -2583,17 +2584,158 @@ function BulkQtyStepper({ value, onChange }) {
     );
 }
 
+const ZOOM_SCALE = 2.5;
+
+// Shows the WHOLE image (no crop, no stretch, no padding). Any leftover space is filled with a blurred copy of it.
+function FitImage({ src, alt, sizes, priority = false, blur = "blur-2xl" }) {
+    const remote = isRemote(src);
+    return (
+        <>
+            <Image
+                src={src}
+                alt=""
+                aria-hidden="true"
+                fill
+                sizes="120px"
+                unoptimized={remote}
+                draggable={false}
+                className={`object-cover scale-110 opacity-70 ${blur}`}
+            />
+            <Image
+                src={src}
+                alt={alt}
+                fill
+                priority={priority}
+                sizes={sizes}
+                unoptimized={remote}
+                draggable={false}
+                className="object-contain"
+            />
+        </>
+    );
+}
+
+// Gallery: fixed 3:4 main card (independent of the right column), thumbnails that scroll inside it, click-to-zoom.
+function ProductGallery({ images, title }) {
+    const [activeImage, setActiveImage] = useState(0);
+    const [isHovered, setIsHovered] = useState(false);
+    const [zoomed, setZoomed] = useState(false);
+    const stageRef = useRef(null);
+    const layerRef = useRef(null);
+
+    // Autoplay: paused while hovering or zoomed
+    useEffect(() => {
+        if (images.length <= 1 || isHovered || zoomed) return;
+        const id = setInterval(() => setActiveImage((p) => (p + 1) % images.length), 3500);
+        return () => clearInterval(id);
+    }, [images.length, isHovered, zoomed]);
+
+    // Zoom origin follows the pointer (written to the DOM directly: no re-render on mouse move)
+    const moveOrigin = (e) => {
+        const stage = stageRef.current;
+        const layer = layerRef.current;
+        if (!stage || !layer) return;
+        const r = stage.getBoundingClientRect();
+        const x = Math.min(100, Math.max(0, ((e.clientX - r.left) / r.width) * 100));
+        const y = Math.min(100, Math.max(0, ((e.clientY - r.top) / r.height) * 100));
+        layer.style.transformOrigin = `${x}% ${y}%`;
+    };
+
+    const handleClick = (e) => {
+        if (!zoomed) moveOrigin(e);
+        setZoomed((z) => !z);
+    };
+
+    const handleKeyDown = (e) => {
+        if (e.key !== "Enter" && e.key !== " ") return;
+        e.preventDefault();
+        if (!zoomed && layerRef.current) layerRef.current.style.transformOrigin = "50% 50%";
+        setZoomed((z) => !z);
+    };
+
+    return (
+        <div
+            className="flex flex-col-reverse sm:flex-row sm:items-start gap-3 sm:gap-4 min-w-0"
+            onMouseEnter={() => setIsHovered(true)}
+            onMouseLeave={() => setIsHovered(false)}
+        >
+            {/* Thumbnails: height always equals the main image (absolute inner box), scrolls when there are many */}
+            {images.length > 1 && (
+                <div className="min-w-0 sm:relative sm:w-24 sm:shrink-0 sm:self-stretch">
+                    <div className="hide-scrollbar flex flex-row gap-3 overflow-x-auto sm:absolute sm:inset-0 sm:flex-col sm:overflow-x-hidden sm:overflow-y-auto">
+                        {images.map((img, i) => (
+                            <button
+                                key={i}
+                                type="button"
+                                onClick={() => { setActiveImage(i); setZoomed(false); }}
+                                aria-label={`Show image ${i + 1}`}
+                                aria-pressed={activeImage === i}
+                                className="relative shrink-0 w-16 h-16 sm:w-24 sm:h-24 overflow-hidden rounded-xl bg-[#faf6f0] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-forest"
+                            >
+                                <FitImage src={img} alt={`${title} view ${i + 1}`} sizes="96px" blur="blur-md" />
+                                {activeImage === i && (
+                                    <span className="pointer-events-none absolute inset-0 rounded-xl ring-2 ring-inset ring-forest" />
+                                )}
+                            </button>
+                        ))}
+                    </div>
+                </div>
+            )}
+
+            {/* Main image: fixed 3:4 card, click to zoom */}
+            <div
+                ref={stageRef}
+                role="button"
+                tabIndex={0}
+                aria-label={zoomed ? "Zoom out" : "Zoom in"}
+                onClick={handleClick}
+                onKeyDown={handleKeyDown}
+                onPointerMove={(e) => zoomed && moveOrigin(e)}
+                onPointerLeave={(e) => e.pointerType === "mouse" && setZoomed(false)}
+                className={`relative w-full sm:w-auto sm:flex-1 min-w-0 aspect-square lg:aspect-[10/11] overflow-hidden rounded-2xl bg-[#faf6f0] select-none focus-visible:outline-2 focus-visible:outline-forest ${zoomed ? "cursor-zoom-out touch-none" : "cursor-zoom-in"}`}
+            >
+                <div
+                    ref={layerRef}
+                    className="absolute inset-0 transition-transform duration-200 ease-out will-change-transform"
+                    style={{ transform: zoomed ? `scale(${ZOOM_SCALE})` : "scale(1)" }}
+                >
+                    {images.map((img, i) => (
+                        <div
+                            key={i}
+                            className={`absolute inset-0 transition-opacity duration-700 ease-in-out ${activeImage === i ? "opacity-100" : "opacity-0"}`}
+                        >
+                            <FitImage
+                                src={img}
+                                alt={title}
+                                priority={i === 0}
+                                sizes="(min-width: 1024px) 560px, 100vw"
+                            />
+                        </div>
+                    ))}
+                </div>
+
+                {!zoomed && (
+                    <span className="pointer-events-none absolute bottom-3 right-3 z-10 flex items-center gap-1.5 rounded-full bg-white/90 px-3 py-1.5 text-[11px] font-semibold text-gray-700 shadow-sm">
+                        <FaSearchPlus size={11} />
+                        Click to zoom
+                    </span>
+                )}
+            </div>
+        </div>
+    );
+}
+
 function ProductDetailView({ catalogProduct }) {
     const slug = catalogProduct.slug;
     const product = buildProductContent(catalogProduct);
 
     const [logoFailed, setLogoFailed] = useState(false);
-    const [activeImage, setActiveImage] = useState(0);
-    const [isPaused, setIsPaused] = useState(false);
+    // const [activeImage, setActiveImage] = useState(0);
+    // const [isPaused, setIsPaused] = useState(false);
     const [activeTab, setActiveTab] = useState("description");
     const [openFaq, setOpenFaq] = useState(0);
     const [isDragging, setIsDragging] = useState(false);
-    const intervalRef = useRef(null);
+    // const intervalRef = useRef(null);
     const tabsRef = useRef(null);
     const reviewsRef = useRef(null);
     const faqRef = useRef(null);
@@ -2686,15 +2828,16 @@ function ProductDetailView({ catalogProduct }) {
         (reviews.length > 0 ? reviews.reduce((sum, r) => sum + r.rating, 0) / reviews.length : 0);
 
     // Image gallery autoplay
-    useEffect(() => {
-        if (images.length <= 1 || isPaused) return;
-        intervalRef.current = setInterval(() => {
-            setActiveImage((prev) => (prev + 1) % images.length);
-        }, 3500);
-        return () => clearInterval(intervalRef.current);
-    }, [images.length, isPaused]);
+    // useEffect(() => {
+    //     if (images.length <= 1 || isPaused) return;
+    //     intervalRef.current = setInterval(() => {
+    //         setActiveImage((prev) => (prev + 1) % images.length);
+    //     }, 3500);
+    //     return () => clearInterval(intervalRef.current);
+    // }, [images.length, isPaused]);
 
     // Specifications: show a soft fade at the bottom while there is more to scroll
+
     const updateSpecFade = () => {
         const el = specRef.current;
         if (!el) return;
@@ -3047,10 +3190,11 @@ function ProductDetailView({ catalogProduct }) {
 
             {/* ===================== PRODUCT DETAIL SECTION ===================== */}
             <section className="max-w-7xl mx-auto px-4 sm:px-6 py-6 sm:py-12">
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-16 gap-y-5 items-start">
+                {/* <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-16 gap-y-5 items-start"> */}
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-16 gap-y-8 items-start">
 
                     {/* Product gallery */}
-                    <div
+                    {/* <div
                         className="flex flex-col-reverse sm:flex-row gap-3 sm:gap-4 min-w-0 lg:min-h-0 lg:self-stretch lg:[contain:size]"
                         onMouseEnter={() => setIsPaused(true)}
                         onMouseLeave={() => setIsPaused(false)}
@@ -3091,196 +3235,204 @@ function ProductDetailView({ catalogProduct }) {
                                 />
                             ))}
                         </div>
+                    </div> */}
+
+                    {/* Gallery: independent of the right column's height, sticky on desktop */}
+                    <div className="min-w-0 lg:sticky lg:top-24">
+                        <ProductGallery images={images} title={product.title} />
                     </div>
 
-                    {/* Title, rating, description and highlights */}
-                    <div className="min-w-0">
-                        <div className="flex flex-col min-w-0">
-                            {product.category && (
-                                <span className="text-forest text-xs font-bold tracking-widest uppercase mb-2 sm:mb-3">
-                                    {product.category}
-                                </span>
-                            )}
-
-                            <h1 className="font-poppins text-xl sm:text-2xl lg:text-[26px] font-semibold text-gray-900 leading-snug mb-3 break-words">
-                                {product.title}
-                            </h1>
-
-                            {totalReviews > 0 && (
-                                <button
-                                    type="button"
-                                    onClick={scrollToReviews}
-                                    className="flex flex-wrap items-center gap-x-2 gap-y-1 mb-4 w-fit cursor-pointer"
-                                >
-                                    <StarRating rating={Math.round(avgRating)} size={14} />
-                                    <span className="text-sm text-gray-600">
-                                        <span className="font-bold text-gray-900">{avgRating.toFixed(1)}</span> ({totalReviews}{" "}
-                                        {totalReviews === 1 ? "review" : "reviews"})
+                    {/* Right column: info + bulk order together */}
+                    <div className="min-w-0 flex flex-col gap-8">
+                        {/* Title, rating, description and highlights */}
+                        <div className="min-w-0">
+                            <div className="flex flex-col min-w-0">
+                                {product.category && (
+                                    <span className="text-forest text-xs font-bold tracking-widest uppercase mb-2 sm:mb-3">
+                                        {product.category}
                                     </span>
-                                </button>
-                            )}
+                                )}
 
-                            {/* Short description: 4 lines + "Read more" -> Description tab */}
-                            {product.shortDescription && (
-                                <div className="mb-5">
-                                    <p
-                                        ref={descRef}
-                                        className="text-gray-600 text-sm sm:text-[15px] leading-relaxed line-clamp-3 break-words"
+                                <h1 className="font-poppins text-xl sm:text-2xl lg:text-[26px] font-semibold text-gray-900 leading-snug mb-3 break-words">
+                                    {product.title}
+                                </h1>
+
+                                {totalReviews > 0 && (
+                                    <button
+                                        type="button"
+                                        onClick={scrollToReviews}
+                                        className="flex flex-wrap items-center gap-x-2 gap-y-1 mb-4 w-fit cursor-pointer"
                                     >
-                                        {product.shortDescription}
-                                    </p>
-                                    {descClamped && (
-                                        <button
-                                            type="button"
-                                            onClick={handleReadMore}
-                                            className="mt-2 text-sm font-bold text-forest hover:underline underline-offset-2 cursor-pointer"
+                                        <StarRating rating={Math.round(avgRating)} size={14} />
+                                        <span className="text-sm text-gray-600">
+                                            <span className="font-bold text-gray-900">{avgRating.toFixed(1)}</span> ({totalReviews}{" "}
+                                            {totalReviews === 1 ? "review" : "reviews"})
+                                        </span>
+                                    </button>
+                                )}
+
+                                {/* Short description: 4 lines + "Read more" -> Description tab */}
+                                {product.shortDescription && (
+                                    <div className="mb-5">
+                                        <p
+                                            ref={descRef}
+                                            className="text-gray-600 text-sm sm:text-[15px] leading-relaxed line-clamp-3 break-words"
                                         >
-                                            Read more
-                                        </button>
-                                    )}
-                                </div>
-                            )}
+                                            {product.shortDescription}
+                                        </p>
+                                        {descClamped && (
+                                            <button
+                                                type="button"
+                                                onClick={handleReadMore}
+                                                className="mt-2 text-sm font-bold text-forest hover:underline underline-offset-2 cursor-pointer"
+                                            >
+                                                Read more
+                                            </button>
+                                        )}
+                                    </div>
+                                )}
 
-                            {/* Highlights: short points, each with its own icon */}
-                            <ul className="space-y-2.5 list-none m-0 p-0">
-                                {product.highlights.map((h) => {
-                                    const Icon = h.icon;
-                                    return (
-                                        <li key={h.text} className="flex items-center gap-3 text-sm text-gray-700">
-                                            <Icon className="text-forest shrink-0" size={14} />
-                                            <span className="break-words min-w-0">{h.text}</span>
-                                        </li>
-                                    );
-                                })}
-                            </ul>
-                        </div>
-
-                        {/* Product facts and FSSAI licence */}
-                        <div className="mt-5">
-                            {keyFacts.length > 0 && (
-                                <div className="grid grid-cols-2 gap-x-3 sm:gap-x-4 gap-y-3">
-                                    {keyFacts.map((fact) => {
-                                        const Icon = fact.icon;
+                                {/* Highlights: short points, each with its own icon */}
+                                <ul className="space-y-2.5 list-none m-0 p-0">
+                                    {product.highlights.map((h) => {
+                                        const Icon = h.icon;
                                         return (
-                                            <div key={fact.label} className="flex items-center gap-2.5 sm:gap-3 min-w-0">
-                                                <span className="w-8 h-8 rounded-full bg-[#eaf3ec] flex items-center justify-center shrink-0">
-                                                    <Icon className="text-forest" size={17} />
-                                                </span>
-                                                <div className="min-w-0">
-                                                    <p className="text-[11px] font-bold uppercase tracking-wide text-gray-400 mb-0.5 truncate">
-                                                        {fact.label}
-                                                    </p>
-                                                    <p className="text-[13px] sm:text-sm font-semibold text-gray-900 leading-snug break-words">
-                                                        {fact.value}
-                                                    </p>
-                                                </div>
-                                            </div>
+                                            <li key={h.text} className="flex items-center gap-3 text-sm text-gray-700">
+                                                <Icon className="text-forest shrink-0" size={14} />
+                                                <span className="break-words min-w-0">{h.text}</span>
+                                            </li>
                                         );
                                     })}
+                                </ul>
+                            </div>
+
+                            {/* Product facts and FSSAI licence */}
+                            <div className="mt-5">
+                                {keyFacts.length > 0 && (
+                                    <div className="grid grid-cols-2 gap-x-3 sm:gap-x-4 gap-y-3">
+                                        {keyFacts.map((fact) => {
+                                            const Icon = fact.icon;
+                                            return (
+                                                <div key={fact.label} className="flex items-center gap-2.5 sm:gap-3 min-w-0">
+                                                    <span className="w-8 h-8 rounded-full bg-[#eaf3ec] flex items-center justify-center shrink-0">
+                                                        <Icon className="text-forest" size={17} />
+                                                    </span>
+                                                    <div className="min-w-0">
+                                                        <p className="text-[11px] font-bold uppercase tracking-wide text-gray-400 mb-0.5 truncate">
+                                                            {fact.label}
+                                                        </p>
+                                                        <p className="text-[13px] sm:text-sm font-semibold text-gray-900 leading-snug break-words">
+                                                            {fact.value}
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            );
+                                        })}
+                                    </div>
+                                )}
+
+                                <div className="mt-3 flex items-center gap-3 border-t border-sage/25 pt-3">
+                                    {!logoFailed && <Image
+                                        src={FSSAI_LOGO}
+                                        onError={() => setLogoFailed(true)}
+                                        alt="FSSAI"
+                                        width={56}
+                                        height={56}
+                                        className="w-11 h-auto object-contain shrink-0"
+                                    />}
+                                    <div className="min-w-0">
+                                        <p className="text-sm font-semibold text-gray-900">FSSAI licence held by Drymato</p>
+                                        <p className="text-xs text-gray-500 mt-0.5 break-all">Licence number: {FSSAI_NUMBER}</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        {/* Bulk order */}
+                        <div className="min-w-0 lg:col-start-2">
+                            <div className="mb-5">
+                                <p className="text-[11px] font-bold uppercase tracking-wide text-gray-400 mb-0.5">Price</p>
+                                <p className="text-lg font-bold text-brick leading-tight">{PRICE_LABEL}</p>
+                                <p className="text-xs text-gray-500 mt-1">Our team shares a quote after you place your order.</p>
+                            </div>
+
+                            <div className="grid grid-cols-2 gap-3 sm:gap-4">
+                                <div className="min-w-0">
+                                    <p className="text-[11px] font-bold uppercase tracking-wide text-gray-400 mb-1.5">Bulk pack size</p>
+                                    <div className="relative">
+                                        <select
+                                            value={bulkChoice}
+                                            onChange={(e) => setBulkChoice(e.target.value)}
+                                            aria-label="Bulk pack size in kg"
+                                            className="appearance-none w-full h-11 pl-4 pr-9 rounded-lg border border-gray-200 bg-white text-sm font-semibold text-gray-900 focus:outline-none focus:ring-2 focus:ring-forest/20 cursor-pointer"
+                                        >
+                                            {BULK_KG_OPTIONS.map((n) => (
+                                                <option key={n} value={n}>{n} kg</option>
+                                            ))}
+                                            <option value="custom">Custom</option>
+                                        </select>
+                                        <FaChevronDown size={10} className="absolute right-3.5 top-1/2 -translate-y-1/2 text-forest pointer-events-none" />
+                                    </div>
+                                </div>
+
+                                <div className="min-w-0">
+                                    <p className="text-[11px] font-bold uppercase tracking-wide text-gray-400 mb-1.5">Quantity</p>
+                                    <BulkQtyStepper value={qty} onChange={setQty} />
+                                </div>
+                            </div>
+
+                            {isCustomBulk && (
+                                <div className="relative mt-3">
+                                    <input
+                                        type="text"
+                                        inputMode="numeric"
+                                        value={customKg}
+                                        onChange={(e) => setCustomKg(e.target.value.replace(/\D/g, "").slice(0, 3))}
+                                        placeholder="Enter pack size in kg"
+                                        aria-label="Custom pack size in kg"
+                                        className="w-full h-11 pl-4 pr-10 rounded-lg border border-gray-200 bg-white text-sm font-semibold text-gray-900 placeholder:font-normal placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-forest/20"
+                                    />
+                                    <span className="absolute right-4 top-1/2 -translate-y-1/2 text-xs font-semibold text-gray-400">kg</span>
                                 </div>
                             )}
 
-                            <div className="mt-3 flex items-center gap-3 border-t border-sage/25 pt-3">
-                                {!logoFailed && <Image
-                                    src={FSSAI_LOGO}
-                                    onError={() => setLogoFailed(true)}
-                                    alt="FSSAI"
-                                    width={56}
-                                    height={56}
-                                    className="w-11 h-auto object-contain shrink-0"
-                                />}
-                                <div className="min-w-0">
-                                    <p className="text-sm font-semibold text-gray-900">FSSAI licence held by Drymato</p>
-                                    <p className="text-xs text-gray-500 mt-0.5 break-all">Licence number: {FSSAI_NUMBER}</p>
-                                </div>
+                            <p className="mt-3 text-xs text-gray-500 min-h-[16px]">
+                                {packValid ? (
+                                    <>
+                                        Total: <span className="font-bold text-gray-900">{totalKg.toLocaleString("en-IN")} kg</span>
+                                        {qty > 1 && ` (${qty} × ${packKg} kg)`}
+                                    </>
+                                ) : isCustomBulk && customKg ? (
+                                    <span className="text-red-600">Enter a pack size between 1 and {MAX_PACK_KG} kg.</span>
+                                ) : null}
+                            </p>
+
+                            <div className="flex flex-col sm:flex-row items-stretch gap-2.5 mt-5">
+                                <button
+                                    type="button"
+                                    onClick={handleAddToCart}
+                                    disabled={!canBuy}
+                                    className="flex-1 text-xs font-bold tracking-wide uppercase py-3 sm:py-2.5 px-5 rounded-full border-2 border-brick text-brick hover:bg-brick hover:text-white transition-all duration-300 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+                                >
+                                    Add to Bulk Cart
+                                </button>
+
+                                <button
+                                    type="button"
+                                    onClick={handleCheckout}
+                                    disabled={!canBuy}
+                                    className="group relative overflow-hidden flex-1 bg-forest border-2 border-forest text-white py-3 sm:py-2.5 pl-5 pr-1.5 rounded-full text-xs font-bold tracking-wide uppercase flex items-center justify-center gap-2.5 transition-all duration-300 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+                                >
+                                    <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[125%] aspect-square rounded-t-[50%] bg-white translate-y-full transition-transform duration-[750ms] ease-in-out z-0 group-hover:translate-y-[12%]" />
+                                    <span className="relative z-10 transition-colors duration-300 group-hover:text-forest">
+                                        Proceed to Checkout
+                                    </span>
+                                    <span className="relative z-10 w-6 h-6 bg-white text-forest rounded-full flex items-center justify-center shadow-sm transform group-hover:translate-x-1 group-hover:bg-forest group-hover:text-white transition-all duration-300 shrink-0">
+                                        <FaArrowRight size={11} />
+                                    </span>
+                                </button>
                             </div>
-                        </div>
-
-                    </div>
-
-                    {/* Bulk order */}
-                    <div className="min-w-0 lg:col-start-2">
-                        <div className="mb-5">
-                            <p className="text-[11px] font-bold uppercase tracking-wide text-gray-400 mb-0.5">Price</p>
-                            <p className="text-lg font-bold text-brick leading-tight">{PRICE_LABEL}</p>
-                            <p className="text-xs text-gray-500 mt-1">Our team shares a quote after you place your order.</p>
-                        </div>
-
-                        <div className="grid grid-cols-2 gap-3 sm:gap-4">
-                            <div className="min-w-0">
-                                <p className="text-[11px] font-bold uppercase tracking-wide text-gray-400 mb-1.5">Bulk pack size</p>
-                                <div className="relative">
-                                    <select
-                                        value={bulkChoice}
-                                        onChange={(e) => setBulkChoice(e.target.value)}
-                                        aria-label="Bulk pack size in kg"
-                                        className="appearance-none w-full h-11 pl-4 pr-9 rounded-lg border border-gray-200 bg-white text-sm font-semibold text-gray-900 focus:outline-none focus:ring-2 focus:ring-forest/20 cursor-pointer"
-                                    >
-                                        {BULK_KG_OPTIONS.map((n) => (
-                                            <option key={n} value={n}>{n} kg</option>
-                                        ))}
-                                        <option value="custom">Custom</option>
-                                    </select>
-                                    <FaChevronDown size={10} className="absolute right-3.5 top-1/2 -translate-y-1/2 text-forest pointer-events-none" />
-                                </div>
-                            </div>
-
-                            <div className="min-w-0">
-                                <p className="text-[11px] font-bold uppercase tracking-wide text-gray-400 mb-1.5">Quantity</p>
-                                <BulkQtyStepper value={qty} onChange={setQty} />
-                            </div>
-                        </div>
-
-                        {isCustomBulk && (
-                            <div className="relative mt-3">
-                                <input
-                                    type="text"
-                                    inputMode="numeric"
-                                    value={customKg}
-                                    onChange={(e) => setCustomKg(e.target.value.replace(/\D/g, "").slice(0, 3))}
-                                    placeholder="Enter pack size in kg"
-                                    aria-label="Custom pack size in kg"
-                                    className="w-full h-11 pl-4 pr-10 rounded-lg border border-gray-200 bg-white text-sm font-semibold text-gray-900 placeholder:font-normal placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-forest/20"
-                                />
-                                <span className="absolute right-4 top-1/2 -translate-y-1/2 text-xs font-semibold text-gray-400">kg</span>
-                            </div>
-                        )}
-
-                        <p className="mt-3 text-xs text-gray-500 min-h-[16px]">
-                            {packValid ? (
-                                <>
-                                    Total: <span className="font-bold text-gray-900">{totalKg.toLocaleString("en-IN")} kg</span>
-                                    {qty > 1 && ` (${qty} × ${packKg} kg)`}
-                                </>
-                            ) : isCustomBulk && customKg ? (
-                                <span className="text-red-600">Enter a pack size between 1 and {MAX_PACK_KG} kg.</span>
-                            ) : null}
-                        </p>
-
-                        <div className="flex flex-col sm:flex-row items-stretch gap-2.5 mt-5">
-                            <button
-                                type="button"
-                                onClick={handleAddToCart}
-                                disabled={!canBuy}
-                                className="flex-1 text-xs font-bold tracking-wide uppercase py-3 sm:py-2.5 px-5 rounded-full border-2 border-brick text-brick hover:bg-brick hover:text-white transition-all duration-300 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
-                            >
-                                Add to Bulk Cart
-                            </button>
-
-                            <button
-                                type="button"
-                                onClick={handleCheckout}
-                                disabled={!canBuy}
-                                className="group relative overflow-hidden flex-1 bg-forest border-2 border-forest text-white py-3 sm:py-2.5 pl-5 pr-1.5 rounded-full text-xs font-bold tracking-wide uppercase flex items-center justify-center gap-2.5 transition-all duration-300 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
-                            >
-                                <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[125%] aspect-square rounded-t-[50%] bg-white translate-y-full transition-transform duration-[750ms] ease-in-out z-0 group-hover:translate-y-[12%]" />
-                                <span className="relative z-10 transition-colors duration-300 group-hover:text-forest">
-                                    Proceed to Checkout
-                                </span>
-                                <span className="relative z-10 w-6 h-6 bg-white text-forest rounded-full flex items-center justify-center shadow-sm transform group-hover:translate-x-1 group-hover:bg-forest group-hover:text-white transition-all duration-300 shrink-0">
-                                    <FaArrowRight size={11} />
-                                </span>
-                            </button>
                         </div>
                     </div>
                 </div>

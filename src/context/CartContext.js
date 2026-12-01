@@ -5,7 +5,8 @@ import { createContext, useContext, useEffect, useState, useCallback, useMemo, u
 const STORAGE_KEY = "drymato_cart_v1";
 const BUYNOW_KEY = "drymato_buynow_v1";
 
-export const BULK_KG_OPTIONS = [5, 10, 15, 25, 50];
+// export const BULK_KG_OPTIONS = [5, 10, 15, 25, 50];
+export const BULK_KG_OPTIONS = [25, 50, 100];
 export const PACK_SIZES = BULK_KG_OPTIONS.map((n) => `${n}kg`);
 export const DEFAULT_PACK = PACK_SIZES[0]; // used by "Add to Cart" on listing / similar cards
 export const MAX_PACK_KG = 999;
