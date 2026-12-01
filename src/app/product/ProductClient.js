@@ -589,7 +589,11 @@ const FILTER_PARAMS = {
     subCategory: "subCategory",
     search: "search",
     sort: "sort", // values: "name-asc" | "name-desc" (omitted for default)
+    limit: "limit", // page size param; change ONLY this if your backend names it differently (pageSize, perPage, ...)
 };
+
+// Products per page
+const PAGE_SIZE = 12;
 
 // How several selected sub categories are sent to the backend:
 //   "repeat" -> ...&subCategory=Onion&subCategory=Tomato
@@ -598,6 +602,9 @@ const MULTI_VALUE_STYLE = "repeat";
 
 // Dropdown lists render this many rows at a time and load more while scrolling
 const DROPDOWN_PAGE_SIZE = 30;
+
+// Card image box (width / height). Smaller second number = shorter card. See the crop table in the notes.
+const CARD_IMAGE_ASPECT = "9 / 10";
 
 const isRemote = (src) => /^https?:\/\//.test(src);
 
@@ -888,6 +895,76 @@ function FilterChip({ prefix, label, onRemove }) {
     );
 }
 
+// Fills the box completely (no empty space). The image is only trimmed at the edges.
+function FitImage({ src, alt, sizes }) {
+    return (
+        <Image
+            src={src}
+            alt={alt}
+            fill
+            sizes={sizes}
+            unoptimized={isRemote(src)}
+            className="object-cover"
+        />
+    );
+}
+
+// 1 … 4 5 6 … 12
+const getPageItems = (current, total) => {
+    if (total <= 7) return Array.from({ length: total }, (_, i) => i + 1);
+    const items = [1];
+    const start = Math.max(2, current - 1);
+    const end = Math.min(total - 1, current + 1);
+    if (start > 2) items.push("start-ellipsis");
+    for (let i = start; i <= end; i++) items.push(i);
+    if (end < total - 1) items.push("end-ellipsis");
+    items.push(total);
+    return items;
+};
+
+function Pagination({ page, totalPages, onChange }) {
+    if (totalPages <= 1) return null;
+
+    const base =
+        "min-w-10 h-10 px-3 rounded-full text-sm font-bold flex items-center justify-center transition-all duration-300 cursor-pointer";
+    const arrow = `${base} border-2 border-forest text-forest hover:bg-forest hover:text-white disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-transparent disabled:hover:text-forest`;
+
+    return (
+        <nav aria-label="Pagination" className="reveal-fade-up flex flex-wrap items-center justify-center gap-2 mt-14">
+            <button type="button" onClick={() => onChange(page - 1)} disabled={page <= 1} aria-label="Previous page" className={arrow}>
+                <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" />
+                </svg>
+            </button>
+
+            {getPageItems(page, totalPages).map((item) =>
+                typeof item === "string" ? (
+                    <span key={item} className="min-w-6 text-center text-foreground/40 font-bold select-none">…</span>
+                ) : (
+                    <button
+                        key={item}
+                        type="button"
+                        onClick={() => onChange(item)}
+                        aria-label={`Page ${item}`}
+                        aria-current={item === page ? "page" : undefined}
+                        className={`${base} ${item === page
+                            ? "bg-forest text-white border-2 border-forest"
+                            : "text-forest hover:bg-forest/10"}`}
+                    >
+                        {item}
+                    </button>
+                )
+            )}
+
+            <button type="button" onClick={() => onChange(page + 1)} disabled={page >= totalPages} aria-label="Next page" className={arrow}>
+                <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
+                </svg>
+            </button>
+        </nav>
+    );
+}
+
 export default function ProductClient() {
     const router = useRouter();
     const pathname = usePathname();
@@ -905,9 +982,24 @@ export default function ProductClient() {
     const search = (searchParams.get("search") || "").trim();
     const sortBy = searchParams.get("sort") || "default";
 
+    const page = Math.max(1, parseInt(searchParams.get("page") || "1", 10) || 1);
+
     // value can be a string or an array (array -> repeated query param)
-    const updateFilters = (changes) => {
+    // const updateFilters = (changes) => {
+    //     const params = new URLSearchParams(searchParams.toString());
+    //     Object.entries(changes).forEach(([key, value]) => {
+    //         params.delete(key);
+    //         const values = Array.isArray(value) ? value : [value];
+    //         values.forEach((v) => {
+    //             if (v && v !== "default") params.append(key, v);
+    //         });
+    //     });
+    //     const qs = params.toString();
+    //     router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
+    // };
+    const updateFilters = (changes, method = "replace") => {
         const params = new URLSearchParams(searchParams.toString());
+        if (!("page" in changes)) params.delete("page"); // any filter change -> back to page 1
         Object.entries(changes).forEach(([key, value]) => {
             params.delete(key);
             const values = Array.isArray(value) ? value : [value];
@@ -916,7 +1008,7 @@ export default function ProductClient() {
             });
         });
         const qs = params.toString();
-        router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
+        router[method](qs ? `${pathname}?${qs}` : pathname, { scroll: false });
     };
 
     const hasActiveFilters = Boolean(category || subCategories.length || search || sortBy !== "default");
@@ -947,15 +1039,24 @@ export default function ProductClient() {
     // ---- Products (server-side filtered + paginated) ----
     const [products, setProducts] = useState([]);
     const [loading, setLoading] = useState(true);
-    const [loadingMore, setLoadingMore] = useState(false);
+    // const [loadingMore, setLoadingMore] = useState(false);
     const [error, setError] = useState(null);
-    const [page, setPage] = useState(1);
+    // const [page, setPage] = useState(1);
     const [totalPages, setTotalPages] = useState(1);
     const [totalCount, setTotalCount] = useState(null);
     const [reloadKey, setReloadKey] = useState(0);
 
+    const gridRef = useRef(null);
+
+    const changePage = (n) => {
+        if (n < 1 || n > totalPages || n === page) return;
+        updateFilters({ page: n === 1 ? "" : String(n) }, "push");
+        gridRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    };
+
     const buildUrl = (pageNo) => {
         const qs = new URLSearchParams({ page: String(pageNo) });
+        qs.set(FILTER_PARAMS.limit, String(PAGE_SIZE));
         if (category) qs.set(FILTER_PARAMS.category, category);
         if (subCategories.length) {
             if (MULTI_VALUE_STYLE === "comma") {
@@ -981,14 +1082,38 @@ export default function ProductClient() {
     useEffect(() => {
         const controller = new AbortController();
 
+        // const load = async () => {
+        //     try {
+        //         setLoading(true);
+        //         setError(null);
+
+        //         const data = await fetchPage(1, controller.signal);
+        //         setProducts((data.products || []).filter((p) => p.status === "Active").map(mapProduct));
+        //         setPage(1);
+        //         setTotalPages(data.totalPages || 1);
+        //         setTotalCount(data.total ?? data.totalProducts ?? data.totalCount ?? null);
+        //     } catch (err) {
+        //         if (err.name === "AbortError") return;
+        //         setError(err.message || "Something went wrong");
+        //     } finally {
+        //         if (!controller.signal.aborted) setLoading(false);
+        //     }
+        // };
+
         const load = async () => {
             try {
                 setLoading(true);
                 setError(null);
 
-                const data = await fetchPage(1, controller.signal);
+                const data = await fetchPage(page, controller.signal);
+
+                // typed/old URL with a page that no longer exists -> back to page 1
+                if (page > 1 && (data.totalPages || 1) < page) {
+                    updateFilters({ page: "" });
+                    return;
+                }
+
                 setProducts((data.products || []).filter((p) => p.status === "Active").map(mapProduct));
-                setPage(1);
                 setTotalPages(data.totalPages || 1);
                 setTotalCount(data.total ?? data.totalProducts ?? data.totalCount ?? null);
             } catch (err) {
@@ -1002,26 +1127,26 @@ export default function ProductClient() {
         load();
         return () => controller.abort();
         // eslint-disable-next-line react-hooks/exhaustive-deps
-    }, [category, subCategoriesKey, search, sortBy, reloadKey]);
+    }, [category, subCategoriesKey, search, sortBy, page, reloadKey]);
 
     // "View More" -> next page from the backend, appended
-    const loadMore = async () => {
-        if (loadingMore || page >= totalPages) return;
-        try {
-            setLoadingMore(true);
-            const data = await fetchPage(page + 1);
-            const next = (data.products || []).filter((p) => p.status === "Active").map(mapProduct);
-            setProducts((prev) => [...prev, ...next]);
-            setPage((p) => p + 1);
-            setTotalPages(data.totalPages || totalPages);
-        } catch (err) {
-            setError(err.message || "Something went wrong");
-        } finally {
-            setLoadingMore(false);
-        }
-    };
+    // const loadMore = async () => {
+    //     if (loadingMore || page >= totalPages) return;
+    //     try {
+    //         setLoadingMore(true);
+    //         const data = await fetchPage(page + 1);
+    //         const next = (data.products || []).filter((p) => p.status === "Active").map(mapProduct);
+    //         setProducts((prev) => [...prev, ...next]);
+    //         setPage((p) => p + 1);
+    //         setTotalPages(data.totalPages || totalPages);
+    //     } catch (err) {
+    //         setError(err.message || "Something went wrong");
+    //     } finally {
+    //         setLoadingMore(false);
+    //     }
+    // };
 
-    const hasMore = page < totalPages;
+    // const hasMore = page < totalPages;
 
     useEffect(() => {
         const observerOptions = { root: null, rootMargin: "0px 0px -10% 0px", threshold: 0.05 };
@@ -1036,7 +1161,7 @@ export default function ProductClient() {
         const els = document.querySelectorAll(".reveal-fade-up");
         els.forEach((el) => observer.observe(el));
         return () => els.forEach((el) => observer.unobserve(el));
-    }, [products, loading, error]);
+    }, [products, loading, error, page]);
 
     // ---- Filter options come from the navigation API ----
     // key = raw backend value (sent to the API), label = decoded text (shown to the user)
@@ -1137,7 +1262,8 @@ export default function ProductClient() {
 
             {/* ===================== STICKY FILTER STRIP ===================== */}
             <div className="sticky top-[76px] z-30 bg-background border-b border-sage/20">
-                <div className="max-w-7xl mx-auto px-6 py-4">
+                {/* <div className="max-w-7xl mx-auto px-6 py-4"> */}
+                <div className="max-w-[1360px] mx-auto px-6 py-4">
                     <div className="flex flex-col lg:flex-row lg:items-center gap-4">
                         {/* Dropdown filters — no overflow-x-auto here, since that forces overflow-y to clip too and hides the dropdown menu */}
                         <div className="flex items-center flex-wrap gap-8 lg:flex-1">
@@ -1190,8 +1316,9 @@ export default function ProductClient() {
             </div>
 
             {/* ===================== PRODUCTS GRID ===================== */}
-            <section className="relative w-full pb-20 sm:pb-24">
-                <div className="max-w-7xl mx-auto px-6">
+            {/* <section className="relative w-full pb-20 sm:pb-24"> */}
+            <section ref={gridRef} className="relative w-full pb-20 sm:pb-24 scroll-mt-40">
+                <div className="max-w-[1360px] mx-auto px-6">
                     {/* Active filters (category + every selected sub category) */}
                     {(category || subCategories.length > 0) && (
                         <div className="flex flex-wrap items-center gap-2 pt-6">
@@ -1218,19 +1345,37 @@ export default function ProductClient() {
                     )}
 
                     {loading ? (
-                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-8">
-                            {Array.from({ length: 6 }).map((_, i) => (
+                        // <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-8">
+                        //     {Array.from({ length: 6 }).map((_, i) => (
+                        //         <div
+                        //             key={i}
+                        //             className="bg-white rounded-tl-[48px] rounded-br-[48px] border border-sage/20 overflow-hidden flex flex-col h-full animate-pulse"
+                        //         >
+                        //             <div className="w-full h-56 sm:h-64 bg-background" />
+                        //             <div className="px-4 pt-4 pb-4">
+                        //                 <div className="h-4 w-3/4 rounded bg-sage/15 mb-3" />
+                        //                 <div className="h-3 w-1/2 rounded bg-sage/10 mb-6" />
+                        //                 <div className="flex gap-2.5">
+                        //                     <div className="flex-1 h-10 rounded-lg bg-sage/15" />
+                        //                     <div className="flex-1 h-10 rounded-lg bg-sage/15" />
+                        //                 </div>
+                        //             </div>
+                        //         </div>
+                        //     ))}
+                        // </div>
+                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 mt-8">
+                            {Array.from({ length: PAGE_SIZE }).map((_, i) => (
                                 <div
                                     key={i}
-                                    className="bg-white rounded-tl-[48px] rounded-br-[48px] border border-sage/20 overflow-hidden flex flex-col h-full animate-pulse"
+                                    className="bg-white rounded-tl-[36px] rounded-br-[36px] border border-sage/20 overflow-hidden flex flex-col h-full animate-pulse"
                                 >
-                                    <div className="w-full h-56 sm:h-64 bg-background" />
-                                    <div className="px-4 pt-4 pb-4">
+                                    <div className="w-full bg-background" style={{ aspectRatio: CARD_IMAGE_ASPECT }} />
+                                    <div className="px-4 pt-3.5 pb-4">
                                         <div className="h-4 w-3/4 rounded bg-sage/15 mb-3" />
-                                        <div className="h-3 w-1/2 rounded bg-sage/10 mb-6" />
-                                        <div className="flex gap-2.5">
-                                            <div className="flex-1 h-10 rounded-lg bg-sage/15" />
-                                            <div className="flex-1 h-10 rounded-lg bg-sage/15" />
+                                        <div className="h-3 w-1/2 rounded bg-sage/10 mb-5" />
+                                        <div className="grid grid-cols-[1fr_1.25fr] gap-2">
+                                            <div className="h-9 rounded-lg bg-sage/15" />
+                                            <div className="h-9 rounded-lg bg-sage/15" />
                                         </div>
                                     </div>
                                 </div>
@@ -1253,6 +1398,7 @@ export default function ProductClient() {
                             <p className="reveal-fade-up text-foreground/60 text-sm mt-6 mb-8">
                                 Showing {products.length}
                                 {totalCount ? ` of ${totalCount}` : ""} {(totalCount || products.length) === 1 ? "product" : "products"}
+                                {totalPages > 1 && ` · Page ${page} of ${totalPages}`}
                                 {hasActiveFilters && (
                                     <>
                                         {" · "}
@@ -1269,39 +1415,40 @@ export default function ProductClient() {
 
                             {products.length > 0 ? (
                                 <>
-                                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                                    <div key={page} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
                                         {products.map((product, index) => (
                                             <div
                                                 key={product.id}
                                                 className="reveal-fade-up"
-                                                style={{ transitionDelay: `${(index % 3) * 120}ms` }}
+                                                style={{ transitionDelay: `${(index % 4) * 100}ms` }}
                                             >
                                                 <div
                                                     onClick={() => router.push(product.href)}
-                                                    className="group relative bg-white rounded-tl-[48px] rounded-br-[48px] rounded-tr-none rounded-bl-none border border-sage/20 overflow-hidden transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_20px_45px_rgba(36,56,34,0.10)] flex flex-col h-full cursor-pointer"
+                                                    className="group relative bg-white rounded-tl-[36px] rounded-br-[36px] rounded-tr-none rounded-bl-none border border-sage/20 overflow-hidden transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_20px_45px_rgba(36,56,34,0.10)] flex flex-col h-full cursor-pointer"
                                                 >
-                                                    {/* Image container - dual image hover swap */}
-                                                    <div className="relative w-full h-56 sm:h-64 bg-background flex items-center justify-center p-6 overflow-hidden">
-                                                        <Image
-                                                            src={product.image}
-                                                            alt={product.shortTitle}
-                                                            width={180}
-                                                            height={180}
-                                                            unoptimized={isRemote(product.image)}
-                                                            className="absolute max-w-[70%] max-h-[70%] w-auto h-auto object-contain transition-opacity duration-500 ease-in-out opacity-100 group-hover:opacity-0"
-                                                        />
-                                                        <Image
-                                                            src={product.hoverImage || product.image}
-                                                            alt={`${product.shortTitle} alternate view`}
-                                                            width={180}
-                                                            height={180}
-                                                            unoptimized={isRemote(product.hoverImage || product.image)}
-                                                            className="absolute max-w-[70%] max-h-[70%] w-auto h-auto object-contain transition-opacity duration-500 ease-in-out opacity-0 group-hover:opacity-100"
-                                                        />
+                                                    {/* Image: one box, the 2nd image fades in on hover */}
+                                                    <div
+                                                        className="relative w-full overflow-hidden bg-background"
+                                                        style={{ aspectRatio: CARD_IMAGE_ASPECT }}
+                                                    >
+                                                        <div className="absolute inset-0 transition-opacity duration-500 ease-in-out opacity-100 group-hover:opacity-0">
+                                                            <FitImage
+                                                                src={product.image}
+                                                                alt={product.shortTitle}
+                                                                sizes="(min-width: 1280px) 340px, (min-width: 640px) 45vw, 100vw"
+                                                            />
+                                                        </div>
+                                                        <div className="absolute inset-0 transition-opacity duration-500 ease-in-out opacity-0 group-hover:opacity-100">
+                                                            <FitImage
+                                                                src={product.hoverImage || product.image}
+                                                                alt={`${product.shortTitle} alternate view`}
+                                                                sizes="(min-width: 1280px) 340px, (min-width: 640px) 45vw, 100vw"
+                                                            />
+                                                        </div>
                                                     </div>
 
                                                     {/* Content */}
-                                                    <div className="flex flex-col flex-grow px-4 pt-4 pb-4">
+                                                    <div className="flex flex-col flex-grow px-4 pt-3.5 pb-4">
                                                         <div>
                                                             <h4
                                                                 title={product.title}
@@ -1312,27 +1459,21 @@ export default function ProductClient() {
                                                             {product.subtitle && (
                                                                 <p
                                                                     title={product.subtitle}
-                                                                    className="text-foreground/50 text-xs leading-relaxed line-clamp-2 mb-2"
+                                                                    className="text-foreground/50 text-xs leading-relaxed line-clamp-2"
                                                                 >
                                                                     {product.subtitle}
                                                                 </p>
                                                             )}
-                                                            <div className="flex items-center gap-1.5 text-brick text-[11px] font-semibold">
-                                                                <svg className="w-3 h-3 shrink-0" fill="none" stroke="currentColor" strokeWidth="3" viewBox="0 0 24 24">
-                                                                    <path strokeLinecap="round" strokeLinejoin="round" d="m4.5 12.75 6 6 9-13.5" />
-                                                                </svg>
-                                                                <span className="truncate">{product.feature}</span>
-                                                            </div>
                                                         </div>
 
-                                                        {/* CTAs */}
-                                                        <div className="mt-auto pt-4 flex items-center gap-2.5">
+                                                        {/* CTAs: both on one line */}
+                                                        <div className="mt-auto pt-3.5 grid grid-cols-[1fr_1.25fr] gap-2">
                                                             <button
                                                                 onClick={(e) => {
                                                                     e.stopPropagation();
                                                                     addToCart(product);
                                                                 }}
-                                                                className="flex-1 text-[11px] font-bold tracking-wide uppercase py-2 px-3 rounded-lg border-2 border-forest text-forest hover:bg-forest hover:text-white transition-all duration-300 cursor-pointer"
+                                                                className="min-w-0 whitespace-nowrap text-[10px] font-bold tracking-wide uppercase py-2 px-2 rounded-lg border-2 border-forest text-forest hover:bg-forest hover:text-white transition-all duration-300 cursor-pointer"
                                                             >
                                                                 Add to Cart
                                                             </button>
@@ -1340,14 +1481,14 @@ export default function ProductClient() {
                                                             <Link
                                                                 href={product.href}
                                                                 onClick={(e) => e.stopPropagation()}
-                                                                className="group/btn relative overflow-hidden flex-1 bg-forest border-2 border-forest text-white py-2 pl-4 pr-1.5 rounded-lg text-[11px] font-bold tracking-wide uppercase flex items-center justify-center gap-2 transition-all duration-300 no-underline cursor-pointer"
+                                                                className="group/btn relative overflow-hidden min-w-0 whitespace-nowrap bg-forest border-2 border-forest text-white py-2 pl-3 pr-1 rounded-lg text-[10px] font-bold tracking-wide uppercase flex items-center justify-center gap-1.5 transition-all duration-300 no-underline cursor-pointer"
                                                             >
                                                                 <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[125%] aspect-square rounded-t-[50%] bg-white translate-y-full transition-transform duration-[750ms] ease-in-out z-0 group-hover/btn:translate-y-[12%]" />
                                                                 <span className="relative z-10 transition-colors duration-300 group-hover/btn:text-forest">
                                                                     View Details
                                                                 </span>
-                                                                <span className="relative z-10 w-5 h-5 bg-white text-forest rounded-full flex items-center justify-center shrink-0 shadow-sm transform group-hover/btn:translate-x-0.5 group-hover/btn:bg-forest group-hover/btn:text-white transition-all duration-300">
-                                                                    <svg className="w-3 h-3" fill="none" stroke="currentColor" strokeWidth="3" viewBox="0 0 24 24">
+                                                                <span className="relative z-10 w-[18px] h-[18px] bg-white text-forest rounded-full flex items-center justify-center shrink-0 shadow-sm transform group-hover/btn:translate-x-0.5 group-hover/btn:bg-forest group-hover/btn:text-white transition-all duration-300">
+                                                                    <svg className="w-2.5 h-2.5" fill="none" stroke="currentColor" strokeWidth="3" viewBox="0 0 24 24">
                                                                         <path strokeLinecap="round" strokeLinejoin="round" d="M8 12h8m0 0-3-3m3 3-3 3" />
                                                                     </svg>
                                                                 </span>
@@ -1359,17 +1500,7 @@ export default function ProductClient() {
                                         ))}
                                     </div>
 
-                                    {hasMore && (
-                                        <div className="reveal-fade-up flex justify-center mt-14">
-                                            <button
-                                                onClick={loadMore}
-                                                disabled={loadingMore}
-                                                className="px-8 py-3 rounded-full border-2 border-forest text-forest text-sm font-bold tracking-wide uppercase hover:bg-forest hover:text-white transition-all duration-300 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
-                                            >
-                                                {loadingMore ? "Loading..." : "View More"}
-                                            </button>
-                                        </div>
-                                    )}
+                                    <Pagination page={page} totalPages={totalPages} onChange={changePage} />
                                 </>
                             ) : (
                                 <div className="reveal-fade-up text-center py-20">
