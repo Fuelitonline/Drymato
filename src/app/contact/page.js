@@ -54,11 +54,11 @@
 import ContactClient from "./contactClient";
 
 export const metadata = {
-    title: "Contact Drymato | Premium Gourmet Sun-Dried Tomato Support",
-    description: "Get in touch with Drymato. Contact us directly via WhatsApp, email, or our contact form for wholesale queries, order shipping status, or gift hampers.",
+    title: "Contact Drymato Foods India | Premium Gourmet Sun-Dried Tomato Support",
+    description: "Get in touch with Drymato Foods India. Contact us directly via WhatsApp, email, or our contact form for wholesale queries, order shipping status, or gift hampers.",
     openGraph: {
-        title: "Contact Drymato | Premium Gourmet Sun-Dried Tomato Support",
-        description: "Get in touch with Drymato. Contact us for wholesale queries, order shipping status, or gift hampers.",
+        title: "Contact Drymato Foods India | Premium Gourmet Sun-Dried Tomato Support",
+        description: "Get in touch with Drymato Foods India. Contact us for wholesale queries, order shipping status, or gift hampers.",
         images: ["/drymato-logo.png"],
     }
 };

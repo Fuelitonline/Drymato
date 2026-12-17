@@ -148,7 +148,7 @@ export default function HeroSection() {
                         </p>
 
                         <p className="hero-text-animate mt-3 text-foreground/70 text-sm leading-[1.8] max-w-[480px] font-sans">
-                            DryMato supplies dehydrated fruits, vegetables, herbs and powders for a wide range of commercial and industrial applications.
+                            Drymato Foods India supplies dehydrated fruits, vegetables, herbs and powders for a wide range of commercial and industrial applications.
                         </p>
 
                         {/* B2B capability row — icon + label, always on a single line (tighter spacing on small screens) */}
@@ -748,7 +748,7 @@ export default function HeroSection() {
 //                         </p>
 
 //                         <p className="hero-text-animate mt-3 text-foreground/70 text-sm leading-[1.8] max-w-[480px] font-sans">
-//                             DryMato supplies dehydrated fruits, vegetables, herbs and powders for a wide range of commercial and industrial applications.
+//                             Drymato Foods India supplies dehydrated fruits, vegetables, herbs and powders for a wide range of commercial and industrial applications.
 //                         </p>
 
 //                         {/* B2B capability row — icon + label, same layout/style as the previous trust-highlights row */}
@@ -794,7 +794,7 @@ export default function HeroSection() {
 
 //                         {/* TODO: These floating tomato decorative images make the hero read as tomato-specific.
 //                             Replace with subtle mixed dehydrated ingredient visuals (fruits, vegetables, herbs, powders)
-//                             so DryMato doesn't appear tomato-focused. Kept temporarily so the layout stays populated. */}
+//                             so Drymato Foods India doesn't appear tomato-focused. Kept temporarily so the layout stays populated. */}
 //                         <div className="absolute inset-0 pointer-events-none z-20 overflow-visible">
 //                             <Image src="/dryTomato.png" className="floating-tomato-1" alt="" width={48} height={48} />
 //                             <Image src="/tomatoimg.png" className="floating-tomato-2" alt="" width={54} height={54} />

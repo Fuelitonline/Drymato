@@ -791,7 +791,7 @@ const MENU_ITEMS = [
     { label: "Product", href: "/product" },
     { label: "About Us", href: "/about-us" },
     { label: "Why Choose Us", href: "/why-choose-us" },
-    { label: "Wholesale", href: "/holesale" },
+    { label: "Wholesale", href: "/wholesale" },
     { label: "Export", href: "/export" },
     { label: "Contact", href: "/contact" },
 ];
@@ -857,7 +857,7 @@ export default function Navbar() {
                         <div className="absolute left-0 top-1/2 -translate-y-1/2 flex items-center">
                             <Image
                                 src="/drymato-logo.png"
-                                alt="Drymato Logo"
+                                alt="Drymato Foods India"
                                 width={120}
                                 height={120}
                                 className="max-w-none object-contain h-12 w-auto sm:h-14"
@@ -1138,8 +1138,8 @@ export default function Navbar() {
                         <div className="flex items-center justify-between border-b border-sage/20 pb-4 mb-6">
                             <Link href="/" onClick={() => setIsMobileMenuOpen(false)}>
                                 <Image
-                                    src="/drymato-logo.png"
-                                    alt="Drymato Logo"
+                                    src="/Drymato Foods India-logo.png"
+                                    alt="Drymato Foods India"
                                     width={90}
                                     height={90}
                                     className="object-contain"

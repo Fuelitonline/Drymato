@@ -220,7 +220,7 @@
 //             <section className="relative w-full min-h-[62vh] sm:min-h-[68vh] flex items-end text-white overflow-hidden z-10">
 //                 <Image
 //                     src="/exporttt.png"
-//                     alt="Drymato Global B2B Export Operations"
+//                     alt="Drymato Foods India Global B2B Export Operations"
 //                     fill
 //                     priority
 //                     className="object-cover object-center"
@@ -294,11 +294,11 @@
 //                                     Our Mission & Scope
 //                                 </span>
 //                                 <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold font-serif text-gray-900 tracking-tight">
-//                                     About Drymato Ingredients
+//                                     About Drymato Foods India Ingredients
 //                                 </h2>
 //                                 <div className="space-y-3 text-gray-700 text-xs sm:text-[15px] leading-relaxed max-w-xl font-normal">
 //                                     <p>
-//                                         At Drymato, we specialize in high-grade processing and export of dehydrated vegetables, dehydrated fruits, and concentrated natural powders. Engineered for performance in modern culinary and manufacturing environments, our products lock in natural taste, fiber, and nutritional values without chemical preservatives.
+//                                         At Drymato Foods India, we specialize in high-grade processing and export of dehydrated vegetables, dehydrated fruits, and concentrated natural powders. Engineered for performance in modern culinary and manufacturing environments, our products lock in natural taste, fiber, and nutritional values without chemical preservatives.
 //                                     </p>
 //                                     <p>
 //                                         From bulk raw materials for commercial food processing to refined ingredient formats for hotels, cafes, marts, and international distributors, we provide consistent year-round supply chains that scale with your business demands.
@@ -311,7 +311,7 @@
 //                                 <div className="relative w-full max-w-lg aspect-[4/3] sm:aspect-square sm:scale-110 transition-transform">
 //                                     <Image
 //                                         src="/images/export-side-image.png"
-//                                         alt="Drymato Dehydrated Food Ingredients"
+//                                         alt="Drymato Foods India Dehydrated Food Ingredients"
 //                                         fill
 //                                         className="object-contain"
 //                                     />
@@ -337,7 +337,7 @@
 //                                     <span className="text-[#a50808]">Delivered with Precision.</span>
 //                                 </h2>
 //                                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed font-normal max-w-lg">
-//                                     Backed by secure operations, state-of-the-art warehousing, and seamless air and ocean freight logistics, Drymato ensures continuous, uninterrupted export routes across international trade hubs.
+//                                     Backed by secure operations, state-of-the-art warehousing, and seamless air and ocean freight logistics, Drymato Foods India ensures continuous, uninterrupted export routes across international trade hubs.
 //                                 </p>
 
 //                                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-6 pt-3">
@@ -390,7 +390,7 @@
 //                                     >
 //                                         <Image
 //                                             src="/warehouse-image3.png"
-//                                             alt="Drymato Global Supply Logistics Facility"
+//                                             alt="Drymato Foods India Global Supply Logistics Facility"
 //                                             fill
 //                                             className="object-cover"
 //                                         />
@@ -427,7 +427,7 @@
 //                     </div>
 //                 </section>
 
-//                 {/* Why Work With Drymato */}
+//                 {/* Why Work With Drymato Foods India */}
 //                 <section className="py-20 sm:py-28 border-b border-gray-200/80">
 //                     <div className="max-w-7xl mx-auto px-6 sm:px-8">
 //                         <div className="max-w-xl mb-16 space-y-3 reveal-fade-up">
@@ -435,7 +435,7 @@
 //                                 Value Proposition
 //                             </span>
 //                             <h2 className="text-3xl sm:text-4xl font-bold font-serif text-gray-900">
-//                                 Why Work With Drymato
+//                                 Why Work With Drymato Foods India
 //                             </h2>
 //                             <p className="text-gray-600 text-sm sm:text-base">
 //                                 Partner with us to streamline kitchen prep, optimize logistics, and maintain uniform food quality.
@@ -898,7 +898,7 @@ function ExportMarketsMap() {
                         </h2>
 
                         <p className="mt-6 max-w-[520px] text-sm leading-6 text-gray-600 sm:text-[15px] sm:leading-7">
-                            Drymato is building supply relationships across international markets where dehydrated fruits, vegetables, herbs and powders are relevant for food and ingredient businesses.
+                            Drymato Foods India is building supply relationships across international markets where dehydrated fruits, vegetables, herbs and powders are relevant for food and ingredient businesses.
                         </p>
 
                         <Link
@@ -931,7 +931,7 @@ function ExportMarketsMap() {
                             >
                                 <img
                                     src="/map.png"
-                                    alt="Drymato global export markets"
+                                    alt="Drymato Foods India global export markets"
                                     className="absolute inset-0 h-full w-full select-none object-contain mix-blend-multiply"
                                     draggable={false}
                                 />
@@ -1041,7 +1041,7 @@ function ExportMarketsMap() {
                             </div>
                             <p className="text-[11px] leading-5 text-gray-500 sm:text-xs">
                                 <span className="font-bold text-[#243822]">Note:</span>{" "}
-                                These represent target/export markets, not a claim that Drymato has already shipped to every listed country.
+                                These represent target/export markets, not a claim that Drymato Foods India has already shipped to every listed country.
                             </p>
                         </div>
                     </div>
@@ -1053,7 +1053,7 @@ function ExportMarketsMap() {
 
 /* ================= EXPORT INQUIRY FORM ================= */
 const API_BASE = process.env.NEXT_PUBLIC_API_BASE_URL || "https://backend.globalshopify.com";
-const DOMAIN = process.env.NEXT_PUBLIC_STORE_NAME || "Drymato";
+const DOMAIN = process.env.NEXT_PUBLIC_STORE_NAME || "Drymato Foods India";
 const PRODUCT_SEARCH_PARAM = "search"; // use the same query param your /product page uses for search
 const PRODUCT_PAGE_SIZE = 30;
 const MAX_PRODUCTS = 20;
@@ -1100,7 +1100,7 @@ const WEBSITE_RE = /^(https?:\/\/)?([a-z0-9-]+\.)+[a-z]{2,}(:\d+)?(\/\S*)?$/i;
 const inputBase =
     "w-full rounded-lg border bg-white px-3.5 py-3 text-sm text-gray-900 placeholder:text-gray-400 outline-none transition-colors focus:border-[#1e3d2f] focus:ring-1 focus:ring-[#1e3d2f] disabled:cursor-wait disabled:opacity-70";
 
-/* "Drymato Dehydrated Tomato | Slices, Flakes | ..." -> "Drymato Dehydrated Tomato" */
+/* "Drymato Foods India Dehydrated Tomato | Slices, Flakes | ..." -> "Drymato Foods India Dehydrated Tomato" */
 const shortName = (n) => {
     const s = String(n || "");
     return (s.split("|")[0] || s).trim();
@@ -1213,7 +1213,7 @@ function Field({ label, required, error, htmlFor, children, className = "" }) {
     );
 }
 
-/* ---------- Type + select in one place: searchable multi-select over the Drymato catalogue ---------- */
+/* ---------- Type + select in one place: searchable multi-select over the Drymato Foods India catalogue ---------- */
 function ProductPicker({ selected, onToggle, hasError, limitReached }) {
     const wrapRef = useRef(null);
     const searchRef = useRef(null);
@@ -1618,7 +1618,7 @@ function ExportInquiryForm() {
                                     <p className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-gray-600 sm:text-base">
                                         Your request has been submitted successfully. Our team will review your requirements and contact you shortly.
                                     </p>
-                                    <p className="mt-8 font-serif text-lg font-bold tracking-wide text-[#a50808]">DRYMATO</p>
+                                    <p className="mt-8 font-serif text-lg font-bold tracking-wide text-[#a50808]">Drymato Foods India</p>
                                     <p className="mt-1 text-xs italic text-gray-500">
                                         Premium Dehydrated Food Ingredients | Bulk Supply | Export Inquiries
                                     </p>
@@ -2071,7 +2071,7 @@ export default function ExportClient() {
             <section className="relative w-full min-h-[62vh] sm:min-h-[68vh] flex items-end text-white overflow-hidden z-10">
                 <Image
                     src="/exporttt.png"
-                    alt="Drymato Global B2B Export Operations"
+                    alt="Drymato Foods India Global B2B Export Operations"
                     fill
                     priority
                     className="object-cover object-center"
@@ -2153,7 +2153,7 @@ export default function ExportClient() {
                                 </h2>
 
                                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed font-sans">
-                                    Drymato is building its international supply network for buyers looking to source dehydrated ingredients from India.
+                                    Drymato Foods India is building its international supply network for buyers looking to source dehydrated ingredients from India.
                                 </p>
 
                                 {/* Offerings Tags with React Icons - different pastel colors */}
@@ -2181,7 +2181,7 @@ export default function ExportClient() {
                                     <div className="absolute -top-12 sm:-top-16 left-1/2 -translate-x-1/2 w-28 h-28 sm:w-36 sm:h-36 rounded-full border-4 border-white shadow-md overflow-hidden bg-white">
                                         <Image
                                             src="/images/export-side-image.png"
-                                            alt="Drymato Dehydrated Ingredients"
+                                            alt="Drymato Foods India Dehydrated Ingredients"
                                             fill
                                             className="object-cover"
                                         />
@@ -2262,7 +2262,7 @@ export default function ExportClient() {
                                 <div className="relative w-full aspect-[16/10] overflow-hidden rounded-tl-[80px] rounded-br-[80px] rounded-tr-[16px] rounded-bl-[16px] bg-[#f4f6f4] shadow-[0_18px_40px_rgba(0,0,0,0.12)]">
                                     <Image
                                         src={PACKAGING_IMAGE}
-                                        alt="Drymato dehydrated products export packaging"
+                                        alt="Drymato Foods India dehydrated products export packaging"
                                         fill
                                         sizes="(min-width: 1024px) 50vw, 100vw"
                                         className="object-cover"
@@ -2320,7 +2320,7 @@ export default function ExportClient() {
                             <div className="w-full h-full relative animate-float-slow">
                                 <Image
                                     src="/jaar/sunflower-oil-smalljaar.png"
-                                    alt="Drymato Sunflower Oil Tomato Jar"
+                                    alt="Drymato Foods India Sunflower Oil Tomato Jar"
                                     fill
                                     className="object-contain"
                                 />
@@ -2343,7 +2343,7 @@ export default function ExportClient() {
                             <div className="w-full h-full relative animate-float-slow-reverse">
                                 <Image
                                     src="/jaar/oliver-oil-smalljaar.png"
-                                    alt="Drymato Olive Oil Tomato Jar"
+                                    alt="Drymato Foods India Olive Oil Tomato Jar"
                                     fill
                                     className="object-contain"
                                 />
@@ -2970,7 +2970,7 @@ export default function ExportClient() {
                     <div className="hidden lg:block absolute inset-0 pointer-events-none select-none">
                         <Image
                             src="/blank-sub-hero.png"
-                            alt="Dishes made with Drymato dehydrated ingredients"
+                            alt="Dishes made with Drymato Foods India dehydrated ingredients"
                             fill
                             priority
                             sizes="100vw"
@@ -3040,7 +3040,7 @@ export default function ExportClient() {
                     <div className="lg:hidden relative w-full h-[260px] sm:h-[340px] pointer-events-none select-none">
                         <Image
                             src="/blank-sub-hero.png"
-                            alt="Dishes made with Drymato dehydrated ingredients"
+                            alt="Dishes made with Drymato Foods India dehydrated ingredients"
                             fill
                             sizes="100vw"
                             className="object-cover object-right"

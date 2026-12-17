@@ -11,11 +11,11 @@ export async function generateMetadata({ params }) {
         .join(" ");
 
     return {
-        title: `${title} | Drymato Bulk & Wholesale Supply`,
-        description: `Source premium ${title} in bulk from Drymato. 100% natural, sun-dried, no preservatives. Get wholesale pricing and MOQ details.`,
+        title: `${title} | Drymato Foods India Bulk & Wholesale Supply`,
+        description: `Source premium ${title} in bulk from Drymato Foods India. 100% natural, sun-dried, no preservatives. Get wholesale pricing and MOQ details.`,
         openGraph: {
-            title: `${title} | Drymato Bulk & Wholesale Supply`,
-            description: `Source premium ${title} in bulk from Drymato. 100% natural, sun-dried, no preservatives.`,
+            title: `${title} | Drymato Foods India Bulk & Wholesale Supply`,
+            description: `Source premium ${title} in bulk from Drymato Foods India. 100% natural, sun-dried, no preservatives.`,
             images: ["/drymato-logo.png"],
         }
     };

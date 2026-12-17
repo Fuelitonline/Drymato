@@ -3,12 +3,12 @@
 // import Link from "next/link";
 
 // export const metadata = {
-//     title: "Premium Sun-Dried Tomatoes & Marinated Delicacies | Drymato Products",
-//     description: "Browse Drymato's premium products. Handcrafted, 100% natural sun-dried tomatoes marinated in cold-pressed extra virgin olive oil with gourmet Mediterranean spices.",
+//     title: "Premium Sun-Dried Tomatoes & Marinated Delicacies | Drymato Foods India Products",
+//     description: "Browse Drymato Foods India's premium products. Handcrafted, 100% natural sun-dried tomatoes marinated in cold-pressed extra virgin olive oil with gourmet Mediterranean spices.",
 //     openGraph: {
-//         title: "Premium Sun-Dried Tomatoes & Marinated Delicacies | Drymato Products",
-//         description: "Browse Drymato's premium products. Handcrafted, 100% natural sun-dried tomatoes marinated in cold-pressed extra virgin olive oil with gourmet Mediterranean spices.",
-//         images: ["/drymato-logo.png"],
+//         title: "Premium Sun-Dried Tomatoes & Marinated Delicacies | Drymato Foods India Products",
+//         description: "Browse Drymato Foods India's premium products. Handcrafted, 100% natural sun-dried tomatoes marinated in cold-pressed extra virgin olive oil with gourmet Mediterranean spices.",
+//         images: ["/Drymato Foods India-logo.png"],
 //     }
 // };
 
@@ -19,7 +19,7 @@
 //             <div className="fixed top-15 left-0 w-full h-[90vh] z-0 pointer-events-none">
 //                 <Image
 //                     src="/allProducts.png"
-//                     alt="Drymato Tomato Field Background"
+//                     alt="Drymato Foods India Tomato Field Background"
 //                     fill
 //                     priority
 //                     className="object-cover object-[center_35%]"
@@ -71,11 +71,11 @@ import ProductClient from "./ProductClient";
 import { Suspense } from "react";
 
 export const metadata = {
-    title: "Premium Sun-Dried Tomatoes & Marinated Delicacies | Drymato Products",
-    description: "Browse Drymato's premium products. Handcrafted, 100% natural sun-dried tomatoes marinated in cold-pressed extra virgin olive oil with gourmet Mediterranean spices.",
+    title: "Premium Sun-Dried Tomatoes & Marinated Delicacies | Drymato Foods India Products",
+    description: "Browse Drymato Foods India's premium products. Handcrafted, 100% natural sun-dried tomatoes marinated in cold-pressed extra virgin olive oil with gourmet Mediterranean spices.",
     openGraph: {
-        title: "Premium Sun-Dried Tomatoes & Marinated Delicacies | Drymato Products",
-        description: "Browse Drymato's premium products. Handcrafted, 100% natural sun-dried tomatoes marinated in cold-pressed extra virgin olive oil with gourmet Mediterranean spices.",
+        title: "Premium Sun-Dried Tomatoes & Marinated Delicacies | Drymato Foods India Products",
+        description: "Browse Drymato Foods India's premium products. Handcrafted, 100% natural sun-dried tomatoes marinated in cold-pressed extra virgin olive oil with gourmet Mediterranean spices.",
         images: ["/drymato-logo.png"],
     }
 };

@@ -337,7 +337,7 @@
 //                             {/* <div className="flex flex-col items-start mb-6">
 //                                 <img
 //                                     src="/drymato-logo.png"
-//                                     alt="Drymato Logo"
+//                                     alt="Drymato"
 //                                     className="h-10 sm:h-12 object-contain"
 //                                 />
 //                                 <div className="flex items-center gap-1.5 mt-2 w-full max-w-[280px]">
@@ -609,7 +609,7 @@ const SLIDES = [
         bgImage: "/banner sun dried.png",
         titleLine1: "EXPORT",
         titleLine2: "TO GLOBAL MARKETS",
-        subtitle: "DryMato works towards supplying dehydrated ingredients to buyers looking for reliable Indian sourcing.",
+        subtitle: "Drymato Foods India works towards supplying dehydrated ingredients to buyers looking for reliable Indian sourcing.",
         cta: "EXPORT ENQUIRY",
         ctaLink: "/contact",
         badges: [
@@ -682,7 +682,7 @@ const SLIDES = [
         bgImage: "/banner sunflower.png",
         titleLine1: "SIGNATURE GUAVA",
         titleLine2: "FROM OUR FARMS",
-        subtitle: "Guava is one of the products where DryMato has a direct connection with the farm. This farm connection gives us greater visibility over the raw material journey for our guava products.",
+        subtitle: "Guava is one of the products where Drymato Foods India has a direct connection with the farm. This farm connection gives us greater visibility over the raw material journey for our guava products.",
         cta: "EXPLORE DEHYDRATED GUAVA",
         ctaLink: "/contact",
         badges: [

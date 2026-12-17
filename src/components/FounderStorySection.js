@@ -357,7 +357,7 @@ export default function FounderStorySection() {
             >
                 <Image
                     src="/poped-out--dried-tomato.png"
-                    alt="Drymato Product Finder"
+                    alt="Drymato Foods India Product Finder"
                     fill
                     sizes="(max-width: 1024px) 100vw, 55vw"
                     className="absolute inset-y-0 left-[-2%] w-[130%] h-full object-contain object-left-bottom pt-3 lg:pt-5 "
@@ -433,7 +433,7 @@ export default function FounderStorySection() {
 
                     {/* Paragraph */}
                     <p className="text-base sm:text-lg text-gray-500 leading-relaxed mb-8">
-                        Whatever you're sourcing, there's a quick way to get to it - search a specific product, browse by category, or filter by how you plan to use it.
+                        Whatever you&apos;re sourcing, there&apos;s a quick way to get to it - search a specific product, browse by category, or filter by how you plan to use it.
                     </p>
 
                     {/* Auto-rotating Finder Block - fixed height so content changes don't shift layout */}
@@ -470,7 +470,7 @@ export default function FounderStorySection() {
                     {/* Can't Find It + CTA in one line */}
                     <div className="flex items-center flex-wrap gap-5">
                         <p className="text-base sm:text-lg text-gray-500 leading-relaxed font-semibold">
-                            Can't Find It?
+                            Can&apos;t Find It?
                         </p>
                         <button onClick={() => router.push("/contact")} className="group/btn relative overflow-hidden bg-forest border-2 border-forest text-white px-8 py-3.5 rounded-xl text-xs font-extrabold tracking-widest uppercase shadow-[0_6px_20px_rgba(36,56,34,0.12)] hover:shadow-[0_8px_25px_rgba(36,56,34,0.22)] active:shadow-[0_4px_12px_rgba(36,56,34,0.15)] hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300 cursor-pointer z-10">
                             {/* Background bubble shape rising from bottom to top */}

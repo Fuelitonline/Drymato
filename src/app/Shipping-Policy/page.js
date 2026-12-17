@@ -1,11 +1,11 @@
 import ShippingClient from "./ShippingClient";
 
 export const metadata = {
-    title: "Shipping Policy | Drymato Premium Gourmet Jars",
-    description: "Read how Drymato processes, packs, and delivers orders, including delivery timelines, international shipping, and customs responsibilities.",
+    title: "Shipping Policy | Drymato Foods India Premium Gourmet Jars",
+    description: "Read how Drymato Foods India processes, packs, and delivers orders, including delivery timelines, international shipping, and customs responsibilities.",
     openGraph: {
-        title: "Shipping Policy | Drymato Premium Gourmet Jars",
-        description: "Read how Drymato processes, packs, and delivers orders, including delivery timelines, international shipping, and customs responsibilities.",
+        title: "Shipping Policy | Drymato Foods India Premium Gourmet Jars",
+        description: "Read how Drymato Foods India processes, packs, and delivers orders, including delivery timelines, international shipping, and customs responsibilities.",
         images: ["/drymato-logo.png"],
     }
 };

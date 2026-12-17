@@ -883,7 +883,7 @@ export default function ProfileClient() {
                             </PrimaryButton>
                         </div>
                         <p className="mt-5 text-[13px] text-gray-600">
-                            New to Drymato?{" "}
+                            New to Drymato Foods India?{" "}
                             <button
                                 type="button"
                                 onClick={() => openAuthModal("signup")}

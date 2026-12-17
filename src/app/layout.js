@@ -87,7 +87,7 @@ export const metadata = {
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000"
   ),
-  title: "Drymato — Dehydrated Fruits, Vegetables, Herbs & Powders",
+  title: "Drymato Foods India — Dehydrated Fruits, Vegetables, Herbs & Powders",
   description:
     "Premium dehydrated ingredients for HORECA, food manufacturing, wholesale and export.",
 };

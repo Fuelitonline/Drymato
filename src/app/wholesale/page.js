@@ -3,11 +3,11 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata = {
-    title: "Drymato Wholesale | Bulk Sun-Dried Tomatoes & Dehydrated Produce B2B Supply",
-    description: "Scale your food business with Drymato direct factory wholesale. Premium bulk sun-dried tomatoes, dehydrated garlic, onion, okra, and tomato powders for HoReCa, food manufacturers, and stockists.",
+    title: "Drymato Foods India Wholesale | Bulk Sun-Dried Tomatoes & Dehydrated Produce B2B Supply",
+    description: "Scale your food business with Drymato Foods India direct factory wholesale. Premium bulk sun-dried tomatoes, dehydrated garlic, onion, okra, and tomato powders for HoReCa, food manufacturers, and stockists.",
     openGraph: {
-        title: "Drymato Wholesale | Bulk Sun-Dried Tomatoes & Dehydrated Produce B2B Supply",
-        description: "Scale your food business with Drymato direct factory wholesale. Premium bulk sun-dried tomatoes, dehydrated garlic, onion, okra, and tomato powders for HoReCa, food manufacturers, and stockists.",
+        title: "Drymato Foods India Wholesale | Bulk Sun-Dried Tomatoes & Dehydrated Produce B2B Supply",
+        description: "Scale your food business with Drymato Foods India direct factory wholesale. Premium bulk sun-dried tomatoes, dehydrated garlic, onion, okra, and tomato powders for HoReCa, food manufacturers, and stockists.",
         images: ["/wholesale_hero_banner.png"],
     }
 };
@@ -19,7 +19,7 @@ export default function HolesalePage() {
             <div className="fixed top-15 left-0 w-full aspect-[1600/600] z-0 pointer-events-none">
                 <Image
                     src="/bulkbanner.png"
-                    alt="Drymato Bulk Wholesale Sun-Dried Tomatoes Background"
+                    alt="Drymato Foods India Bulk Wholesale Sun-Dried Tomatoes Background"
                     fill
                     priority
                     className="object-cover object-center"
@@ -53,7 +53,7 @@ export default function HolesalePage() {
 
                         {/* Description */}
                         <p className="text-forest text-sm sm:text-base lg:text-lg max-w-3xl mx-auto leading-relaxed font-medium font-poppins">
-                            Drymato supplies dehydrated fruits, vegetables, herbs and powders
+                            Drymato Foods India supplies dehydrated fruits, vegetables, herbs and powders
                             for wholesalers, distributors, food manufacturers and international buyers.
                         </p>
 

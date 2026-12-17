@@ -4,20 +4,20 @@ const title =
   "Premium Dehydrated Vegetables, Fruits & Food Ingredients manufacturer in India";
 
 const description =
-  "Discover premium dehydrated vegetables, fruits, spices, herbal powders and customized seasoning blends at Drymato. Explore onion, garlic, tomato products, vegetable flakes, powders and more. Your trusted partner for quality food ingredients, bulk supply and customized food solutions.";
+  "Discover premium dehydrated vegetables, fruits, spices, herbal powders and customized seasoning blends at Drymato Foods India. Explore onion, garlic, tomato products, vegetable flakes, powders and more. Your trusted partner for quality food ingredients, bulk supply and customized food solutions.";
 
 const socialImage = {
   url: "/tomatoDry-spreadoutside.png",
   width: 1200,
   height: 630,
-  alt: "Drymato dehydrated tomato products",
+  alt: "Drymato Foods India dehydrated tomato products",
 };
 
 export const metadata = {
   title: { absolute: title },
   description,
   keywords: [
-    "Drymato",
+    "Drymato Foods India",
     "dehydrated vegetable manufacturer in India",
     "dehydrated fruits",
     "bulk food ingredients",
@@ -32,7 +32,7 @@ export const metadata = {
     title,
     description,
     url: "/",
-    siteName: "Drymato",
+    siteName: "Drymato Foods India",
     locale: "en_IN",
     type: "website",
     images: [socialImage],

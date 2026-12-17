@@ -1,8 +1,8 @@
 import Image from "next/image";
 import { FaLeaf, FaShieldAlt, FaHandshake, FaArrowRight, FaArrowDown } from "react-icons/fa";
 
-// Set this to the same file your navbar uses for the Drymato logo
-const DRYMATO_LOGO_SRC = "/drymato-logo.png";
+// Set this to the same file your navbar uses for the Drymato Foods India logo
+const Drymato_LOGO_SRC = "/drymato-logo.png";
 
 const MANUFACTURED_PRODUCTS = [
     "Dehydrated Tomato",
@@ -88,7 +88,7 @@ export default function ManufacturingPartnerSection() {
                         <div className="relative w-full h-[250px] sm:h-[320px] lg:h-[360px] rounded-tl-[56px] rounded-br-[56px] rounded-tr-2xl rounded-bl-2xl overflow-hidden shadow-[0_20px_50px_rgba(36,56,34,0.14)]">
                             <Image
                                 src="/hero-section/guava-farm.png"
-                                alt="Guava growing on a Drymato farm"
+                                alt="Guava growing on a Drymato Foods India farm"
                                 fill
                                 sizes="(min-width: 1024px) 40vw, 100vw"
                                 className="object-cover"
@@ -126,13 +126,13 @@ export default function ManufacturingPartnerSection() {
                                     Ranthambhore Organic Agro Foods
                                 </h2>
                                 <p className="text-foreground/75 text-sm sm:text-base font-medium leading-relaxed">
-                                    Ranthambhore Organic Agro Foods, based in Sawai Madhopur, Rajasthan, is Drymato&apos;s manufacturing partner and operates the manufacturing facility responsible for the production of Drymato&apos;s dehydrated food ingredients.
+                                    Ranthambhore Organic Agro Foods, based in Sawai Madhopur, Rajasthan, is Drymato Foods India&apos;s manufacturing partner and operates the manufacturing facility responsible for the production of Drymato Foods India&apos;s dehydrated food ingredients.
                                 </p>
                             </div>
                         </div>
 
                         <p className="mt-8 font-serif text-foreground/80 text-sm sm:text-base font-bold leading-relaxed text-center md:text-left">
-                            Drymato works as the marketing and business partner, handling product marketing, customer communication, business development, enquiries and market-facing activities for the products manufactured by Ranthambhore Organic Agro Foods.
+                            Drymato Foods India works as the marketing and business partner, handling product marketing, customer communication, business development, enquiries and market-facing activities for the products manufactured by Ranthambhore Organic Agro Foods.
                         </p>
                     </div>
                 </div>
@@ -178,14 +178,14 @@ export default function ManufacturingPartnerSection() {
                         </p>
                     </InfoBlock>
 
-                    <InfoBlock icon={FaHandshake} title="Drymato — Marketing Partner">
+                    <InfoBlock icon={FaHandshake} title="Drymato Foods India — Marketing Partner">
                         <p>
-                            Drymato is the marketing and market-facing partner for products manufactured by Ranthambhore Organic Agro Foods.
+                            Drymato Foods India is the marketing and market-facing partner for products manufactured by Ranthambhore Organic Agro Foods.
                         </p>
-                        <p>Drymato is responsible for activities including:</p>
+                        <p>Drymato Foods India is responsible for activities including:</p>
                         <LeafList items={MARKETING_RESPONSIBILITIES} />
                         <p>
-                            The manufacturing of the products marketed under Drymato is undertaken through the manufacturing facility of Ranthambhore Organic Agro Foods.
+                            The manufacturing of the products marketed under Drymato Foods India is undertaken through the manufacturing facility of Ranthambhore Organic Agro Foods.
                         </p>
                     </InfoBlock>
                 </div>
@@ -212,7 +212,7 @@ export default function ManufacturingPartnerSection() {
                             <span className="block mt-3 w-10 h-[2px] bg-mustard mx-auto xl:mx-0" />
                         </div>
 
-                        {/* Flow: manufacturer -> Drymato */}
+                        {/* Flow: manufacturer -> Drymato Foods India */}
                         <div className="xl:col-span-5 flex flex-col md:flex-row items-center md:items-start xl:items-center justify-center gap-5 md:gap-6">
 
                             <div className="flex items-center gap-4 w-full max-w-sm md:w-auto md:max-w-none">
@@ -240,15 +240,15 @@ export default function ManufacturingPartnerSection() {
                             <div className="flex items-center gap-4 w-full max-w-sm md:w-auto md:max-w-none">
                                 <div className="shrink-0 w-[68px] h-[68px] sm:w-20 sm:h-20 rounded-full bg-surface flex items-center justify-center p-2.5">
                                     <Image
-                                        src={DRYMATO_LOGO_SRC}
-                                        alt="Drymato"
+                                        src={Drymato_LOGO_SRC}
+                                        alt="Drymato Foods India"
                                         width={120}
                                         height={60}
                                         className="w-full h-full object-contain"
                                     />
                                 </div>
                                 <div className="leading-snug">
-                                    <p className="font-serif text-base sm:text-lg font-bold text-white">Drymato</p>
+                                    <p className="font-serif text-base sm:text-lg font-bold text-white">Drymato Foods India</p>
                                     <p className="mt-1 flex items-start gap-1.5 text-xs sm:text-[13px] font-medium text-white/80">
                                         <FaArrowRight className="w-2.5 h-2.5 mt-[3px] text-mustard shrink-0" />
                                         Marketing, Brand &amp; Market Development
@@ -260,7 +260,7 @@ export default function ManufacturingPartnerSection() {
                         {/* Closing statement */}
                         <div className="xl:col-span-4 xl:pl-8 xl:border-l xl:border-white/20 pt-6 xl:pt-0 border-t border-white/20 xl:border-t-0">
                             <p className="text-white/85 text-xs sm:text-sm font-medium leading-relaxed text-center xl:text-left max-w-2xl mx-auto xl:max-w-none">
-                                This partnership allows Drymato to focus on building the brand and connecting with customers while manufacturing and processing activities are carried out through its manufacturing partner.
+                                This partnership allows Drymato Foods India to focus on building the brand and connecting with customers while manufacturing and processing activities are carried out through its manufacturing partner.
                             </p>
                         </div>
                     </div>

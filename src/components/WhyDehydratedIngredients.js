@@ -60,14 +60,14 @@ export default function WhyDehydratedIngredients() {
                                 {/* TODO: Add guava farm photo — guava tree branch with fruit, farm rows in background. */}
                                 <Image
                                     src="/images/farm.png"
-                                    alt="Drymato guava farms"
+                                    alt="Drymato Foods India guava farms"
                                     fill
                                     sizes="(max-width: 1024px) 45vw, 320px"
                                     className="object-cover"
                                 />
                                 <div className="absolute bottom-4 left-4 inline-flex items-center gap-1.5 bg-forest text-white text-[11px] font-semibold px-3 py-1.5 rounded-full">
                                     <MapPin className="w-3 h-3" strokeWidth={2.5} />
-                                    Drymato Guava Farms
+                                    Drymato Foods India Guava Farms
                                 </div>
                             </div>
                         </div>

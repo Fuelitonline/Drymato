@@ -44,7 +44,7 @@ const SHOWCASE = {
     },
     signup: {
         product: productById(5),
-        lead: "Join Drymato",
+        lead: "Join Drymato Foods India",
         italic: "and source with confidence.",
         text: "Create an account to shop our dehydrated vegetables, fruits and powders.",
         hidden: "translate-x-8",
@@ -53,7 +53,7 @@ const SHOWCASE = {
 
 // Title block over the image on mobile / tablet
 const MOBILE_COPY = {
-    login: { title: "Welcome back", sub: "Log in to continue to Drymato." },
+    login: { title: "Welcome back", sub: "Log in to continue to Drymato Foods India." },
     signup: { title: "Create your account", sub: "Shop our dehydrated range." },
     forgot: { title: "Reset password", sub: "Verify with a one-time code." },
 };
@@ -421,7 +421,7 @@ function LoginForm({ uid, busy, setBusy, onSuccess, onSwitch, onForgot, prefillE
 
     return (
         <>
-            <FormHeading id={`${uid}-login-title`} title="Welcome back" sub="Log in to your Drymato account." />
+            <FormHeading id={`${uid}-login-title`} title="Welcome back" sub="Log in to your Drymato Foods India account." />
 
             <form ref={formRef} onSubmit={onSubmit} noValidate className="flex flex-col gap-3.5">
                 <Field

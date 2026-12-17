@@ -12,7 +12,7 @@ import {
 } from "react-icons/fa";
 
 export const metadata = {
-    title: "Page not found | Drymato",
+    title: "Page not found | Drymato Foods India",
     description: "The page you are looking for could not be found.",
 };
 
@@ -37,7 +37,7 @@ const FLOATERS = [
 
 const QUICK_LINKS = [
     { label: "Products", href: "/product" },
-    { label: "Wholesale", href: "/holesale" },
+    { label: "Wholesale", href: "/wholesale" },
     { label: "About us", href: "/about-us" },
     { label: "Contact", href: "/contact" },
 ];

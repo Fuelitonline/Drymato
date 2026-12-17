@@ -87,7 +87,7 @@ export default function BusinessCTASection() {
                 <div className="relative w-full h-[220px] sm:h-[280px] lg:h-[240px] shrink-0">
                     <Image
                         src="/images/our-product.png"
-                        alt="Drymato dehydrated products collage"
+                        alt="Drymato Foods India dehydrated products collage"
                         fill
                         sizes="(max-width: 1024px) 100vw, 40vw"
                         className="object-contain object-left"
@@ -109,7 +109,7 @@ export default function BusinessCTASection() {
                         </div>
 
                         <h2 className="font-serif text-2xl sm:text-3xl lg:text-[32px] font-bold text-white leading-[1.2] mb-3">
-                            Join the <span className="text-mustard">Drymato</span> Family
+                            Join the <span className="text-mustard">Drymato Foods India</span> Family
                         </h2>
 
                         <p className="text-sm sm:text-base text-white/70 font-semibold leading-relaxed mb-6">
@@ -117,7 +117,7 @@ export default function BusinessCTASection() {
                         </p>
 
                         <p className="text-sm sm:text-base text-white/90 font-bold leading-relaxed mb-4">
-                            Tell Us What You're Building.
+                            Tell Us What You&apos;re Building.
                         </p>
 
                         <button

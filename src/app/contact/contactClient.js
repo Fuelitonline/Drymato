@@ -26,7 +26,7 @@
 // } from "lucide-react";
 
 // const ENQUIRY_URL = `${process.env.NEXT_PUBLIC_API_BASE_URL}/contactservice/submitEnquiry`;
-// const DOMAIN_NAME = "Drymato";
+// const DOMAIN_NAME = "Drymato Foods India";
 
 // // ---------------------------------------------------------------------------
 // // Validation (international-friendly: no country-specific rules)
@@ -179,7 +179,7 @@
 //             buttonText: "#FFFFFF",
 //             iconColor: "#FFFFFF",
 //             imageUrl: "/images/categories/vegetable-powder.png",
-//             imageAlt: "Drymato email support",
+//             imageAlt: "Drymato Foods India email support",
 //             cta: "SEND EMAIL",
 //         },
 //         {
@@ -196,7 +196,7 @@
 //             buttonText: "#FFFFFF",
 //             iconColor: "#FFFFFF",
 //             imageUrl: "/images/categories/dried-fruits.png",
-//             imageAlt: "Drymato phone support",
+//             imageAlt: "Drymato Foods India phone support",
 //             cta: whatsappLink ? "CONNECT WHATSAPP" : "CALL US",
 //         },
 //         {
@@ -215,7 +215,7 @@
 //             buttonText: "#243822",
 //             iconColor: "#243822",
 //             imageUrl: "/images/categories/dried-vegetables.png",
-//             imageAlt: "Drymato location",
+//             imageAlt: "Drymato Foods India location",
 //             cta: "VIEW LOCATION",
 //         },
 //     ].filter((card) => card.value);
@@ -240,7 +240,7 @@
 //     { title: "Supply", icon: Boxes },
 // ];
 
-// const WHY_DRYMATO = [
+// const WHY_Drymato Foods India = [
 //     { icon: Handshake, title: "B2B Supply" },
 //     { icon: Package, title: "Bulk Orders" },
 //     { icon: Tag, title: "Private Label" },
@@ -487,7 +487,7 @@
 //                             <div className="w-full lg:w-[38%] flex items-end justify-center lg:justify-start shrink-0">
 //                                 <Image
 //                                     src="/images/our-product.png"
-//                                     alt="Drymato dehydrated products"
+//                                     alt="Drymato Foods India dehydrated products"
 //                                     width={680}
 //                                     height={680}
 //                                     className="w-full max-w-[240px] sm:max-w-[300px] lg:max-w-[440px] h-auto object-contain object-left-bottom"
@@ -537,7 +537,7 @@
 //                     <div className="flex flex-col items-center text-center mb-10">
 //                         <Eyebrow>Get In Touch</Eyebrow>
 //                         <h2 className="font-serif text-2xl sm:text-3xl font-medium text-foreground">
-//                             Reach Drymato Directly
+//                             Reach Drymato Foods India Directly
 //                         </h2>
 //                     </div>
 
@@ -918,7 +918,7 @@
 //                         <div className="lg:col-span-4 w-full flex justify-center">
 //                             <Image
 //                                 src="/images/categories/dried-vegetables.png"
-//                                 alt="Drymato private label process"
+//                                 alt="Drymato Foods India private label process"
 //                                 width={550}
 //                                 height={500}
 //                                 className="w-full h-auto object-contain"
@@ -1023,7 +1023,7 @@
 //                 </div>
 
 //                 <div className="relative max-w-5xl mx-auto grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 divide-x divide-sage/30 gap-x-1 sm:gap-x-4 gap-y-6 sm:gap-y-0">
-//                     {WHY_DRYMATO.map(({ icon: Icon, title }) => (
+//                     {WHY_Drymato Foods India.map(({ icon: Icon, title }) => (
 //                         <div key={title} className="flex flex-col items-center gap-1 sm:gap-2.5 px-1 sm:px-4 first:pl-0 last:pr-0 text-center">
 //                             <Icon className="w-5 h-5 sm:w-7 sm:h-7 text-forest" strokeWidth={1.5} />
 //                             <span className="text-[10px] sm:text-xs font-bold text-foreground leading-tight">{title}</span>
@@ -1084,7 +1084,7 @@
 //                     <div className="w-full flex justify-end items-center">
 //                         <Image
 //                             src="/alldishes.png"
-//                             alt="Dishes made with Drymato ingredients"
+//                             alt="Dishes made with Drymato Foods India ingredients"
 //                             width={800}
 //                             height={700}
 //                             priority
@@ -1158,7 +1158,7 @@ import {
 } from "lucide-react";
 
 const ENQUIRY_URL = `${process.env.NEXT_PUBLIC_API_BASE_URL}/contactservice/submitEnquiry`;
-const DOMAIN_NAME = "Drymato";
+const DOMAIN_NAME = "Drymato Foods India";
 
 const COUNTRIES = Country.getAllCountries().filter(
     (c) => State.getStatesOfCountry(c.isoCode).length > 0
@@ -1331,7 +1331,7 @@ function buildContactCards({ email, phoneDisplay, whatsapp, whatsappLink, phoneT
             buttonText: "#FFFFFF",
             iconColor: "#FFFFFF",
             imageUrl: "/images/categories/vegetable-powder.png",
-            imageAlt: "Drymato email support",
+            imageAlt: "Drymato Foods India email support",
             cta: "SEND EMAIL",
         },
         {
@@ -1348,7 +1348,7 @@ function buildContactCards({ email, phoneDisplay, whatsapp, whatsappLink, phoneT
             buttonText: "#FFFFFF",
             iconColor: "#FFFFFF",
             imageUrl: "/images/categories/dried-fruits.png",
-            imageAlt: "Drymato phone support",
+            imageAlt: "Drymato Foods India phone support",
             cta: whatsappLink ? "CONNECT WHATSAPP" : "CALL US",
         },
         {
@@ -1367,7 +1367,7 @@ function buildContactCards({ email, phoneDisplay, whatsapp, whatsappLink, phoneT
             buttonText: "#243822",
             iconColor: "#243822",
             imageUrl: "/images/categories/dried-vegetables.png",
-            imageAlt: "Drymato location",
+            imageAlt: "Drymato Foods India location",
             cta: "VIEW LOCATION",
         },
     ].filter((card) => card.value);
@@ -1702,7 +1702,7 @@ export default function ContactUsPage() {
                     <div className="flex flex-col items-center text-center mb-10">
                         <Eyebrow>Get In Touch</Eyebrow>
                         <h2 className="font-serif text-2xl sm:text-3xl font-medium text-foreground">
-                            Reach Drymato Directly
+                            Reach Drymato Foods India Directly
                         </h2>
                     </div>
 
@@ -2104,7 +2104,7 @@ export default function ContactUsPage() {
                         <div className="lg:col-span-4 w-full flex justify-center">
                             <Image
                                 src="/images/categories/dried-vegetables.png"
-                                alt="Drymato private label process"
+                                alt="Drymato Foods India private label process"
                                 width={550}
                                 height={500}
                                 className="w-full h-auto object-contain"
@@ -2270,7 +2270,7 @@ export default function ContactUsPage() {
                     <div className="w-full flex justify-end items-center">
                         <Image
                             src="/alldishes.png"
-                            alt="Dishes made with Drymato ingredients"
+                            alt="Dishes made with Drymato Foods India ingredients"
                             width={800}
                             height={700}
                             priority

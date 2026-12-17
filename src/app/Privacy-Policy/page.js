@@ -1,11 +1,11 @@
 import PrivacyClient from "./PrivacyClient";
 
 export const metadata = {
-    title: "Privacy Policy | Drymato Premium Gourmet Jars",
-    description: "Learn about how Drymato collects, protects, and handles your personal data. We are dedicated to ensuring your trust and details remain completely secure.",
+    title: "Privacy Policy | Drymato Foods India Premium Gourmet Jars",
+    description: "Learn about how Drymato Foods India collects, protects, and handles your personal data. We are dedicated to ensuring your trust and details remain completely secure.",
     openGraph: {
-        title: "Privacy Policy | Drymato Premium Gourmet Jars",
-        description: "Learn about how Drymato collects, protects, and handles your personal data.",
+        title: "Privacy Policy | Drymato Foods India Premium Gourmet Jars",
+        description: "Learn about how Drymato Foods India collects, protects, and handles your personal data.",
         images: ["/drymato-logo.png"],
     }
 };

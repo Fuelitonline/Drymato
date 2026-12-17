@@ -355,7 +355,7 @@ export default function WhyDrymatos() {
                         <div className="flex items-center gap-2 mb-3">
                             <Leaf className="w-4 h-4 text-forest" strokeWidth={2} />
                             <span className="text-[11px] font-bold tracking-[0.2em] uppercase text-forest">
-                                Why Partner With Drymato
+                                Why Partner With Drymato Foods India
                             </span>
                         </div>
 
@@ -366,7 +366,7 @@ export default function WhyDrymatos() {
                         </h2>
 
                         <p className="text-sm text-foreground/65 leading-[1.75] max-w-md mb-8">
-                            We don't just supply ingredients, we build long-term partnerships. With reliable logistics, flexible packaging and consistent quality, Drymato is your ideal partner in the global food industry.
+                            We don&apos;t just supply ingredients, we build long-term partnerships. With reliable logistics, flexible packaging and consistent quality, Drymato Foods India is your ideal partner in the global food industry.
                         </p>
 
                         <a

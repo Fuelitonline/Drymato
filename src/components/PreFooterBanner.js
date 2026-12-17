@@ -183,7 +183,7 @@ export default function PreFooterBanner() {
                     {/* Text and CTA buttons */}
                     <div className="space-y-4 sm:space-y-5 w-full">
                         <h2 className="text-2xl xs:text-3xl sm:text-4xl lg:text-[52px] font-bold text-foreground leading-[1.17] tracking-tight font-sans">
-                            Let's Build Your <br />
+                            Let&apos;s Build Your <br />
                             Ingredient Supply.
                         </h2>
                         <p className="text-xs xs:text-sm sm:text-base text-foreground/70 font-semibold max-w-sm mx-auto sm:mx-0">
@@ -196,7 +196,7 @@ export default function PreFooterBanner() {
                                 </p>
                             </div>
                         </div>
-                        
+
                         {/* Button Container */}
                         <div className="flex flex-row items-center justify-center sm:justify-start gap-2 xs:gap-3 sm:gap-4 pt-2 w-full">
                             <a
@@ -228,7 +228,7 @@ export default function PreFooterBanner() {
                 <div className="w-full h-full min-h-[300px] lg:min-h-[400px] relative flex justify-end items-stretch z-15">
                     <Image
                         src="/alldishes.png"
-                        alt="Dishes made with Drymato ingredients"
+                        alt="Dishes made with Drymato Foods India ingredients"
                         fill
                         sizes="(max-width: 1024px) 100vw, 50vw"
                         className="w-full h-full object-cover object-left"
