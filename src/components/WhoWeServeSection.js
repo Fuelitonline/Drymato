@@ -116,7 +116,7 @@ export default function WhoWeServeSection() {
                         </h2>
 
                         <p className="text-foreground/70 text-sm sm:text-base leading-relaxed max-w-md mx-auto lg:mx-0 font-medium">
-                            Drymato works with businesses across different stages of the food and ingredient supply chain.
+                            Drymato Foods India works with businesses across different stages of the food and ingredient supply chain.
                         </p>
                     </div>
 

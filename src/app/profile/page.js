@@ -1,7 +1,7 @@
 import ProfileClient from "./ProfileClient";
 
 export const metadata = {
-    title: "My Profile | Drymato",
+    title: "My Profile | Drymato Foods India",
     robots: { index: false, follow: false },
 };
 

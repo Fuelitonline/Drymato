@@ -36,7 +36,7 @@ export default function AboutHeroSection() {
             <div className="absolute inset-0 z-0">
                 <img
                     src="/images/about-banner.png"
-                    alt="Drymato dehydrated ingredients"
+                    alt="Drymato Foods India dehydrated ingredients"
                     className="w-full h-full object-cover"
                 />
             </div>
@@ -52,7 +52,7 @@ export default function AboutHeroSection() {
                         <path strokeLinecap="round" strokeLinejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" />
                     </svg>
                     <span className="text-xs sm:text-sm font-extrabold tracking-[0.2em] uppercase">
-                        About Drymato
+                        About Drymato Foods India
                     </span>
                 </div>
 
@@ -65,7 +65,7 @@ export default function AboutHeroSection() {
                 {/* Subheading - lighter weight than before */}
                 <div className="space-y-3 mb-8">
                     <p className="text-sm sm:text-base text-foreground/80 font-medium leading-relaxed max-w-2xl mx-auto">
-                        At Drymato, we believe good ingredients begin with the right source.
+                        At Drymato Foods India, we believe good ingredients begin with the right source.
                     </p>
                     <p className="text-sm sm:text-base text-foreground/80 font-medium leading-relaxed max-w-2xl mx-auto">
                         We bring together farm sourcing, carefully selected raw materials, dehydration, processing and B2B supply to create dependable dehydrated ingredients for kitchens, food businesses and global markets.

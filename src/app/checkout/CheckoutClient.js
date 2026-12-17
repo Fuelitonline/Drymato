@@ -735,7 +735,7 @@ import { useCart } from "@/context/CartContext";
 import { useAuth, apiRequest, validators } from "@/context/AuthContext";
 
 const SUBMIT_ENDPOINT = "/enquiry/submitcart";
-const DOMAIN = process.env.NEXT_PUBLIC_STORE_NAME || "Drymato";
+const DOMAIN = process.env.NEXT_PUBLIC_STORE_NAME || "Drymato Foods India";
 const DEFAULT_COUNTRY = "IN";
 
 const NAME_RE = /^[\p{L}][\p{L}\p{M} .'-]*$/u;

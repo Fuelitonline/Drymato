@@ -178,8 +178,8 @@
 //         answer: "Standard domestic wholesale orders dispatch within 3–5 business days. International container orders (FCL/LCL) typically require 7–14 days depending on custom specifications."
 //     },
 //     {
-//         question: "Are Drymato products certified for food safety?",
-//         answer: "Yes, all Drymato products are processed under strict hygiene standards adhering to ISO and HACCP guidelines, accompanied by Certificate of Analysis (COA) per batch."
+//         question: "Are Drymato Foods India products certified for food safety?",
+//         answer: "Yes, all Drymato Foods India products are processed under strict hygiene standards adhering to ISO and HACCP guidelines, accompanied by Certificate of Analysis (COA) per batch."
 //     }
 // ];
 
@@ -473,10 +473,10 @@
 //                             Elevate Your Culinary Operations With Direct Bulk Supply
 //                         </h2>
 //                         <p className="text-gray-700 text-base sm:text-lg leading-relaxed font-medium font-poppins">
-//                             Drymato is a trusted producer of premium sun-dried tomatoes and dehydrated ingredients. We cater directly to wholesale buyers, food processing plants, HoReCa chains, and retail food distributors seeking consistent quality, deep natural flavor, and reliable supply contracts.
+//                             Drymato Foods India is a trusted producer of premium sun-dried tomatoes and dehydrated ingredients. We cater directly to wholesale buyers, food processing plants, HoReCa chains, and retail food distributors seeking consistent quality, deep natural flavor, and reliable supply contracts.
 //                         </p>
 //                         <p className="text-gray-600 text-sm sm:text-base leading-relaxed font-poppins">
-//                             Whether you need bulk vacuum-sealed 5 KG bags for fast-paced commercial kitchens or multi-ton monthly contract shipments of pure garlic and onion powders, Drymato provides customized solutions built around your exact specs.
+//                             Whether you need bulk vacuum-sealed 5 KG bags for fast-paced commercial kitchens or multi-ton monthly contract shipments of pure garlic and onion powders, Drymato Foods India provides customized solutions built around your exact specs.
 //                         </p>
 
 //                         <div className="pt-4 flex flex-wrap gap-4 font-poppins">
@@ -502,7 +502,7 @@
 //                         <div className="relative w-full h-[380px] sm:h-[440px] rounded-tl-[5rem] rounded-br-[5rem] overflow-hidden shadow-2xl border-4 border-white group">
 //                             <Image
 //                                 src="/wholesale_bulk_packaging.png"
-//                                 alt="Drymato Wholesale Bulk Vacuum Packaging"
+//                                 alt="Drymato Foods India Wholesale Bulk Vacuum Packaging"
 //                                 fill
 //                                 className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
 //                             />
@@ -551,7 +551,7 @@
 //                 </div>
 //             </section>
 
-//             {/* SECTION 2: WHY WORK WITH DRYMATO WHOLESALE */}
+//             {/* SECTION 2: WHY WORK WITH Drymato Foods India WHOLESALE */}
 //             <section className="bg-gradient-to-b from-[#a50808] via-[#be1212] to-[#8b0606] text-white pt-36 pb-36 relative overflow-hidden z-10 font-poppins">
 //                 {/* Top Wave Divider */}
 //                 <div className="absolute top-0 left-0 w-full overflow-hidden leading-[0] z-20">
@@ -566,10 +566,10 @@
 //                 <div className="max-w-7xl mx-auto px-6 relative z-10">
 //                     <div className="text-center mb-16 max-w-2xl mx-auto space-y-4 reveal-fade-up">
 //                         <span className="text-white font-black tracking-widest text-[10px] uppercase bg-white/10 border border-white/20 px-4 py-2 rounded-full inline-block backdrop-blur-md font-poppins">
-//                             The Drymato Advantage
+//                             The Drymato Foods India Advantage
 //                         </span>
 //                         <h2 className="text-3xl sm:text-4xl lg:text-5xl font-poppins font-bold tracking-tight text-white uppercase">
-//                             Why Choose Drymato Wholesale
+//                             Why Choose Drymato Foods India Wholesale
 //                         </h2>
 //                         <p className="text-red-100/90 text-sm sm:text-base font-semibold leading-relaxed font-poppins">
 //                             Designed to streamline your supply chain, preserve authentic flavor, and maximize your profitability.
@@ -780,7 +780,7 @@
 //                             <div className="relative h-[260px] sm:h-[320px] lg:h-[340px] rounded-2xl overflow-hidden border-2 border-white/30 shadow-xl group">
 //                                 <Image
 //                                     src="/wholesale_private_label.png"
-//                                     alt="Drymato Private Label Custom Packaging"
+//                                     alt="Drymato Foods India Private Label Custom Packaging"
 //                                     fill
 //                                     className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
 //                                 />
@@ -1301,7 +1301,7 @@ const WHOLESALE_CATEGORIES = [
         bgColor: "#f3e8df",
         iconColor: "#a50808",
         imageUrl: "/images/categories/dried-fruits.png",
-        imageAlt: "Drymato dehydrated fruits",
+        imageAlt: "Drymato Foods India dehydrated fruits",
         items: "Lemon • Pineapple • Orange • Guava • Mango • Banana • Apple & more",
     },
     {
@@ -1313,7 +1313,7 @@ const WHOLESALE_CATEGORIES = [
         bgColor: "#e5eadf",
         iconColor: "#5f6b3f",
         imageUrl: "/images/categories/dried-vegetables.png",
-        imageAlt: "Drymato dehydrated vegetables",
+        imageAlt: "Drymato Foods India dehydrated vegetables",
         items: "Tomato • Onion • Garlic • Carrot • Beetroot • Okra • Mushroom & more",
     },
     {
@@ -1325,7 +1325,7 @@ const WHOLESALE_CATEGORIES = [
         bgColor: "#e1e9e5",
         iconColor: "#527263",
         imageUrl: "/images/categories/fruit-powder.png",
-        imageAlt: "Drymato dehydrated herbs and greens",
+        imageAlt: "Drymato Foods India dehydrated herbs and greens",
         items: "Mint • Coriander • Basil • Oregano • Rosemary • Thyme & more",
     },
     {
@@ -1337,7 +1337,7 @@ const WHOLESALE_CATEGORIES = [
         bgColor: "#f0e7d2",
         iconColor: "#8b7040",
         imageUrl: "/images/categories/vegetable-powder.png",
-        imageAlt: "Drymato dehydrated ingredient powders",
+        imageAlt: "Drymato Foods India dehydrated ingredient powders",
         items: "Tomato • Onion • Garlic • Ginger • Beetroot • Spinach • Coriander & more",
     },
 ];
@@ -1739,7 +1739,7 @@ export default function WholesaleClient() {
                         {/* Main Description */}
                         <p className="text-gray-700 text-base sm:text-lg leading-relaxed font-medium font-poppins">
                             Whether you are sourcing ingredients for resale, food production,
-                            hospitality or international distribution, Drymato works around
+                            hospitality or international distribution, Drymato Foods India works around
                             your product and quantity requirements.
                         </p>
 
@@ -1826,7 +1826,7 @@ export default function WholesaleClient() {
 
                             <Image
                                 src="/wholesale_bulk_packaging.png"
-                                alt="Drymato Wholesale Bulk Vacuum Packaging"
+                                alt="Drymato Foods India Wholesale Bulk Vacuum Packaging"
                                 fill
                                 className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                             />
@@ -2028,7 +2028,7 @@ export default function WholesaleClient() {
                 <div className="relative z-10 w-full max-w-[460px] aspect-[4/5] rounded-tl-[6rem] rounded-br-[6rem] rounded-tr-[1.5rem] rounded-bl-[1.5rem] overflow-hidden border-4 border-white shadow-2xl">
                     <Image
                         src="/hero-section/dehydrated-food.png"
-                        alt="Drymato bulk dehydrated ingredients"
+                        alt="Drymato Foods India bulk dehydrated ingredients"
                         fill
                         sizes="(max-width: 1024px) 100vw, 460px"
                         className="object-cover"
@@ -2196,7 +2196,7 @@ export default function WholesaleClient() {
                             </h2>
 
                             <p className="text-sm sm:text-base text-[#4f5b4b] leading-7 max-w-md">
-                                For applicable products, Drymato can discuss private-label
+                                For applicable products, Drymato Foods India can discuss private-label
                                 requirements across:
                             </p>
 
@@ -2318,7 +2318,7 @@ export default function WholesaleClient() {
                 >
                     <Image
                         src="/poped-out--dried-tomato.png"
-                        alt="Drymato custom requirements"
+                        alt="Drymato Foods India custom requirements"
                         fill
                         sizes="(max-width: 1024px) 100vw, 55vw"
                         className="absolute inset-y-0 left-[-2%] w-[130%] h-full object-contain object-left-bottom pt-3 lg:pt-5"

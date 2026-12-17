@@ -1,11 +1,11 @@
 import TermsClient from "./TermsClient";
 
 export const metadata = {
-    title: "Terms & Conditions | Drymato Premium Gourmet Jars",
-    description: "Read the Terms and Conditions for ordering, shipping, and refunds of Drymato premium sun-dried tomato gourmet jars.",
+    title: "Terms & Conditions | Drymato Foods India Premium Gourmet Jars",
+    description: "Read the Terms and Conditions for ordering, shipping, and refunds of Drymato Foods India premium sun-dried tomato gourmet jars.",
     openGraph: {
-        title: "Terms & Conditions | Drymato Premium Gourmet Jars",
-        description: "Read the Terms and Conditions for ordering, shipping, and refunds of Drymato premium sun-dried tomato gourmet jars.",
+        title: "Terms & Conditions | Drymato Foods India Premium Gourmet Jars",
+        description: "Read the Terms and Conditions for ordering, shipping, and refunds of Drymato Foods India premium sun-dried tomato gourmet jars.",
         images: ["/drymato-logo.png"],
     }
 };
@@ -29,7 +29,7 @@ export default function TermsAndConditionsPage() {
                         Terms & Conditions
                     </h1>
                     <p className="text-foreground/80 text-sm sm:text-base font-medium leading-relaxed max-w-2xl mx-auto">
-                        Please review the terms governing website orders, shipping procedures, product freshness guarantees, and support policies for Drymato.
+                        Please review the terms governing website orders, shipping procedures, product freshness guarantees, and support policies for Drymato Foods India.
                     </p>
                 </div>
             </section>

@@ -201,7 +201,7 @@ function SectionHeading({ inView, wide = false, className = "" }) {
             <p
                 className={`mt-5 border-l-4 border-mustard pl-5 text-foreground/75 text-base sm:text-lg font-medium leading-relaxed ${wide ? "max-w-xl" : "max-w-md"}`}
             >
-                DryMato ingredients are designed for far more than one industry.
+                Drymato Foods India ingredients are designed for far more than one industry.
             </p>
         </div>
     );

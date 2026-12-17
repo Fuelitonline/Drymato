@@ -580,7 +580,7 @@ const SORT_OPTIONS = [
 ];
 
 const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL;
-const STORE_DOMAIN = "Drymato";
+const STORE_DOMAIN = "Drymato Foods India";
 const FALLBACK_IMAGE = "/drymato-logo.png";
 
 // Query-param names sent to the backend. If your backend uses other names, change ONLY these.
@@ -1217,7 +1217,7 @@ export default function ProductClient() {
                 <div className="relative w-full h-[38vh] sm:h-[42vh] lg:h-[46vh] min-h-[280px]">
                     <Image
                         src="/product-hero-banner.png"
-                        alt="Drymato Dehydrated Products"
+                        alt="Drymato Foods India Dehydrated Products"
                         fill
                         priority
                         className="object-cover object-center"

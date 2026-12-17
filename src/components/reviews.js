@@ -30,7 +30,7 @@
 //         rating: 5,
 //         avatar: "SJ",
 //         avatarBg: "bg-amber-100 text-amber-800",
-//         text: "Drymato has completely changed my pasta game! The richness of the slow-dried flavor is unmatched by any store-bought brand. Every bite bursts with intense tomato goodness."
+//         text: "Drymato Foods India has completely changed my pasta game! The richness of the slow-dried flavor is unmatched by any store-bought brand. Every bite bursts with intense tomato goodness."
 //     },
 //     {
 //         id: 4,
@@ -39,7 +39,7 @@
 //         rating: 5,
 //         avatar: "ER",
 //         avatarBg: "bg-sky-100 text-sky-800",
-//         text: "Not only do they taste incredible, but the vibrant color and texture of Drymato tomatoes make every dish look like a work of art. The quality is visible at first glance."
+//         text: "Not only do they taste incredible, but the vibrant color and texture of Drymato Foods India tomatoes make every dish look like a work of art. The quality is visible at first glance."
 //     },
 //     {
 //         id: 5,
@@ -202,8 +202,8 @@
 //                         {/* Moving Text Ticker (Marquee) at Top Left */}
 //                         <div className="absolute bottom-12 left-4 z-20 bg-white/10 backdrop-blur-md border border-white/20 px-4 py-1.5 rounded-full overflow-hidden w-[180px] md:w-[240px] shadow-sm select-none">
 //                             <div className="flex w-max animate-reviews-marquee gap-8 text-[9px] md:text-[10px] font-black tracking-[2px] uppercase text-white/90">
-//                                 <span>TESTIMONIALS • REVIEWS • CLIENT FEEDBACK • DRYMATO</span>
-//                                 <span>TESTIMONIALS • REVIEWS • CLIENT FEEDBACK • DRYMATO</span>
+//                                 <span>TESTIMONIALS • REVIEWS • CLIENT FEEDBACK • Drymato Foods India</span>
+//                                 <span>TESTIMONIALS • REVIEWS • CLIENT FEEDBACK • Drymato Foods India</span>
 //                             </div>
 //                         </div>
 //                         {/* Inner Clickable Video Container */}
@@ -392,7 +392,7 @@ const REVIEWS = [
         rating: 4,
         avatar: "AF",
         avatarBg: "bg-forest/10 text-forest",
-        text: "Drymato's range of dehydrated vegetables has simplified our sourcing completely. Consistent quality across every batch, and the bulk packaging makes distribution effortless."
+        text: "Drymato Foods India's range of dehydrated vegetables has simplified our sourcing completely. Consistent quality across every batch, and the bulk packaging makes distribution effortless."
     },
     {
         id: 2,
@@ -410,7 +410,7 @@ const REVIEWS = [
         rating: 5,
         avatar: "SJ",
         avatarBg: "bg-amber-100 text-amber-800",
-        text: "Drymato has completely changed how I stock my pantry! The flavor retention across their dried fruits and vegetables is unmatched by anything store-bought."
+        text: "Drymato Foods India has completely changed how I stock my pantry! The flavor retention across their dried fruits and vegetables is unmatched by anything store-bought."
     },
     {
         id: 4,
@@ -582,8 +582,8 @@ export default function Reviews() {
                         {/* Moving Text Ticker (Marquee) at Top Left */}
                         <div className="absolute bottom-12 left-4 z-20 bg-white/10 backdrop-blur-md border border-white/20 px-4 py-1.5 rounded-full overflow-hidden w-[180px] md:w-[240px] shadow-sm select-none">
                             <div className="flex w-max animate-reviews-marquee gap-8 text-[9px] md:text-[10px] font-black tracking-[2px] uppercase text-white/90">
-                                <span>TESTIMONIALS • REVIEWS • CLIENT FEEDBACK • DRYMATO</span>
-                                <span>TESTIMONIALS • REVIEWS • CLIENT FEEDBACK • DRYMATO</span>
+                                <span>TESTIMONIALS • REVIEWS • CLIENT FEEDBACK • Drymato Foods India</span>
+                                <span>TESTIMONIALS • REVIEWS • CLIENT FEEDBACK • Drymato Foods India</span>
                             </div>
                         </div>
                         {/* Inner Clickable Video Container */}

@@ -383,7 +383,7 @@ export default function Footer() {
                             <Link href="/" className="relative group block w-max">
                                 <Image
                                     src="/drymato-logo.png"
-                                    alt="Drymato Logo"
+                                    alt="Drymato Foods India"
                                     width={165}
                                     height={72}
                                     className="object-contain h-28 w-auto transition-transform duration-500 group-hover:scale-105"
@@ -423,7 +423,7 @@ export default function Footer() {
                             {[
                                 { name: "About us", href: "/about-us" },
                                 { name: "Why choose us", href: "/why-choose-us" },
-                                { name: "Wholesale", href: "/holesale" },
+                                { name: "Wholesale", href: "/wholesale" },
                                 { name: "Export", href: "/export" },
                                 { name: "Contact Us", href: "/contact" },
                                 { name: "FAQs", href: "/faq" }
@@ -542,7 +542,7 @@ export default function Footer() {
             <div className="border-t border-sage/15 pt-8 my-4 text-xs relative">
                 <div className="container mx-auto px-6 sm:px-12 lg:px-24 flex flex-col sm:flex-row justify-center items-center gap-4 text-gray-400">
                     <p className="font-semibold select-none">
-                        &copy; 2026 Drymato. All Rights Reserved. From Farm to Screen, Crafted by Fuel It Online.
+                        &copy; 2026 Drymato Foods India. All Rights Reserved. From Farm to Screen, Crafted by Fuel It Online.
                     </p>
                 </div>
             </div>

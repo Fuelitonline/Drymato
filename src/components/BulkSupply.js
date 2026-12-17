@@ -63,7 +63,7 @@ export default function BulkSupply() {
                         </h2>
 
                         <p className="text-sm text-foreground/65 leading-[1.8] max-w-md mb-8">
-                            Whether you need ingredients for a restaurant chain, manufacturing facility, wholesale business or export order, DryMato works with commercial-volume requirements.
+                            Whether you need ingredients for a restaurant chain, manufacturing facility, wholesale business or export order, Drymato Foods India works with commercial-volume requirements.
                         </p>
 
                         <a

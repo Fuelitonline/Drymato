@@ -175,7 +175,7 @@ export default function WhatDrymatoDoes() {
                     <div className="flex items-center gap-2 mb-3">
                         <Leaf className="w-4 h-4 text-forest" strokeWidth={2} />
                         <span className="text-xs font-bold tracking-[0.2em] uppercase text-forest">
-                            What Drymato Does
+                            What Drymato Foods India Does
                         </span>
                     </div>
 
@@ -184,7 +184,7 @@ export default function WhatDrymatoDoes() {
                     </h2>
 
                     <p className="text-sm sm:text-base text-foreground/65 leading-[1.7] max-w-2xl font-sans mb-6">
-                        DryMato brings together sourcing, processing, dehydration, quality selection, packaging and B2B supply to deliver versatile dehydrated ingredients.
+                        Drymato Foods India brings together sourcing, processing, dehydration, quality selection, packaging and B2B supply to deliver versatile dehydrated ingredients.
                     </p>
 
                     <Link

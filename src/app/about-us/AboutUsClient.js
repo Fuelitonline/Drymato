@@ -222,7 +222,7 @@
 //                         <div className="w-full h-full relative animate-float-slow">
 //                             <Image
 //                                 src="/jaar/sunflower-oil-smalljaar.png"
-//                                 alt="Drymato Olive Oil Tomato Jar"
+//                                 alt="Drymato Foods India Olive Oil Tomato Jar"
 //                                 fill
 //                                 className="object-contain"
 //                             />
@@ -246,7 +246,7 @@
 //                         <div className="w-full h-full relative animate-float-slow-reverse">
 //                             <Image
 //                                 src="/jaar/oliver-oil-smalljaar.png"
-//                                 alt="Drymato Sunflower Oil Tomato Jar"
+//                                 alt="Drymato Foods India Sunflower Oil Tomato Jar"
 //                                 fill
 //                                 className="object-contain"
 //                             />
@@ -369,7 +369,7 @@
 //                         </h2>
 
 //                         <p className="text-gray-600 text-base sm:text-lg font-semibold leading-relaxed max-w-xl">
-//                             At Drymato, we believe real food comes from nature and time. We handpick the freshest ripe tomatoes and naturally sun-dry them to preserve their authentic flavor, texture, and nutrition.
+//                             At Drymato Foods India, we believe real food comes from nature and time. We handpick the freshest ripe tomatoes and naturally sun-dry them to preserve their authentic flavor, texture, and nutrition.
 //                         </p>
 
 //                         <div className="border-t border-orange-100 pt-5 max-w-xl">
@@ -385,7 +385,7 @@
 //                         <div className="absolute right-[-24px] sm:right-[-48px] lg:right-[-96px] xl:right-[-150px] w-[115%] sm:w-[125%] lg:w-[160%] xl:w-[180%] h-[100%] sm:h-[105%] lg:h-[120%] xl:h-[130%] z-10 hover:scale-[1.02] transition-transform duration-500">
 //                             <Image
 //                                 src="/spread_tomato.png"
-//                                 alt="Drymato gourmet jar tilted left"
+//                                 alt="Drymato Foods India gourmet jar tilted left"
 //                                 fill
 //                                 className="object-contain object-right"
 //                             />
@@ -488,7 +488,7 @@
 //                 </div>
 //             </section>
 
-//             {/* SECTION 3: HOW DRYMATO STARTED */}
+//             {/* SECTION 3: HOW Drymato Foods India STARTED */}
 //             <section className="relative w-full pt-24 pb-24 md:pt-32 md:pb-32 bg-gradient-to-b from-[#fff8f0] to-[#fff3e5] z-10 overflow-hidden">
 //                 {/* Top Wave Divider */}
 //                 <div className="absolute top-0 left-0 w-full overflow-hidden leading-[0] z-20">
@@ -536,7 +536,7 @@
 //                             The Solution
 //                         </span>
 //                         <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 font-poppins tracking-tight leading-tight">
-//                             How Drymato Started
+//                             How Drymato Foods India Started
 //                         </h2>
 
 //                         <div className="space-y-4 text-gray-600 text-[15px] sm:text-base leading-relaxed font-semibold">
@@ -547,7 +547,7 @@
 //                                 The result was a product that became instantly flavorful, incredibly convenient, shelf-stable, and extremely easy to use. No more washing, slicing, or quick rotting.
 //                             </p>
 //                             <p>
-//                                 Today, Drymato is growing into a complete range of naturally cured, sun-dried kitchen essentials designed to bring premium, intense Mediterranean flavor to modern homes.
+//                                 Today, Drymato Foods India is growing into a complete range of naturally cured, sun-dried kitchen essentials designed to bring premium, intense Mediterranean flavor to modern homes.
 //                             </p>
 //                         </div>
 //                     </div>
@@ -603,7 +603,7 @@
 //                         <div className="absolute left-[2%] sm:left-[5%] md:left-[8%] lg:left-[-10%] xl:left-[-14%] bottom-[8%] sm:bottom-[10%] z-10 w-40 h-40 sm:w-60 sm:h-60 md:w-64 md:h-64 drop-shadow-[0_15px_30px_rgba(0,0,0,0.15)] hover:scale-105 transition-transform duration-500 animate-float-slow transform -rotate-6">
 //                             <Image
 //                                 src="/garlic_powder-removebg.png"
-//                                 alt="Drymato Dehydrated Garlic Powder Pouch"
+//                                 alt="Drymato Foods India Dehydrated Garlic Powder Pouch"
 //                                 fill
 //                                 className="object-contain"
 //                             />
@@ -613,7 +613,7 @@
 //                         <div className="relative z-20 w-52 h-52 sm:w-76 sm:h-76 md:w-80 md:h-80 drop-shadow-[0_20px_45px_rgba(0,0,0,0.22)] hover:scale-105 transition-transform duration-500 animate-float-slow-reverse -mt-20 sm:-mt-24">
 //                             <Image
 //                                 src="/powder.png"
-//                                 alt="Drymato Dehydrated Tomato Powder Pouch"
+//                                 alt="Drymato Foods India Dehydrated Tomato Powder Pouch"
 //                                 fill
 //                                 className="object-contain"
 //                             />
@@ -623,7 +623,7 @@
 //                         <div className="absolute right-[2%] sm:right-[5%] md:right-[8%] lg:right-[-10%] xl:right-[-18%] bottom-[8%] sm:bottom-[10%] z-30 w-40 h-40 sm:w-68 sm:h-68 md:w-82 md:h-72 drop-shadow-[0_15px_30px_rgba(0,0,0,0.15)] hover:scale-105 transition-transform duration-500 animate-float-slow transform rotate-6">
 //                             <Image
 //                                 src="/onion_powder-removebg.png"
-//                                 alt="Drymato Dehydrated Onion Powder Pouch"
+//                                 alt="Drymato Foods India Dehydrated Onion Powder Pouch"
 //                                 fill
 //                                 className="object-contain"
 //                             />
@@ -852,7 +852,7 @@
 
 //                         <div className="space-y-4 text-gray-600 text-sm sm:text-base leading-relaxed font-semibold">
 //                             <p>
-//                                 At Drymato, we believe that culinary excellence is not about adding artificial shortcuts, but rather concentrating what nature already does perfectly. By utilizing slow sun-curing dehydration, we carefully draw out the excess moisture, isolating and amplifying the natural sugars, vitamins, and savory umami notes inside each vine tomato.
+//                                 At Drymato Foods India, we believe that culinary excellence is not about adding artificial shortcuts, but rather concentrating what nature already does perfectly. By utilizing slow sun-curing dehydration, we carefully draw out the excess moisture, isolating and amplifying the natural sugars, vitamins, and savory umami notes inside each vine tomato.
 //                             </p>
 //                             <p>
 //                                 We stand for pure, honest ingredients that serve dual purposes: making delicious gourmet foods instantly accessible, and reducing daily kitchen preparation times with zero food waste.
@@ -867,7 +867,7 @@
 //                         <div className="zoom-wrapper absolute w-[90%] h-[85%] rounded-tl-[70px] rounded-br-[70px] rounded-tr-2xl rounded-bl-2xl overflow-hidden shadow-[0_20px_45px_rgba(227,28,37,0.06)] border border-orange-100/30 z-10">
 //                             <Image
 //                                 src="/jaar/oiled-opened-jaarSpread.png"
-//                                 alt="Drymato marinated tomatoes product showcase"
+//                                 alt="Drymato Foods India marinated tomatoes product showcase"
 //                                 fill
 //                                 className="object-cover image-zoom"
 //                             />
@@ -971,7 +971,7 @@
 //                     </p>
 
 //                     <div className="pt-4">
-//                         <span className="text-xs font-black uppercase tracking-widest text-[#a50808] block">The Drymato Promise</span>
+//                         <span className="text-xs font-black uppercase tracking-widest text-[#a50808] block">The Drymato Foods India Promise</span>
 //                         <span className="text-[10px] font-bold text-gray-400 uppercase tracking-widest mt-1 block">Pure. Natural. Honest.</span>
 //                     </div>
 //                 </div>
@@ -1303,7 +1303,7 @@ export default function AboutUsClient() {
                         <div className="w-full h-full relative animate-float-slow">
                             <Image
                                 src="/jaar/sunflower-oil-smalljaar.png"
-                                alt="Drymato Olive Oil Tomato Jar"
+                                alt="Drymato Foods India Olive Oil Tomato Jar"
                                 fill
                                 className="object-contain"
                             />
@@ -1326,7 +1326,7 @@ export default function AboutUsClient() {
                         <div className="w-full h-full relative animate-float-slow-reverse">
                             <Image
                                 src="/jaar/oliver-oil-smalljaar.png"
-                                alt="Drymato Sunflower Oil Tomato Jar"
+                                alt="Drymato Foods India Sunflower Oil Tomato Jar"
                                 fill
                                 className="object-contain"
                             />
@@ -1387,7 +1387,7 @@ export default function AboutUsClient() {
                     <div className="max-w-2xl space-y-4 text-foreground/70 font-medium text-sm sm:text-base leading-relaxed">
 
                         <p>
-                            Drymato is based in Rajasthan, India, with access to agricultural sourcing networks and food-processing capabilities.
+                            Drymato Foods India is based in Rajasthan, India, with access to agricultural sourcing networks and food-processing capabilities.
                         </p>
 
                         <p>
@@ -1420,7 +1420,7 @@ export default function AboutUsClient() {
                         </h2>
 
                         <p className="text-foreground/75 text-base sm:text-lg font-medium leading-relaxed max-w-md">
-                            Four principles shape how Drymato sources, processes and supplies dehydrated ingredients for food businesses.
+                            Four principles shape how Drymato Foods India sources, processes and supplies dehydrated ingredients for food businesses.
                         </p>
 
                         {/* Approach points — one per line, hairline-divided */}
@@ -1450,7 +1450,7 @@ export default function AboutUsClient() {
                         <div className="absolute right-[-24px] sm:right-[-48px] lg:right-[-96px] xl:right-[-150px] w-[115%] sm:w-[125%] lg:w-[160%] xl:w-[180%] h-[100%] sm:h-[105%] lg:h-[120%] xl:h-[130%] z-10 hover:scale-[1.02] transition-transform duration-500">
                             <Image
                                 src="/spread_tomato.png"
-                                alt="Drymato gourmet jar tilted left"
+                                alt="Drymato Foods India gourmet jar tilted left"
                                 fill
                                 className="object-contain object-right"
                             />
@@ -1600,7 +1600,7 @@ export default function AboutUsClient() {
                         <div className="absolute left-[2%] sm:left-[5%] md:left-[8%] lg:left-[-10%] xl:left-[-14%] bottom-[8%] sm:bottom-[10%] z-10 w-40 h-40 sm:w-60 sm:h-60 md:w-64 md:h-64 drop-shadow-[0_15px_30px_rgba(0,0,0,0.15)] hover:scale-105 transition-transform duration-500 animate-float-slow transform -rotate-6">
                             <Image
                                 src="/garlic_powder-removebg.png"
-                                alt="Drymato Dehydrated Garlic Powder Pouch"
+                                alt="Drymato Foods India Dehydrated Garlic Powder Pouch"
                                 fill
                                 className="object-contain"
                             />
@@ -1610,7 +1610,7 @@ export default function AboutUsClient() {
                         <div className="relative z-20 w-52 h-52 sm:w-76 sm:h-76 md:w-80 md:h-80 drop-shadow-[0_20px_45px_rgba(0,0,0,0.22)] hover:scale-105 transition-transform duration-500 animate-float-slow-reverse -mt-20 sm:-mt-24">
                             <Image
                                 src="/powder.png"
-                                alt="Drymato Dehydrated Tomato Powder Pouch"
+                                alt="Drymato Foods India Dehydrated Tomato Powder Pouch"
                                 fill
                                 className="object-contain"
                             />
@@ -1620,7 +1620,7 @@ export default function AboutUsClient() {
                         <div className="absolute right-[2%] sm:right-[5%] md:right-[8%] lg:right-[-10%] xl:right-[-18%] bottom-[8%] sm:bottom-[10%] z-30 w-40 h-40 sm:w-68 sm:h-68 md:w-82 md:h-72 drop-shadow-[0_15px_30px_rgba(0,0,0,0.15)] hover:scale-105 transition-transform duration-500 animate-float-slow transform rotate-6">
                             <Image
                                 src="/onion_powder-removebg.png"
-                                alt="Drymato Dehydrated Onion Powder Pouch"
+                                alt="Drymato Foods India Dehydrated Onion Powder Pouch"
                                 fill
                                 className="object-contain"
                             />
@@ -1631,7 +1631,7 @@ export default function AboutUsClient() {
             </section> */}
 
 
-            {/* HOW DRYMATO STARTED / PRODUCT PHILOSOPHY */}
+            {/* HOW Drymato Foods India STARTED / PRODUCT PHILOSOPHY */}
             <section className="relative w-full py-16 md:py-20 bg-surface z-10 overflow-hidden">
                 <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
 
@@ -1738,7 +1738,7 @@ export default function AboutUsClient() {
                     <div className="absolute inset-0 z-0">
                         <Image
                             src="/hero-section/guava-farm.png"
-                            alt="Drymato guava farm"
+                            alt="Drymato Foods India guava farm"
                             fill
                             className="object-cover"
                         />
@@ -1779,7 +1779,7 @@ export default function AboutUsClient() {
 
                             {/* Paragraph */}
                             <p className="text-white/85 text-sm sm:text-base font-medium leading-relaxed mb-4">
-                                For guava, Drymato has a direct connection with the farm.
+                                For guava, Drymato Foods India has a direct connection with the farm.
                             </p>
 
                             {/* Flow steps */}
@@ -2095,7 +2095,7 @@ export default function AboutUsClient() {
                         <div className="relative w-full h-[380px] sm:h-[460px] lg:h-[520px] rounded-tl-[140px] rounded-br-[140px] rounded-tr-3xl rounded-bl-3xl overflow-hidden border-[8px] border-white shadow-[0_25px_60px_rgba(36,56,34,0.18)] zoom-wrapper">
                             <Image
                                 src="/images/farm.png"
-                                alt="Drymato farm"
+                                alt="Drymato Foods India farm"
                                 fill
                                 className="object-cover image-zoom"
                             />
@@ -2106,7 +2106,7 @@ export default function AboutUsClient() {
                             <div className="w-full h-full relative animate-float-slow">
                                 <Image
                                     src="/jaar/jaarslightroatateview.png"
-                                    alt="Drymato dehydrated tomato jar"
+                                    alt="Drymato Foods India dehydrated tomato jar"
                                     fill
                                     className="object-contain"
                                 />
@@ -2135,7 +2135,7 @@ export default function AboutUsClient() {
                         <div className="relative pl-7 border-l-4 border-brick">
                             <FaQuoteLeft className="absolute -top-1 -left-[22px] w-9 h-9 p-2 rounded-full bg-surface text-brick" />
                             <p className="text-forest text-lg sm:text-xl font-semibold leading-relaxed">
-                                Our vision is to build Drymato into a reliable Indian platform for dehydrated ingredients — connecting agricultural produce with food businesses in India and international markets.
+                                Our vision is to build Drymato Foods India into a reliable Indian platform for dehydrated ingredients — connecting agricultural produce with food businesses in India and international markets.
                             </p>
                         </div>
 
@@ -2323,7 +2323,7 @@ export default function AboutUsClient() {
             <span className="hidden sm:block h-px w-16 sm:w-24 bg-[#243822]/20" />
 
             <p className="font-serif italic text-[#a50808] text-xl sm:text-2xl lg:text-3xl text-center">
-                That&apos;s the Drymato way.
+                That&apos;s the Drymato Foods India way.
             </p>
 
             <span className="hidden sm:block h-px w-16 sm:w-24 bg-[#243822]/20" />

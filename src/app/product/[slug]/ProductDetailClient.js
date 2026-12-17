@@ -46,8 +46,8 @@
 
 // // ---- BACKEND CONFIG ----
 // const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL;
-// const STORE_DOMAIN = "Drymato";
-// const FALLBACK_IMAGE = "/drymato-logo.png";
+// const STORE_DOMAIN = "Drymato Foods India";
+// const FALLBACK_IMAGE = "/Drymato Foods India-logo.png";
 
 // // Backend field names. When the real names are final, change ONLY these lists.
 // const FIELD_KEYS = {
@@ -109,7 +109,7 @@
 //     { label: "Shelf Life", value: "6-8 months", match: /shelf/i, icon: FaRegClock },
 //     { label: "Origin Country", value: "India", match: /origin|country/i, icon: FaGlobeAmericas },
 //     { label: "Additives", value: "No Added Additives or Preservatives", match: /additive|preservative/i, icon: FaLeaf },
-//     { label: "FSSAI Licence", value: `Licence held by Drymato — License Number: ${FSSAI_NUMBER}`, match: /fssai/i, icon: FaCheck },
+//     { label: "FSSAI Licence", value: `Licence held by Drymato Foods India — License Number: ${FSSAI_NUMBER}`, match: /fssai/i, icon: FaCheck },
 // ];
 
 // const isRemote = (src) => /^https?:\/\//.test(src);
@@ -1030,7 +1030,7 @@
 //             setSubmitting(true);
 //             setSubmitStatus(null);
 
-//             // Sends Authorization: Bearer <drymato_token> and handles multipart correctly
+//             // Sends Authorization: Bearer <Drymato Foods India_token> and handles multipart correctly
 //             await apiRequest("/review/createReview", {
 //                 method: "POST",
 //                 body: formData,
@@ -1283,7 +1283,7 @@
 //                         <div className="mt-8 flex items-center gap-4 rounded-xl border border-gray-100 p-4">
 //                             <Image src={FSSAI_LOGO} alt="FSSAI" width={56} height={56} className="w-14 h-auto object-contain shrink-0" />
 //                             <div className="min-w-0">
-//                                 <p className="text-sm font-semibold text-gray-900">FSSAI licence held by Drymato</p>
+//                                 <p className="text-sm font-semibold text-gray-900">FSSAI licence held by Drymato Foods India</p>
 //                                 <p className="text-xs text-gray-500 mt-0.5">License Number: {FSSAI_NUMBER}</p>
 //                             </div>
 //                         </div>
@@ -2039,7 +2039,7 @@ import Modal from "@/components/Modal";
 
 // ---- BACKEND CONFIG ----
 const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL;
-const STORE_DOMAIN = "Drymato";
+const STORE_DOMAIN = "Drymato Foods India";
 const FALLBACK_IMAGE = "/drymato-logo.png";
 
 // Backend field names. When the real names are final, change ONLY these lists.
@@ -3121,7 +3121,7 @@ function ProductDetailView({ catalogProduct }) {
             setSubmitting(true);
             setSubmitStatus(null);
 
-            // Sends Authorization: Bearer <drymato_token> and handles multipart correctly
+            // Sends Authorization: Bearer <Drymato Foods India_token> and handles multipart correctly
             await apiRequest("/review/createReview", {
                 method: "POST",
                 body: formData,
@@ -3341,7 +3341,7 @@ function ProductDetailView({ catalogProduct }) {
                                         className="w-11 h-auto object-contain shrink-0"
                                     />}
                                     <div className="min-w-0">
-                                        <p className="text-sm font-semibold text-gray-900">FSSAI licence held by Drymato</p>
+                                        <p className="text-sm font-semibold text-gray-900">FSSAI licence held by Drymato Foods India</p>
                                         <p className="text-xs text-gray-500 mt-0.5 break-all">Licence number: {FSSAI_NUMBER}</p>
                                     </div>
                                 </div>

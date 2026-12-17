@@ -1,11 +1,11 @@
 import ReturnsClient from "./ReturnsClient";
 
 export const metadata = {
-    title: "Returns & Refunds | Drymato Premium Gourmet Jars",
-    description: "Read Drymato's returns and refunds information, including how to raise a request for your order.",
+    title: "Returns & Refunds | Drymato Foods India Premium Gourmet Jars",
+    description: "Read Drymato Foods India's returns and refunds information, including how to raise a request for your order.",
     openGraph: {
-        title: "Returns & Refunds | Drymato Premium Gourmet Jars",
-        description: "Read Drymato's returns and refunds information, including how to raise a request for your order.",
+        title: "Returns & Refunds | Drymato Foods India Premium Gourmet Jars",
+        description: "Read Drymato Foods India's returns and refunds information, including how to raise a request for your order.",
         images: ["/drymato-logo.png"],
     }
 };
@@ -28,7 +28,7 @@ export default function ReturnsRefundsPage() {
                         Returns & Refunds
                     </h1>
                     <p className="text-foreground/80 text-sm sm:text-base font-medium leading-relaxed max-w-2xl mx-auto">
-                        Understand how returns, replacements, and refunds work for your Drymato orders.
+                        Understand how returns, replacements, and refunds work for your Drymato Foods India orders.
                     </p>
                 </div>
             </section>

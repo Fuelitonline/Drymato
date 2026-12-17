@@ -54,7 +54,7 @@ export default function OurSourcing() {
 
                         <Image
                             src="/hero-section/guava-farm.png"
-                            alt="Drymato Guava Farms"
+                            alt="Drymato Foods India Guava Farms"
                             fill
                             sizes="(max-width: 1024px) 90vw, 25vw"
                             className="object-cover"
@@ -66,7 +66,7 @@ export default function OurSourcing() {
                                 strokeWidth={2.2}
                             />
 
-                            Drymato Guava Farms
+                            Drymato Foods India Guava Farms
                         </div>
                     </div>
 
@@ -166,7 +166,7 @@ export default function OurSourcing() {
                     {/* Background Image */}
                     <Image
                         src="/images/farm-banner.png"
-                        alt="Drymato Guava Farms Background"
+                        alt="Drymato Foods India Guava Farms Background"
                         fill
                         className="object-cover object-center pointer-events-none select-none"
                     />

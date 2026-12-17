@@ -232,7 +232,7 @@
 //                         </h2>
 //                         <div className="w-20 h-1 bg-[#a50808] mt-4 rounded-full" />
 //                         <p className="mt-4 text-xs sm:text-sm md:text-base text-gray-600 font-semibold leading-relaxed">
-//                             Drymato is the trusted supplier of premium sun-dried tomatoes for hotels, restaurants, catering businesses, food brands, and manufacturing industries. We offer flexible packaging, consistent quality, and customized recipe blends.
+//                             Drymato Foods India is the trusted supplier of premium sun-dried tomatoes for hotels, restaurants, catering businesses, food brands, and manufacturing industries. We offer flexible packaging, consistent quality, and customized recipe blends.
 //                         </p>
 //                     </div>
 
@@ -609,7 +609,7 @@ export default function OurProducts() {
                         <div className="w-full lg:w-[38%] flex items-end justify-start shrink-0 -translate-x-4 lg:-translate-x-6 translate-y-4 lg:translate-y-8">
                             <Image
                                 src="/images/our-product.png"
-                                alt="Drymato dehydrated products"
+                                alt="Drymato Foods India dehydrated products"
                                 width={680}
                                 height={680}
                                 className="w-full max-w-[280px] sm:max-w-[340px] lg:max-w-[720px] h-auto max-h-[28vh] lg:max-h-[68vh] object-contain object-left-bottom"
@@ -633,7 +633,7 @@ export default function OurProducts() {
                             </h2>
 
                             <p className="mt-4 text-sm md:text-base text-white/75 leading-relaxed max-w-2xl font-sans">
-                                Drymato delivers farm-fresh, ultra-consistent dehydrated and marinated vegetables solutions crafted for commercial kitchens, food manufacturers, and enterprise distributors worldwide.
+                                Drymato Foods India delivers farm-fresh, ultra-consistent dehydrated and marinated vegetables solutions crafted for commercial kitchens, food manufacturers, and enterprise distributors worldwide.
                             </p>
 
                             <Link

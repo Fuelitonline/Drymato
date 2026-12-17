@@ -39,12 +39,12 @@
 
 //     // FAQ items data list
 //     const faqItems = [
-//         // 1. General / About Drymato
+//         // 1. General / About Drymato Foods India
 //         {
 //             id: 1,
 //             category: "general",
-//             question: "What is Drymato?",
-//             answer: "Drymato offers premium dehydrated tomato products made from carefully selected farm-fresh tomatoes, naturally dried to preserve their rich flavor, color, and nutritional value."
+//             question: "What is Drymato Foods India?",
+//             answer: "Drymato Foods India offers premium dehydrated tomato products made from carefully selected farm-fresh tomatoes, naturally dried to preserve their rich flavor, color, and nutritional value."
 //         },
 //         {
 //             id: 2,
@@ -73,7 +73,7 @@
 //         {
 //             id: 6,
 //             category: "general",
-//             question: "Are Drymato products suitable for vegetarians?",
+//             question: "Are Drymato Foods India products suitable for vegetarians?",
 //             answer: "Yes. All our products are 100% vegetarian."
 //         },
 //         {
@@ -85,7 +85,7 @@
 //         {
 //             id: 8,
 //             category: "general",
-//             question: "How long do Drymato products last?",
+//             question: "How long do Drymato Foods India products last?",
 //             answer: "When stored properly in a cool and dry place, our products typically have a shelf life of up to 12 months."
 //         },
 //         {
@@ -98,7 +98,7 @@
 //             id: 10,
 //             category: "general",
 //             question: "Are your products suitable for commercial kitchens?",
-//             answer: "Yes. Drymato products are widely suitable for restaurants, cafés, cloud kitchens, caterers, bakeries, and food manufacturers."
+//             answer: "Yes. Drymato Foods India products are widely suitable for restaurants, cafés, cloud kitchens, caterers, bakeries, and food manufacturers."
 //         },
 
 //         // 2. Product & Packaging
@@ -161,7 +161,7 @@
 //         {
 //             id: 20,
 //             category: "bulk",
-//             question: "Can food manufacturers source ingredients from Drymato?",
+//             question: "Can food manufacturers source ingredients from Drymato Foods India?",
 //             answer: "Absolutely. We supply dehydrated ingredients suitable for food processing applications."
 //         },
 
@@ -227,7 +227,7 @@
 //         {
 //             id: 27,
 //             category: "future",
-//             question: "Will Drymato launch more dehydrated vegetables?",
+//             question: "Will Drymato Foods India launch more dehydrated vegetables?",
 //             answer: "Yes. We are continuously developing new dehydrated vegetable products for retail and industrial applications."
 //         },
 //         {
@@ -259,7 +259,7 @@
 //         {
 //             id: 32,
 //             category: "orders",
-//             question: "How can I contact Drymato?",
+//             question: "How can I contact Drymato Foods India?",
 //             answer: (
 //                 <div className="space-y-3">
 //                     <p className="text-gray-600 font-medium">Get in touch directly with our sales and support team:</p>
@@ -272,11 +272,11 @@
 //                             +91 8000897238
 //                         </a>
 //                         <a
-//                             href="mailto:hello@drymato.com"
+//                             href="mailto:hello@Drymato Foods India.com"
 //                             className="inline-flex items-center justify-center gap-2 bg-white hover:bg-red-50 border border-gray-200 hover:border-red-200 text-gray-700 hover:text-red-700 px-4 py-3 rounded-xl transition-all duration-300 shadow-sm font-bold text-sm cursor-pointer"
 //                         >
 //                             <FaEnvelope className="text-[#a50808] w-4 h-4" />
-//                             hello@drymato.com
+//                             hello@Drymato Foods India.com
 //                         </a>
 //                     </div>
 //                 </div>
@@ -339,7 +339,7 @@
 //             <div className="fixed top-15 left-0 w-full h-[90vh] z-0 pointer-events-none">
 //                 <Image
 //                     src="/banner sun dried.png"
-//                     alt="Drymato Premium Dehydrated Background"
+//                     alt="Drymato Foods India Premium Dehydrated Background"
 //                     fill
 //                     priority
 //                     className="object-cover object-center"
@@ -468,7 +468,7 @@
 //                                             {copiedPhone ? <FaCheck className="text-green-400" /> : <FaCopy className="text-gray-400" />}
 //                                         </button>
 //                                         <button
-//                                             onClick={() => copyToClipboard("hello@drymato.com", "email")}
+//                                             onClick={() => copyToClipboard("hello@Drymato Foods India.com", "email")}
 //                                             className="w-full flex items-center justify-between bg-white/5 hover:bg-white/10 border border-white/10 hover:border-white/25 px-4 py-2.5 rounded-xl text-xs font-semibold text-gray-200 transition-all duration-300 cursor-pointer"
 //                                         >
 //                                             <span className="flex items-center gap-2"><FaEnvelope className="text-amber-400" /> Email Support</span>
@@ -705,12 +705,12 @@
 
 //     // FAQ items data list
 //     const faqItems = [
-//         // 1. General / About Drymato
+//         // 1. General / About Drymato Foods India
 //         {
 //             id: 1,
 //             category: "general",
-//             question: "What is Drymato?",
-//             answer: "Drymato offers premium dehydrated tomato products made from carefully selected farm-fresh tomatoes, naturally dried to preserve their rich flavor, color, and nutritional value."
+//             question: "What is Drymato Foods India?",
+//             answer: "Drymato Foods India offers premium dehydrated tomato products made from carefully selected farm-fresh tomatoes, naturally dried to preserve their rich flavor, color, and nutritional value."
 //         },
 //         {
 //             id: 2,
@@ -739,7 +739,7 @@
 //         {
 //             id: 6,
 //             category: "general",
-//             question: "Are Drymato products suitable for vegetarians?",
+//             question: "Are Drymato Foods India products suitable for vegetarians?",
 //             answer: "Yes. All our products are 100% vegetarian."
 //         },
 //         {
@@ -751,7 +751,7 @@
 //         {
 //             id: 8,
 //             category: "general",
-//             question: "How long do Drymato products last?",
+//             question: "How long do Drymato Foods India products last?",
 //             answer: "When stored properly in a cool and dry place, our products typically have a shelf life of up to 12 months."
 //         },
 //         {
@@ -764,7 +764,7 @@
 //             id: 10,
 //             category: "general",
 //             question: "Are your products suitable for commercial kitchens?",
-//             answer: "Yes. Drymato products are widely suitable for restaurants, cafés, cloud kitchens, caterers, bakeries, and food manufacturers."
+//             answer: "Yes. Drymato Foods India products are widely suitable for restaurants, cafés, cloud kitchens, caterers, bakeries, and food manufacturers."
 //         },
 
 //         // 2. Product & Packaging
@@ -827,7 +827,7 @@
 //         {
 //             id: 20,
 //             category: "bulk",
-//             question: "Can food manufacturers source ingredients from Drymato?",
+//             question: "Can food manufacturers source ingredients from Drymato Foods India?",
 //             answer: "Absolutely. We supply dehydrated ingredients suitable for food processing applications."
 //         },
 
@@ -893,7 +893,7 @@
 //         {
 //             id: 27,
 //             category: "future",
-//             question: "Will Drymato launch more dehydrated vegetables?",
+//             question: "Will Drymato Foods India launch more dehydrated vegetables?",
 //             answer: "Yes. We are continuously developing new dehydrated vegetable products for retail and industrial applications."
 //         },
 //         {
@@ -925,7 +925,7 @@
 //         {
 //             id: 32,
 //             category: "orders",
-//             question: "How can I contact Drymato?",
+//             question: "How can I contact Drymato Foods India?",
 //             answer: (
 //                 <div className="space-y-3">
 //                     <p className="text-foreground/80 font-medium">Get in touch directly with our sales and support team:</p>
@@ -938,11 +938,11 @@
 //                             +91 8000897238
 //                         </a>
 //                         <a
-//                             href="mailto:hello@drymato.com"
+//                             href="mailto:hello@Drymato Foods India.com"
 //                             className="inline-flex items-center justify-center gap-2 bg-background hover:bg-[#f1ebdc] border border-forest/10 text-forest px-4 py-3 rounded-xl transition-all duration-300 shadow-sm font-bold text-sm cursor-pointer"
 //                         >
 //                             <FaEnvelope className="text-sage w-4 h-4" />
-//                             hello@drymato.com
+//                             hello@Drymato Foods India.com
 //                         </a>
 //                     </div>
 //                 </div>
@@ -1005,7 +1005,7 @@
 //             <div className="fixed top-15 left-0 w-full h-[90vh] z-0 pointer-events-none">
 //                 <Image
 //                     src="/banner sun dried.png"
-//                     alt="Drymato Premium Dehydrated Background"
+//                     alt="Drymato Foods India Premium Dehydrated Background"
 //                     fill
 //                     priority
 //                     className="object-cover object-center"
@@ -1123,7 +1123,7 @@
 //                                             {copiedPhone ? <FaCheck className="text-green-300" /> : <FaCopy className="text-surface/60" />}
 //                                         </button>
 //                                         <button
-//                                             onClick={() => copyToClipboard("hello@drymato.com", "email")}
+//                                             onClick={() => copyToClipboard("hello@Drymato Foods India.com", "email")}
 //                                             className="w-full flex items-center justify-between bg-surface/10 hover:bg-surface/20 border border-surface/15 px-4 py-2.5 rounded-xl text-xs font-semibold text-surface transition-all duration-300 cursor-pointer"
 //                                         >
 //                                             <span className="flex items-center gap-2"><FaEnvelope className="text-sage" /> Email Support</span>
@@ -1465,7 +1465,7 @@ export default function FaqClient() {
             <div className="fixed top-15 left-0 w-full h-[90vh] z-0 pointer-events-none">
                 <Image
                     src="/banner sun dried.png"
-                    alt="Drymato Premium Dehydrated Background"
+                    alt="Drymato Foods India Premium Dehydrated Background"
                     fill
                     priority
                     className="object-cover object-center"

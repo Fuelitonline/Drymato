@@ -210,31 +210,31 @@
 //     const comparisonPoints = [
 //         {
 //             feature: "Flavor Density",
-//             drymato: "Ultra-concentrated, rich natural umami with zero added moisture.",
+//             Drymato Foods India: "Ultra-concentrated, rich natural umami with zero added moisture.",
 //             fresh: "High water content (94%), diluted taste, requires hours of simmering.",
 //             icon: GiTomato
 //         },
 //         {
 //             feature: "Prep Waste",
-//             drymato: "0% waste. Pre-washed, pre-sorted, and 100% usable right out of the jar.",
+//             Drymato Foods India: "0% waste. Pre-washed, pre-sorted, and 100% usable right out of the jar.",
 //             fresh: "Up to 40% waste from stems, seeds, skin trimmings, and daily spoilage.",
 //             icon: FaTrashAlt
 //         },
 //         {
 //             feature: "Shelf Life",
-//             drymato: "Stable at room temperature for months. No cold storage required.",
+//             Drymato Foods India: "Stable at room temperature for months. No cold storage required.",
 //             fresh: "Highly perishable. Spoils in days and requires continuous refrigeration.",
 //             icon: FaClock
 //         },
 //         {
 //             feature: "Consistency",
-//             drymato: "Uniform taste and texture profile in every batch, all year round.",
+//             Drymato Foods India: "Uniform taste and texture profile in every batch, all year round.",
 //             fresh: "Highly variable sugar and water levels depending on harvest season.",
 //             icon: FaCheckCircle
 //         },
 //         // {
 //         //     feature: "Prep Labor",
-//         //     drymato: "Instant. Zero chopping, sorting, or boiling needed, saving kitchen hours.",
+//         //     Drymato Foods India: "Instant. Zero chopping, sorting, or boiling needed, saving kitchen hours.",
 //         //     fresh: "Labor-intensive. Demands continuous washing, skinning, and slicing.",
 //         //     icon: FaUtensils
 //         // }
@@ -246,7 +246,7 @@
 //             <div className="fixed top-0 left-0 w-full h-[80vh] z-0 pointer-events-none">
 //                 <Image
 //                     src="/tomatoField1.jpeg"
-//                     alt="Drymato Tomato Field Background"
+//                     alt="Drymato Foods India Tomato Field Background"
 //                     fill
 //                     priority
 //                     className="object-cover object-[center_35%]"
@@ -262,7 +262,7 @@
 //                         Why Choose Us
 //                     </h1>
 //                     <p className="text-gray-300 text-sm sm:text-base font-semibold leading-relaxed max-w-2xl mx-auto font-poppins">
-//                         Discover the premium standard of Drymato. From farm-fresh harvesting to kitchen-ready convenience, learn why chefs and culinary professionals choose our sun-cured tomatoes.
+//                         Discover the premium standard of Drymato Foods India. From farm-fresh harvesting to kitchen-ready convenience, learn why chefs and culinary professionals choose our sun-cured tomatoes.
 //                     </p>
 //                 </div>
 //             </section>
@@ -394,7 +394,7 @@
 //                                 </h1>
 
 //                                 <p className="text-gray-600 text-base sm:text-lg font-semibold leading-relaxed max-w-xl">
-//                                     We help modern kitchens cook faster with zero wastage. Drymato concentrates the rich profile of hand-harvested vine tomatoes, delivering consistent restaurant-grade flavor in seconds.
+//                                     We help modern kitchens cook faster with zero wastage. Drymato Foods India concentrates the rich profile of hand-harvested vine tomatoes, delivering consistent restaurant-grade flavor in seconds.
 //                                 </p>
 
 //                                 {/* Editorial quote board */}
@@ -414,7 +414,7 @@
 //                                 <div className="zoom-wrapper group relative w-full lg:left-[-30px] h-[90%] lg:h-[105%] rounded-tl-[8rem] lg:rounded-tl-[12rem] rounded-tr-[6rem] lg:rounded-tr-[10rem] rounded-br-[6rem] lg:rounded-br-[10rem] rounded-bl-none overflow-hidden shadow-[0_25px_50px_rgba(0,0,0,0.12)] z-10">
 //                                     <Image
 //                                         src="/spread_tomato.png"
-//                                         alt="Drymato gourmet sun-cured tomato spread"
+//                                         alt="Drymato Foods India gourmet sun-cured tomato spread"
 //                                         fill
 //                                         className="object-cover image-zoom"
 //                                     />
@@ -466,7 +466,7 @@
 //                                     </span>
 //                                 </h2>
 //                                 <p className="text-red-100/90 text-base font-medium leading-relaxed max-w-md font-poppins">
-//                                     Cafes, restaurants, and catering operations rely on high kitchen efficiency and tight cost control. Drymato offers direct bottom-line advantages.
+//                                     Cafes, restaurants, and catering operations rely on high kitchen efficiency and tight cost control. Drymato Foods India offers direct bottom-line advantages.
 //                                 </p>
 
 //                                 {/* Decorative badge box */}
@@ -540,7 +540,7 @@
 //                                 Product Profile
 //                             </span>
 //                             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 font-poppins tracking-tight">
-//                                 The Pure Drymato Standard
+//                                 The Pure Drymato Foods India Standard
 //                             </h2>
 //                             <p className="text-gray-500 font-semibold text-sm sm:text-base leading-relaxed font-poppins">
 //                                 No artificial compromises. We align gourmet culinary standards with shelf stability and absolute convenience.
@@ -775,10 +775,10 @@
 //                                 The Culinary Compare
 //                             </span>
 //                             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white font-poppins tracking-tight leading-tight">
-//                                 How Drymato <span className="text-[#a50808]">Stands Out</span>
+//                                 How Drymato Foods India <span className="text-[#a50808]">Stands Out</span>
 //                             </h2>
 //                             <p className="text-gray-300 font-semibold text-sm sm:text-base leading-relaxed max-w-xl mx-auto font-poppins">
-//                                 A professional-grade comparison showing why top cafes, chefs, and home cooks choose Drymato over standard fresh tomatoes.
+//                                 A professional-grade comparison showing why top cafes, chefs, and home cooks choose Drymato Foods India over standard fresh tomatoes.
 //                             </p>
 //                         </div>
 
@@ -788,7 +788,7 @@
 //                                 <div className="flex items-center gap-3 bg-emerald-950/80 border border-emerald-800/40 px-5 py-3 rounded-full w-max shadow-sm">
 //                                     <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse shadow-[0_0_8px_rgba(16,185,129,0.5)]" />
 //                                     <h3 className="text-sm font-black tracking-widest uppercase text-emerald-300">
-//                                         Drymato Sun-Cured (0% Waste)
+//                                         Drymato Foods India Sun-Cured (0% Waste)
 //                                     </h3>
 //                                 </div>
 //                             </div>
@@ -814,15 +814,15 @@
 //                                         key={index}
 //                                         className="editorial-card comparison-card group relative grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center bg-white hover:bg-gradient-to-br hover:from-white hover:to-[#fffdfb] p-6 sm:p-8 lg:p-10 rounded-[2.5rem] border border-orange-100/20 hover:border-[#a50808]/15 shadow-[0_15px_40px_rgba(194,65,12,0.02)] hover:shadow-[0_25px_60px_rgba(165,8,8,0.06)] hover:-translate-y-1.5 transition-all duration-500 font-poppins"
 //                                     >
-//                                         {/* Drymato Column (Left) */}
+//                                         {/* Drymato Foods India Column (Left) */}
 //                                         <div className="col-span-1 lg:col-span-5 flex items-start gap-4 text-left p-4 rounded-2xl bg-emerald-50/10 border border-transparent group-hover:border-emerald-100/20 group-hover:bg-emerald-50/20 transition-all duration-300 border-l-4 border-l-emerald-500">
 //                                             <div className="w-11 h-11 rounded-full bg-emerald-100 border border-emerald-200 flex items-center justify-center text-emerald-600 shrink-0 shadow-sm mt-0.5 group-hover:scale-110 transition-transform duration-300">
 //                                                 <FaCheck className="w-4.5 h-4.5" />
 //                                             </div>
 //                                             <div className="space-y-1">
-//                                                 <h4 className="text-xs font-black tracking-widest uppercase text-emerald-700 lg:hidden mb-1">Drymato Advantages</h4>
+//                                                 <h4 className="text-xs font-black tracking-widest uppercase text-emerald-700 lg:hidden mb-1">Drymato Foods India Advantages</h4>
 //                                                 <p className="text-sm sm:text-base font-bold text-gray-800 leading-relaxed">
-//                                                     {item.drymato}
+//                                                     {item.Drymato Foods India}
 //                                                 </p>
 //                                             </div>
 //                                         </div>
@@ -868,11 +868,11 @@
 //                                     Partnerships
 //                                 </span>
 //                                 <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 font-poppins tracking-tight leading-tight">
-//                                     Partner with Drymato. <br />
+//                                     Partner with Drymato Foods India. <br />
 //                                     <span className="text-[#a50808]">Elevate Your Menu.</span>
 //                                 </h2>
 //                                 <p className="text-gray-600 font-semibold text-sm sm:text-base leading-relaxed max-w-xl">
-//                                     Join cafes, restaurants, food manufacturers, and home chefs who trust Drymato for premium, waste-free flavor. Get in touch with us to request catalog samples or customized B2B wholesale prices.
+//                                     Join cafes, restaurants, food manufacturers, and home chefs who trust Drymato Foods India for premium, waste-free flavor. Get in touch with us to request catalog samples or customized B2B wholesale prices.
 //                                 </p>
 
 //                                 {/* Contact Details Cards */}
@@ -892,7 +892,7 @@
 //                                     </Link>
 
 //                                     <Link
-//                                         href="mailto:hello@drymato.com"
+//                                         href="mailto:hello@Drymato Foods India.com"
 //                                         className="flex items-center gap-4 p-4.5 rounded-2xl bg-white border border-orange-100/70 hover:border-[#a50808]/45 shadow-sm hover:shadow-[0_12px_24px_rgba(165,8,8,0.06)] hover:-translate-y-1 transition-all duration-300 group/item"
 //                                     >
 //                                         <div className="w-11 h-11 rounded-xl bg-red-50 flex items-center justify-center text-[#a50808] shrink-0 shadow-inner">
@@ -900,7 +900,7 @@
 //                                         </div>
 //                                         <div>
 //                                             <p className="text-[10px] text-gray-400 font-extrabold uppercase tracking-wider">Email Inquiries</p>
-//                                             <p className="text-sm text-gray-800 font-black">hello@drymato.com</p>
+//                                             <p className="text-sm text-gray-800 font-black">hello@Drymato Foods India.com</p>
 //                                         </div>
 //                                     </Link>
 
@@ -913,12 +913,12 @@
 //                                         </div>
 //                                         <div>
 //                                             <p className="text-[10px] text-gray-400 font-extrabold uppercase tracking-wider">Catalog Website</p>
-//                                             <p className="text-sm text-gray-800 font-black font-poppins">www.drymato.com</p>
+//                                             <p className="text-sm text-gray-800 font-black font-poppins">www.Drymato Foods India.com</p>
 //                                         </div>
 //                                     </Link> */}
 
 //                                     <Link
-//                                         href="https://instagram.com/drymato_"
+//                                         href="https://instagram.com/Drymato Foods India_"
 //                                         target="_blank"
 //                                         className="flex items-center gap-4 p-4.5 rounded-2xl bg-white border border-orange-100/70 hover:border-[#a50808]/45 shadow-sm hover:shadow-[0_12px_24px_rgba(165,8,8,0.06)] hover:-translate-y-1 transition-all duration-300 group/item"
 //                                     >
@@ -927,7 +927,7 @@
 //                                         </div>
 //                                         <div>
 //                                             <p className="text-[10px] text-gray-400 font-extrabold uppercase tracking-wider">Instagram</p>
-//                                             <p className="text-sm text-gray-800 font-black">@drymato_</p>
+//                                             <p className="text-sm text-gray-800 font-black">@Drymato Foods India_</p>
 //                                         </div>
 //                                     </Link>
 //                                 </div>
@@ -954,7 +954,7 @@
 //                                 <div className="zoom-wrapper absolute w-[85%] h-[80%] rounded-2xl overflow-hidden shadow-[0_15px_35px_rgba(165,8,8,0.05)] border border-orange-100/20 z-10">
 //                                     <Image
 //                                         src="/dry-tomato-jaarspread.png"
-//                                         alt="Drymato wholesale product display"
+//                                         alt="Drymato Foods India wholesale product display"
 //                                         fill
 //                                         className="object-cover image-zoom"
 //                                     />
@@ -1264,7 +1264,7 @@ export default function WhyChooseUsClient() {
                 <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none select-none">
                     <Image
                         src="/images/why-choose-banner.png"
-                        alt="Drymato Sourcing & Supply Banner"
+                        alt="Drymato Foods India Sourcing & Supply Banner"
                         fill
                         priority
                         className="object-cover object-right"
@@ -1295,7 +1295,7 @@ export default function WhyChooseUsClient() {
                                 <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-forest/10 border border-forest/20">
                                     <Leaf className="w-3.5 h-3.5 text-forest" strokeWidth={2.2} />
                                     <span className="text-[10px] sm:text-[11px] font-bold tracking-[0.18em] uppercase text-forest">
-                                        Drymato • Why Choose Us
+                                        Drymato Foods India • Why Choose Us
                                     </span>
                                 </div>
 
@@ -1318,7 +1318,7 @@ export default function WhyChooseUsClient() {
                             {/* Description Body */}
                             <div className="space-y-3 max-w-[540px] text-foreground/80 font-sans">
                                 <p className="text-xs sm:text-sm lg:text-[15px] font-medium leading-[1.7]">
-                                    At Drymato, we understand that for a business, sourcing an ingredient is not just about buying a product.
+                                    At Drymato Foods India, we understand that for a business, sourcing an ingredient is not just about buying a product.
                                 </p>
                                 <p className="text-xs sm:text-sm lg:text-[15px] font-medium leading-[1.7]">
                                     It is about quality, consistency, specifications, quantity, packaging, and dependable supply. That is why we focus on building a supply system around your exact requirement.
@@ -1392,7 +1392,7 @@ export default function WhyChooseUsClient() {
                         <div className="lg:hidden w-full relative h-[240px] sm:h-[320px] rounded-2xl overflow-hidden shadow-sm border border-sage/20 mt-2">
                             <Image
                                 src="/images/why-choose-banner.png"
-                                alt="Drymato Sourcing & Supply Banner"
+                                alt="Drymato Foods India Sourcing & Supply Banner"
                                 fill
                                 priority
                                 className="object-cover object-right"
@@ -1418,7 +1418,7 @@ export default function WhyChooseUsClient() {
                             <div className="w-full lg:w-[38%] flex items-center justify-center lg:justify-start shrink-0">
                                 <div className="relative w-full max-w-[280px] sm:max-w-[330px] lg:max-w-[430px]">
                                     <div className="relative z-10 zoom-wrapper">
-                                        <Image src="/images/process/supply.png" alt="Drymato sun-cured ingredients" width={680} height={680} className="w-full h-auto object-contain object-center image-zoom" style={{ filter: "drop-shadow(0 20px 30px rgba(0,0,0,0.28))" }} />
+                                        <Image src="/images/process/supply.png" alt="Drymato Foods India sun-cured ingredients" width={680} height={680} className="w-full h-auto object-contain object-center image-zoom" style={{ filter: "drop-shadow(0 20px 30px rgba(0,0,0,0.28))" }} />
                                     </div>
                                 </div>
                             </div>
@@ -1475,7 +1475,7 @@ export default function WhyChooseUsClient() {
                         <div>
                             <span className="text-[#a50808] font-extrabold tracking-widest text-xs uppercase bg-red-50 px-3.5 py-1.5 rounded-full inline-block mb-3">WIDE PRODUCT RANGE</span>
                             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 tracking-tight">Multiple Ingredients. One Supply Partner.</h2>
-                            <p>From fruits and vegetables to herbs and powders, Drymato is building a growing portfolio of dehydrated ingredients.</p>
+                            <p>From fruits and vegetables to herbs and powders, Drymato Foods India is building a growing portfolio of dehydrated ingredients.</p>
                         </div>
                         <Link href="/product" className="hidden sm:inline-flex items-center gap-2 text-[#a50808] font-black text-xs tracking-widest uppercase hover:gap-3 transition-all duration-300">
                             Explore Our Products <FaArrowRight className="w-3 h-3" />
@@ -1586,7 +1586,7 @@ export default function WhyChooseUsClient() {
                             <span className="text-[#8f1616]">Commercial Quantities</span>
                         </h2>
                         <p className="mt-6 sm:mt-7 text-base sm:text-lg md:text-xl font-medium text-[#333333]">
-                            Drymato is designed around business requirements.
+                            Drymato Foods India is designed around business requirements.
                         </p>
                         <p className="mx-auto mt-3 max-w-5xl text-sm sm:text-base md:text-lg leading-7 sm:leading-8 text-[#666666]">
                             Whether you&apos;re developing a product, supplying a restaurant, running a food manufacturing facility or sourcing for wholesale, we work around commercial requirements.
@@ -1803,7 +1803,7 @@ export default function WhyChooseUsClient() {
                                 <span className="text-[#34783c]">Your Product.</span>
                             </h2>
                             <p className="mt-5 text-sm sm:text-[15px] text-gray-500 leading-7 max-w-lg">
-                                For applicable private-label projects, Drymato can support requirements across:
+                                For applicable private-label projects, Drymato Foods India can support requirements across:
                             </p>
 
                             <div className="mt-7 sm:mt-8 space-y-4">
@@ -1869,7 +1869,7 @@ export default function WhyChooseUsClient() {
                             </div>
 
                             <p className="mt-7 text-xs sm:text-sm text-gray-500 leading-6 max-w-lg">
-                                This makes Drymato suitable for businesses looking to develop their own dehydrated food or ingredient range.
+                                This makes Drymato Foods India suitable for businesses looking to develop their own dehydrated food or ingredient range.
                             </p>
                         </div>
                     </div>
@@ -1968,7 +1968,7 @@ export default function WhyChooseUsClient() {
                             <div className="absolute w-[320px] sm:w-[420px] h-[320px] sm:h-[420px] bg-[#f2e6d9] rounded-full blur-2xl opacity-60 -z-10"></div>
                             <div className="relative w-full max-w-[480px] h-[450px] sm:h-[520px] flex items-center justify-center">
                                 <div className="relative w-[85%] h-[85%] rounded-[32px] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.12)] bg-white border-4 border-white">
-                                    <Image src="/wholesale_bulk_packaging.png" alt="Drymato Quality Packaging" fill className="object-cover object-center transform hover:scale-105 transition-transform duration-700" />
+                                    <Image src="/wholesale_bulk_packaging.png" alt="Drymato Foods India Quality Packaging" fill className="object-cover object-center transform hover:scale-105 transition-transform duration-700" />
                                 </div>
                                 <div className="absolute left-2 top-16 sm:top-20 bg-[#24452a] text-white text-[11px] sm:text-xs font-medium px-4 py-2.5 rounded-2xl shadow-xl max-w-[180px] animate-float-slow border border-white/10">
                                     ✨ 100% Food-Grade Sealed Packaging
@@ -2001,7 +2001,7 @@ export default function WhyChooseUsClient() {
                             </h2>
 
                             <p className="text-sm text-foreground/65 leading-[1.75] max-w-md mb-8">
-                                With our base in Rajasthan and access to sourcing channels for fruits, vegetables and herbs, Drymato is building an India-based supply network for dehydrated ingredients.
+                                With our base in Rajasthan and access to sourcing channels for fruits, vegetables and herbs, Drymato Foods India is building an India-based supply network for dehydrated ingredients.
                             </p>
 
                             <a
@@ -2070,7 +2070,7 @@ export default function WhyChooseUsClient() {
                                 Need More Than One Ingredient?
                             </h2>
                             <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
-                                Instead of managing multiple suppliers for every ingredient, businesses can discuss multiple dehydrated requirements with Drymato.
+                                Instead of managing multiple suppliers for every ingredient, businesses can discuss multiple dehydrated requirements with Drymato Foods India.
                             </p>
                             <div className="p-6 rounded-3xl bg-white shadow-sm border border-gray-100 space-y-4">
                                 <p className="text-xs font-bold uppercase tracking-widest text-[#a50808]">For example:</p>
@@ -2149,7 +2149,7 @@ export default function WhyChooseUsClient() {
                         </div>
 
                         <div className="hidden sm:block absolute right-6 bottom-0 w-40 h-40 lg:w-52 lg:h-52 rounded-full overflow-hidden border-4 border-white/20 shadow-xl translate-y-6">
-                            <Image src="/dry-tomato-jaarspread.png" alt="Drymato product" fill className="object-cover" />
+                            <Image src="/dry-tomato-jaarspread.png" alt="Drymato Foods India product" fill className="object-cover" />
                         </div>
                     </div>
 

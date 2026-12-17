@@ -3,12 +3,12 @@
 // import AboutUsClient from "./AboutUsClient";
 
 // export const metadata = {
-//     title: "About Us | Drymato - Pure Sun-Cured Culinary Excellence",
-//     description: "Learn about the heritage, values, and craft of Drymato. From sustainable family farms to your kitchen, we deliver 100% natural, preservative-free sun-cured tomatoes.",
+//     title: "About Us | Drymato Foods India - Pure Sun-Cured Culinary Excellence",
+//     description: "Learn about the heritage, values, and craft of Drymato Foods India. From sustainable family farms to your kitchen, we deliver 100% natural, preservative-free sun-cured tomatoes.",
 //     openGraph: {
-//         title: "About Us | Drymato - Pure Sun-Cured Culinary Excellence",
-//         description: "Learn about the heritage, values, and craft of Drymato. From sustainable family farms to your kitchen, we deliver 100% natural, preservative-free sun-cured tomatoes.",
-//         images: ["/drymato-logo.png"],
+//         title: "About Us | Drymato Foods India - Pure Sun-Cured Culinary Excellence",
+//         description: "Learn about the heritage, values, and craft of Drymato Foods India. From sustainable family farms to your kitchen, we deliver 100% natural, preservative-free sun-cured tomatoes.",
+//         images: ["/Drymato Foods India-logo.png"],
 //     }
 // };
 
@@ -36,14 +36,14 @@
 
 //                         {/* Description */}
 //                         <p className="text-left text-gray-500 text-sm sm:text-base font-semibold leading-relaxed">
-//                             Discover the story of Drymato. Learn about our passion for 100% natural, sun-ripened tomatoes, crafted traditionally for maximum flavor concentration and zero kitchen waste.
+//                             Discover the story of Drymato Foods India. Learn about our passion for 100% natural, sun-ripened tomatoes, crafted traditionally for maximum flavor concentration and zero kitchen waste.
 //                         </p>
 //                     </div>
 
 //                     {/* Right Side — Circular Curved Video Container (70vw width, left curve) */}
 //                     <div className="group relative w-full lg:w-[70vw] h-[350px] sm:h-[450px] md:h-[520px] lg:h-[600px] rounded-l-250px] sm:rounded-l-[300px] overflow-hidden border-[6px] border-white border-r-0 shadow-[0_20px_50px_rgba(0,0,0,0.08)] bg-gray-100 flex-shrink-0">
 //                         <video
-//                             src="/website-video-ref-drymato.mp4"
+//                             src="/website-video-ref-Drymato Foods India.mp4"
 //                             autoPlay
 //                             loop
 //                             muted
@@ -81,13 +81,13 @@ import AboutHeroSection from "./AboutHero";
 import { FaLeaf } from "react-icons/fa";
 
 export const metadata = {
-    title: "About Us | Drymato - Pure Sun-Cured Culinary Excellence",
+    title: "About Us | Drymato Foods India - Pure Sun-Cured Culinary Excellence",
     description:
-        "Learn about the heritage, values, and craft of Drymato. From sustainable family farms to your kitchen, we deliver 100% natural, preservative-free sun-cured tomatoes.",
+        "Learn about the heritage, values, and craft of Drymato Foods India. From sustainable family farms to your kitchen, we deliver 100% natural, preservative-free sun-cured tomatoes.",
     openGraph: {
-        title: "About Us | Drymato - Pure Sun-Cured Culinary Excellence",
+        title: "About Us | Drymato Foods India - Pure Sun-Cured Culinary Excellence",
         description:
-            "Learn about the heritage, values, and craft of Drymato. From sustainable family farms to your kitchen, we deliver 100% natural, preservative-free sun-cured tomatoes.",
+            "Learn about the heritage, values, and craft of Drymato Foods India. From sustainable family farms to your kitchen, we deliver 100% natural, preservative-free sun-cured tomatoes.",
         images: ["/drymato-logo.png"],
     },
 };
@@ -99,7 +99,7 @@ export default function AboutUsPage() {
             {/* Full-bleed hero banner */}
             <AboutHeroSection />
 
-            {/* Sub-hero: How Drymato Started */}
+            {/* Sub-hero: How Drymato Foods India Started */}
             <section className="animate-slide-down relative text-foreground bg-surface py-12 overflow-hidden w-full flex items-center">
 
                 <div className="w-full flex flex-col lg:flex-row items-center justify-between gap-10 lg:gap-12 pl-6 sm:pl-12 lg:pl-24 pr-0">
@@ -121,13 +121,13 @@ export default function AboutUsPage() {
                             id="about-heading"
                             className="font-serif text-4xl sm:text-5xl font-bold tracking-tight mb-5 text-left leading-[1.1] text-forest"
                         >
-                            How <span className="text-brick">Drymato</span> Started
+                            How <span className="text-brick">Drymato Foods India</span> Started
                         </h2>
 
                         {/* Content */}
                         <div className="space-y-3 text-left text-foreground/70 font-medium text-sm leading-[1.75]">
                             <p>
-                                Drymato was built around a simple idea:
+                                Drymato Foods India was built around a simple idea:
                             </p>
 
                             <p className="font-serif text-2xl text-forest font-semibold leading-snug">
@@ -139,7 +139,7 @@ export default function AboutUsPage() {
                             </p>
 
                             <p className="text-forest font-semibold">
-                                That is where Drymato comes in.
+                                That is where Drymato Foods India comes in.
                             </p>
 
                             <p>
