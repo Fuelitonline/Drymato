@@ -1138,7 +1138,7 @@ export default function Navbar() {
                         <div className="flex items-center justify-between border-b border-sage/20 pb-4 mb-6">
                             <Link href="/" onClick={() => setIsMobileMenuOpen(false)}>
                                 <Image
-                                    src="/Drymato Foods India-logo.png"
+                                    src="/drymato-logo.png"
                                     alt="Drymato Foods India"
                                     width={90}
                                     height={90}

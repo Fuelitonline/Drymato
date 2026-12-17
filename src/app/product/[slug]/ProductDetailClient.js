@@ -2039,7 +2039,7 @@ import Modal from "@/components/Modal";
 
 // ---- BACKEND CONFIG ----
 const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL;
-const STORE_DOMAIN = "Drymato Foods India";
+const STORE_DOMAIN = "Drymato";
 const FALLBACK_IMAGE = "/drymato-logo.png";
 
 // Backend field names. When the real names are final, change ONLY these lists.

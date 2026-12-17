@@ -603,7 +603,7 @@ import toast from "react-hot-toast";
 // Config
 // ---------------------------------------------------------------------------
 const API_BASE = (process.env.NEXT_PUBLIC_API_BASE_URL || "").replace(/\/+$/, "");
-const STORE_NAME = process.env.NEXT_PUBLIC_STORE_NAME || "Drymato";
+const STORE_NAME = process.env.NEXT_PUBLIC_STORE_NAME || "drymato";
 const GOOGLE_TOKEN_FIELD = "token";
 export const OTP_LENGTH = 6;
 const REQUIRE_LAST_NAME = true;
