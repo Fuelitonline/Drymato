@@ -1158,7 +1158,7 @@ import {
 } from "lucide-react";
 
 const ENQUIRY_URL = `${process.env.NEXT_PUBLIC_API_BASE_URL}/contactservice/submitEnquiry`;
-const DOMAIN_NAME = "Drymato Foods India";
+const DOMAIN_NAME = "Drymato";
 
 const COUNTRIES = Country.getAllCountries().filter(
     (c) => State.getStatesOfCountry(c.isoCode).length > 0

@@ -1053,7 +1053,7 @@ function ExportMarketsMap() {
 
 /* ================= EXPORT INQUIRY FORM ================= */
 const API_BASE = process.env.NEXT_PUBLIC_API_BASE_URL || "https://backend.globalshopify.com";
-const DOMAIN = process.env.NEXT_PUBLIC_STORE_NAME || "Drymato Foods India";
+const DOMAIN = process.env.NEXT_PUBLIC_STORE_NAME || "Drymato";
 const PRODUCT_SEARCH_PARAM = "search"; // use the same query param your /product page uses for search
 const PRODUCT_PAGE_SIZE = 30;
 const MAX_PRODUCTS = 20;
