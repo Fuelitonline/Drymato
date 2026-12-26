@@ -606,7 +606,7 @@ import { useRouter } from "next/navigation";
 const SLIDES = [
     {
         id: 1,
-        bgImage: "/banner sun dried.png",
+        bgImage: "/images/Dried-Fruit-banner.png",
         titleLine1: "EXPORT",
         titleLine2: "TO GLOBAL MARKETS",
         subtitle: "Drymato Foods India works towards supplying dehydrated ingredients to buyers looking for reliable Indian sourcing.",
@@ -679,7 +679,7 @@ const SLIDES = [
     },
     {
         id: 2,
-        bgImage: "/banner sunflower.png",
+        bgImage: "/images/powder-banner.png",
         titleLine1: "SIGNATURE GUAVA",
         titleLine2: "FROM OUR FARMS",
         subtitle: "Guava is one of the products where Drymato Foods India has a direct connection with the farm. This farm connection gives us greater visibility over the raw material journey for our guava products.",
@@ -731,7 +731,7 @@ const SLIDES = [
     },
     {
         id: 3,
-        bgImage: "/pasta banner.png",
+        bgImage: "/images/special-banner-dryfruits.png",
         titleLine1: "PURE HERB",
         titleLine2: "& POWDERS",
         subtitle: "Finely processed herbs and vegetable powders offering rich aroma, natural color and consistent quality for every recipe.",

@@ -36,14 +36,16 @@ const productById = (id) => PRODUCTS.find((p) => p.id === id) || null;
 // Set both `product` values to the same id if you want the product to stay fixed.
 const SHOWCASE = {
     login: {
-        product: productById(1),
+        // product: productById(1),
+        product: { image: "/images/tomato-packates.png" },
         lead: "Farm-grown produce,",
         italic: "dehydrated for every kitchen.",
         text: "Dehydrated vegetables, fruits and powders for HORECA, food manufacturers, wholesale and export.",
         hidden: "-translate-x-8",
     },
     signup: {
-        product: productById(5),
+        // product: productById(5),
+        product: { image: "/images/tomato-packates.png" },
         lead: "Join Drymato Foods India",
         italic: "and source with confidence.",
         text: "Create an account to shop our dehydrated vegetables, fruits and powders.",
@@ -872,7 +874,7 @@ function ShowcaseSet({ config, active }) {
             }`}
         >
             {product && (
-                <div className="absolute left-[40%] top-[12%] aspect-square w-[44%]">
+                <div className="absolute left-[28%] top-[20%] aspect-square w-[64%]">
                     <motion.div
                         className="relative h-full w-full"
                         animate={{ y: [0, -10, 0] }}

@@ -1650,18 +1650,35 @@ export default function ContactUsPage() {
             ===================================================================== */}
             <section className="relative w-full min-h-[560px] sm:min-h-[600px] lg:min-h-[400px] xl:min-h-[400px] overflow-hidden flex items-start lg:items-center">
                 {/* Background Image */}
-                <img
+                {/* <img
                     src="/images/contact1.png"
                     alt=""
                     className="absolute inset-0 w-full h-full object-cover object-[85%_bottom] lg:object-[center_95%]"
                 />
 
-                {/* Overlay: lighter on the left, darker on the right */}
-                <div className="absolute inset-0 bg-gradient-to-r from-[#fbf8f1]/60 via-transparent to-black/50" />
+                {/* Overlay: lighter on the left, darker on the right *
+                <div className="absolute inset-0 bg-gradient-to-r from-[#fbf8f1]/60 via-transparent to-black/50" /> */}
 
-                {/* Small screens: copy sits on top, so fade the top into cream for readability */}
-                <div className="absolute inset-0 lg:hidden bg-gradient-to-b from-[#fbf8f1]/90 via-[#fbf8f1]/55 to-transparent" />
+                {/* Responsive Background Image */}
+                <picture className="absolute inset-0 w-full h-full">
+                    <source
+                        media="(min-width: 1024px)"
+                        srcSet="/Contact-Banner.png"
+                    />
 
+                    <img
+                        src="/Contact-Mobile.webp"
+                        alt=""
+                        fetchPriority="high"
+                        className="w-full h-full object-cover object-bottom lg:object-[91%_center] xl:object-[88%_center]"
+                    />
+                </picture>
+
+                {/* Desktop Overlay */}
+                <div className="absolute inset-0 hidden lg:block bg-gradient-to-r from-[#fbf8f1]/90 via-[#fbf8f1]/65 via-40% to-transparent to-65%" />
+
+                {/* Mobile Overlay */}
+                <div className="absolute inset-0 lg:hidden bg-gradient-to-b from-[#fbf8f1]/60 via-[#fbf8f1]/30 to-transparent" />
                 <div className="relative z-10 w-full max-w-[1380px] mx-auto px-6 md:px-10 lg:px-14 pt-10 pb-48 sm:pb-56 lg:py-12">
                     <div className="w-full max-w-xl lg:max-w-[46%] flex flex-col items-start text-left">
                         <div className="flex items-center gap-2 mb-3">
@@ -2103,11 +2120,11 @@ export default function ContactUsPage() {
                         {/* 1. Left Column: Rounded Image Card */}
                         <div className="lg:col-span-4 w-full flex justify-center">
                             <Image
-                                src="/images/categories/dried-vegetables.png"
+                                src="/new-jars/Mixed-Fruit.png"
                                 alt="Drymato Foods India private label process"
                                 width={550}
                                 height={500}
-                                className="w-full h-auto object-contain"
+                                className="w-full h-auto object-contain lg:scale-140"
                                 priority
                             />
                         </div>
@@ -2218,14 +2235,14 @@ export default function ContactUsPage() {
                 </div>
             </section>
 
-            {/* =====================================================================
+            {/* {/* =====================================================================
                 08. FINAL CTA
-            ===================================================================== */}
+            ===================================================================== *
 
             <section className="relative w-full flex bg-[#fbf8f1] justify-between items-center overflow-hidden">
                 <div className="w-full grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center pl-6 sm:pl-12 lg:pl-24 pr-0 relative z-10">
 
-                    {/* Left Half: Bowl image + Content & CTA */}
+                    {/* Left Half: Bowl image + Content & CTA *
                     <div className="flex flex-col sm:flex-row items-center gap-6 lg:gap-8 text-center sm:text-left py-12 md:py-16 z-20">
                         <div className="relative w-48 h-48 sm:w-56 sm:h-56 lg:w-64 lg:h-64 shrink-0 flex items-center justify-center group/jar">
                             <div className="absolute w-60 h-60 bg-white/10 rounded-full filter blur-xl -z-10 group-hover:scale-110 transition-transform duration-700"></div>
@@ -2269,12 +2286,80 @@ export default function ContactUsPage() {
 
                     <div className="w-full flex justify-end items-center">
                         <Image
-                            src="/alldishes.png"
+                            src="/images/image.png"
                             alt="Dishes made with Drymato Foods India ingredients"
-                            width={800}
-                            height={700}
+                            width={480}
+                            height={350}
                             priority
-                            className="w-full h-auto object-contain"
+                            className=" object-contain"
+                        />
+                    </div>
+
+                </div>
+            </section> */}
+
+            {/* =====================================================================
+                08. FINAL CTA
+            ===================================================================== */}
+
+            <section className="relative w-full bg-[#fbf8f1] overflow-hidden">
+                <div className="mx-auto grid w-full max-w-[1600px] grid-cols-1 items-center gap-y-6 pt-8 sm:pt-12 lg:grid-cols-[28fr_35fr_37fr] lg:gap-x-6 lg:py-14 xl:gap-x-10 xl:py-16">
+
+                    {/* Left Image - Drymato Pouch */}
+                    <div className="relative order-1 w-[75%] max-w-[350px] justify-self-center lg:w-[112%] lg:max-w-none lg:self-center lg:justify-self-start">
+                        <Image
+                            src="/images/Strawberry-Jar.png"
+                            alt="Drymato dehydrated tomato pouch"
+                            width={1536}
+                            height={1024}
+                            sizes="(max-width: 1023px) 75vw, (max-width: 1600px) 32vw, 502px"
+                            className="h-auto w-full object-contain select-none"
+                        />
+                    </div>
+
+                    {/* Center Content */}
+                    <div className="relative z-10 order-2 mx-auto w-full max-w-lg space-y-4 px-5 text-center sm:px-8 lg:max-w-none lg:px-0 lg:text-left">
+
+                        <h2 className="text-2xl sm:text-3xl xl:text-4xl font-serif font-medium text-forest leading-[1.25] tracking-tight">
+                            Have a Requirement? <br />
+                            Let&rsquo;s Build It Together.
+                        </h2>
+
+                        <p className="mx-auto max-w-md text-sm sm:text-base text-forest leading-[1.8] lg:mx-0">
+                            From a sample requirement to commercial quantities,
+                            wholesale supply and international sourcing — start
+                            by telling us what you&rsquo;re looking for.
+                        </p>
+
+                        {siteInfo.email && (
+                            <div className="pt-1">
+                                <a
+                                    href={`mailto:${siteInfo.email}`}
+                                    className="inline-flex items-center gap-2 text-forest font-semibold text-sm hover:underline"
+                                >
+                                    <Mail className="w-4 h-4" strokeWidth={2} />
+                                    {siteInfo.email}
+                                </a>
+                            </div>
+                        )}
+
+                        <div className="flex justify-center pt-2 lg:justify-start">
+                            <a href="#send-requirement">
+                                <BubbleButton variant="outline">
+                                    Send Your Requirement
+                                </BubbleButton>
+                            </a>
+                        </div>
+                    </div>
+
+                    {/* Right Image - Fresh Vegetables */}
+                    <div className="relative order-3 aspect-[1.12/1] w-[90%] max-w-[420px] justify-self-center overflow-hidden self-end lg:w-full lg:max-w-none lg:self-center lg:-translate-x-[5%] xl:-translate-x-[10%] 2xl:-translate-x-[5%]">
+                        <Image
+                            src="/images/contact-cta2.png"
+                            alt="Fresh fruits and vegetables used in Drymato ingredients"
+                            fill
+                            sizes="(max-width: 1023px) 90vw, (max-width: 1600px) 37vw, 592px"
+                            className="object-cover object-[center_70%] select-none"
                         />
                     </div>
 

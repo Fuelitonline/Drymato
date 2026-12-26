@@ -84,9 +84,9 @@ export default function BusinessCTASection() {
             <div className="relative z-10 w-full grid grid-cols-1 lg:grid-cols-[0.9fr_1.5fr] gap-1items-center px-6 sm:px-10 py-14 lg:py-16">
 
                 {/* Left: Product Collage Image */}
-                <div className="relative w-full h-[220px] sm:h-[280px] lg:h-[240px] shrink-0">
+                <div className="relative w-full h-[220px] sm:h-[280px] lg:h-[300px] shrink-0">
                     <Image
-                        src="/images/our-product.png"
+                        src="/images/drymato-three-packs.png"
                         alt="Drymato Foods India dehydrated products collage"
                         fill
                         sizes="(max-width: 1024px) 100vw, 40vw"

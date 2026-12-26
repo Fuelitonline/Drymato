@@ -1463,13 +1463,20 @@ export default function FaqClient() {
         <>
             {/* Parallax Background for FAQ Page */}
             <div className="fixed top-15 left-0 w-full h-[90vh] z-0 pointer-events-none">
-                <Image
-                    src="/banner sun dried.png"
-                    alt="Drymato Foods India Premium Dehydrated Background"
-                    fill
-                    priority
-                    className="object-cover object-center"
-                />
+                <picture className="absolute inset-0 w-full h-full">
+                    <source
+                        media="(min-width: 1024px)"
+                        srcSet="/images/FAQ-banner.png"
+                    />
+
+                    <img
+                        src="/images/FAQ-banner-mobile.png"
+                        alt="Drymato Foods India Premium Dehydrated Background"
+                        fetchPriority="high"
+                        className="w-full h-full object-cover object-center"
+                    />
+                </picture>
+
                 <div className="absolute inset-0 bg-black/45" />
             </div>
 

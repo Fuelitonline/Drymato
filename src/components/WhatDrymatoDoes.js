@@ -132,7 +132,7 @@ const PROCESS_STEPS = [
     {
         number: "03",
         title: "Dehydrate It Carefully.",
-        image: "/images/process/process.png"
+        image: "/images/categories/vegetable-hover.png"
     },
     {
         number: "04",

@@ -1015,7 +1015,15 @@ export function AuthProvider({ children }) {
 
     const login = useCallback(
         async ({ email, password }) => {
-            const data = await request(AUTH_ENDPOINTS.login, { method: "POST", body: { email, password } });
+            // const data = await request(AUTH_ENDPOINTS.login, { method: "POST", body: { email, password } });
+            const data = await request(AUTH_ENDPOINTS.login, {
+                method: "POST",
+                body: {
+                    email,
+                    password,
+                    domainName: STORE_NAME,
+                },
+            });
             return establishSession(data);
         },
         [establishSession]
@@ -1040,7 +1048,15 @@ export function AuthProvider({ children }) {
 
             let loginData;
             try {
-                loginData = await request(AUTH_ENDPOINTS.login, { method: "POST", body: { email, password } });
+                // loginData = await request(AUTH_ENDPOINTS.login, { method: "POST", body: { email, password } });
+                loginData = await request(AUTH_ENDPOINTS.login, {
+                    method: "POST",
+                    body: {
+                        email,
+                        password,
+                        domainName: STORE_NAME,
+                    },
+                });
             } catch {
                 return {
                     user: null,

@@ -76,7 +76,7 @@ export default function WhyDehydratedIngredients() {
                         <div className="relative rounded-2xl overflow-hidden shadow-[0_10px_24px_rgba(36,56,34,0.12)]">
                             {/* TODO: Add processing-floor photo — staff in hairnets/gloves sorting produce on a line. */}
                             <Image
-                                src="/hero-section/processing.png"
+                                src="/images/Mixed-Fruit-Chips.png"
                                 alt="Processing"
                                 fill
                                 sizes="(max-width: 1024px) 45vw, 280px"

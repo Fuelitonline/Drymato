@@ -568,7 +568,7 @@ import { useState, useEffect, useMemo, useRef } from "react";
 import { useRouter, useSearchParams, usePathname } from "next/navigation";
 import useNavigation from "@/lib/useNavigation";
 import decodeEntities from "@/lib/decodeEntities";
-import Image from "next/image";
+import Image, { getImageProps } from "next/image";
 import Link from "next/link";
 import CartSidebar from "@/components/CartSidebar";
 import { useCart } from "@/context/CartContext";
@@ -605,6 +605,24 @@ const DROPDOWN_PAGE_SIZE = 30;
 
 // Card image box (width / height). Smaller second number = shorter card. See the crop table in the notes.
 const CARD_IMAGE_ASPECT = "9 / 10";
+
+const HERO_ALT = "Drymato Foods India Dehydrated Products";
+
+const { props: heroDesktop } = getImageProps({
+    src: "/images/Drymato-Product-Hero.webp",
+    alt: HERO_ALT,
+    width: 1920,
+    height: 520,
+    sizes: "100vw",
+});
+
+const { props: heroMobile } = getImageProps({
+    src: "/images/Drymato-Product-Hero-Mobile.png",
+    alt: HERO_ALT,
+    width: 1158,
+    height: 1358,
+    sizes: "100vw",
+});
 
 const isRemote = (src) => /^https?:\/\//.test(src);
 
@@ -672,7 +690,8 @@ function FilterDropdown({ label, options, activeKey, onSelect }) {
     useOutsideClick(ref, () => setOpen(false), open);
 
     return (
-        <div className="relative" ref={ref}>
+        // <div className="relative" ref={ref}>
+        <div className="sm:relative" ref={ref}>
             <button
                 type="button"
                 onClick={() => setOpen((o) => !o)}
@@ -685,7 +704,8 @@ function FilterDropdown({ label, options, activeKey, onSelect }) {
             </button>
 
             {open && (
-                <div className="absolute left-0 top-full mt-3 w-64 max-h-72 overflow-y-auto bg-surface border border-sage/25 rounded-xl shadow-[0_12px_32px_rgba(36,56,34,0.12)] py-2 z-40">
+                // <div className="absolute left-0 top-full mt-3 w-64 max-h-72 overflow-y-auto bg-surface border border-sage/25 rounded-xl shadow-[0_12px_32px_rgba(36,56,34,0.12)] py-2 z-40">
+                <div className="absolute left-0 right-0 sm:right-auto sm:top-full mt-3 sm:w-64 max-h-72 overflow-y-auto bg-surface border border-sage/25 rounded-xl shadow-[0_12px_32px_rgba(36,56,34,0.12)] py-2 z-40">
                     {options.map((opt) => {
                         const isActive = activeKey === opt.key;
                         return (
@@ -720,6 +740,11 @@ function MultiSelectDropdown({ label, options, selected, onApply, searchPlacehol
     const [visibleCount, setVisibleCount] = useState(DROPDOWN_PAGE_SIZE);
     const ref = useRef(null);
     const listRef = useRef(null);
+    const searchRef = useRef(null);
+
+    useEffect(() => {
+        if (open && window.matchMedia("(min-width: 640px)").matches) searchRef.current?.focus();
+    }, [open]);
     const draftRef = useRef(draft);
     draftRef.current = draft;
 
@@ -775,7 +800,8 @@ function MultiSelectDropdown({ label, options, selected, onApply, searchPlacehol
     };
 
     return (
-        <div className="relative" ref={ref}>
+        // <div className="relative" ref={ref}>
+        <div className="sm:relative" ref={ref}>
             <button
                 type="button"
                 onClick={toggleOpen}
@@ -793,7 +819,8 @@ function MultiSelectDropdown({ label, options, selected, onApply, searchPlacehol
             </button>
 
             {open && (
-                <div className="absolute left-0 top-full mt-3 w-72 bg-surface border border-sage/25 rounded-xl shadow-[0_12px_32px_rgba(36,56,34,0.12)] z-40 overflow-hidden">
+                // <div className="absolute left-0 top-full mt-3 w-72 bg-surface border border-sage/25 rounded-xl shadow-[0_12px_32px_rgba(36,56,34,0.12)] z-40 overflow-hidden">
+                <div className="absolute left-0 right-0 sm:right-auto sm:top-full mt-3 sm:w-72 bg-surface border border-sage/25 rounded-xl shadow-[0_12px_32px_rgba(36,56,34,0.12)] z-40 overflow-hidden">
                     {/* Search */}
                     <div className="p-3 border-b border-sage/15">
                         <input
@@ -801,7 +828,8 @@ function MultiSelectDropdown({ label, options, selected, onApply, searchPlacehol
                             value={query}
                             onChange={onSearchChange}
                             placeholder={searchPlaceholder}
-                            autoFocus
+                            // autoFocus
+                            ref={searchRef}
                             className="w-full px-3 py-2 rounded-lg bg-white border border-sage/25 text-sm text-foreground placeholder:text-foreground/40 focus:outline-none focus:ring-2 focus:ring-forest/20"
                         />
                     </div>
@@ -812,7 +840,8 @@ function MultiSelectDropdown({ label, options, selected, onApply, searchPlacehol
                         onScroll={onListScroll}
                         role="listbox"
                         aria-multiselectable="true"
-                        className="max-h-64 overflow-y-auto py-1"
+                        // className="max-h-64 overflow-y-auto py-1"
+                        className="max-h-[32vh] sm:max-h-64 overflow-y-auto py-1"
                     >
                         {visible.map((opt) => {
                             const checked = draft.includes(opt.key);
@@ -1214,30 +1243,44 @@ export default function ProductClient() {
 
             {/* ===================== HERO SECTION (compact) ===================== */}
             <section className="relative w-full overflow-hidden">
-                <div className="relative w-full h-[38vh] sm:h-[42vh] lg:h-[46vh] min-h-[280px]">
+                {/* <div className="relative w-full h-[38vh] sm:h-[42vh] lg:h-[46vh] min-h-[280px]">
                     <Image
-                        src="/product-hero-banner.png"
+                        src="/images/Drymato-Product-Hero.webp"
                         alt="Drymato Foods India Dehydrated Products"
                         fill
                         priority
                         className="object-cover object-center"
                     />
+                </div> */}
+
+                <div className="relative w-full aspect-[1158/1358] sm:aspect-square md:aspect-[6/5] lg:aspect-auto lg:h-[340px] xl:h-[380px] 2xl:h-[46vh]">
+                    <picture>
+                        <source media="(min-width: 1024px)" srcSet={heroDesktop.srcSet || heroDesktop.src} sizes="100vw" />
+                        <img
+                            {...heroMobile}
+                            alt={HERO_ALT}
+                            loading="eager"
+                            fetchPriority="high"
+                            className="absolute inset-0 w-full h-full object-cover object-bottom lg:object-right"
+                        />
+                    </picture>
                 </div>
 
-                <div className="absolute inset-0 flex items-center">
-                    <div className="max-w-7xl mx-auto px-6 sm:px-10 w-full">
+                {/* <div className="absolute inset-0 flex items-center"> */}
+                <div className="absolute inset-0 flex items-start pt-6 sm:pt-8 lg:pt-0 lg:items-center">
+                    <div className="max-w-6xl mx-auto px-6 sm:px-10 w-full">
                         <div className="reveal-fade-up max-w-md sm:max-w-lg">
                             <p className="text-brick text-[11px] sm:text-xs uppercase tracking-[0.25em] font-bold mb-3">
-                                Farm Fresh &nbsp;·&nbsp; Sun Dried
+                                Farm Fresh &nbsp;·&nbsp; Bulk Supply
                             </p>
 
-                            <h1 className="font-serif text-forest text-3xl sm:text-4xl lg:text-5xl leading-[1.1] tracking-tight mb-3">
+                            <h1 className="font-serif text-forest text-3xl sm:text-4xl lg:text-5xl xl:text-6xl leading-[1.1] tracking-tight mb-3">
                                 Pure &amp; Natural,
                                 <br />
                                 <span className="italic font-medium text-brick">Dehydrated Goodness.</span>
                             </h1>
 
-                            <p className="text-foreground/80 text-sm font-medium leading-relaxed max-w-sm mb-4">
+                            <p className="text-foreground/80 text-sm font-medium leading-relaxed mb-4">
                                 Crafted the traditional way, with no preservatives and no shortcuts.
                             </p>
 
@@ -1262,29 +1305,31 @@ export default function ProductClient() {
 
             {/* ===================== STICKY FILTER STRIP ===================== */}
             <div className="sticky top-[76px] z-30 bg-background border-b border-sage/20">
-                {/* <div className="max-w-7xl mx-auto px-6 py-4"> */}
                 <div className="max-w-[1360px] mx-auto px-6 py-4">
-                    <div className="flex flex-col lg:flex-row lg:items-center gap-4">
-                        {/* Dropdown filters — no overflow-x-auto here, since that forces overflow-y to clip too and hides the dropdown menu */}
-                        <div className="flex items-center flex-wrap gap-8 lg:flex-1">
-                            <FilterDropdown
-                                label="Category"
-                                options={categoryOptions}
-                                activeKey={category}
-                                onSelect={(key) => updateFilters({ category: key, subCategory: [] })}
-                            />
-                            <MultiSelectDropdown
-                                label="Sub Category"
-                                options={subCategoryOptions}
-                                selected={subCategories}
-                                onApply={(keys) => updateFilters({ subCategory: keys })}
-                                searchPlaceholder="Search sub category..."
-                            />
+                    <div className="relative grid grid-cols-[auto_auto_auto] justify-between gap-x-3 gap-y-3 sm:flex sm:flex-col sm:gap-4 lg:flex-row lg:items-center">
+                        <div className="contents sm:flex sm:items-center sm:flex-wrap sm:gap-8 lg:flex-1">
+                            <div>
+                                <FilterDropdown
+                                    label="Category"
+                                    options={categoryOptions}
+                                    activeKey={category}
+                                    onSelect={(key) => updateFilters({ category: key, subCategory: [] })}
+                                />
+                            </div>
+                            <div>
+                                <MultiSelectDropdown
+                                    label="Sub Category"
+                                    options={subCategoryOptions}
+                                    selected={subCategories}
+                                    onApply={(keys) => updateFilters({ subCategory: keys })}
+                                    searchPlaceholder="Search sub category..."
+                                />
+                            </div>
                         </div>
 
-                        {/* Search + Sort */}
-                        <div className="flex items-center gap-5 shrink-0">
-                            <div className="relative">
+                        <div className="contents sm:flex sm:items-center sm:gap-5 sm:shrink-0">
+                            {/* Search: full width second row on mobile */}
+                            <div className="relative order-last col-span-3 sm:order-none">
                                 <svg className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-foreground/40" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
                                     <circle cx="11" cy="11" r="7" />
                                     <path strokeLinecap="round" d="m20 20-3-3" />
@@ -1294,12 +1339,23 @@ export default function ProductClient() {
                                     value={searchInput}
                                     onChange={(e) => setSearchInput(e.target.value)}
                                     placeholder="Search e.g. Tomato, Garlic..."
-                                    className="pl-9 pr-4 py-2 w-48 sm:w-80 lg:w-96 rounded-lg bg-white border border-sage/25 text-xs sm:text-sm text-foreground placeholder:text-foreground/40 focus:outline-none focus:ring-2 focus:ring-forest/20 transition-all"
+                                    className="pl-9 pr-4 py-2 w-full sm:w-80 lg:w-96 rounded-lg bg-white border border-sage/25 text-xs sm:text-sm text-foreground placeholder:text-foreground/40 focus:outline-none focus:ring-2 focus:ring-forest/20 transition-all"
                                 />
                             </div>
 
-                            <div className="flex items-center gap-1.5 text-sm text-foreground/60 shrink-0">
-                                <span className="hidden sm:inline">Sort by:</span>
+                            {/* Sort: custom dropdown on mobile */}
+                            <div className="sm:hidden">
+                                <FilterDropdown
+                                    label={sortBy === "name-asc" ? "A to Z" : sortBy === "name-desc" ? "Z to A" : "Sort"}
+                                    options={SORT_OPTIONS}
+                                    activeKey={sortBy}
+                                    onSelect={(key) => updateFilters({ sort: key })}
+                                />
+                            </div>
+
+                            {/* Sort: same as before on larger screens */}
+                            <div className="hidden sm:flex items-center gap-1.5 text-sm text-foreground/60 shrink-0">
+                                <span>Sort by:</span>
                                 <select
                                     value={sortBy}
                                     onChange={(e) => updateFilters({ sort: e.target.value })}
