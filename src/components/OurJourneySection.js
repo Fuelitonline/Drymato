@@ -36,7 +36,7 @@ const STEPS = [
         num: "06",
         title: "Pack",
         desc: "Bulk / vacuum / private-label formats",
-        image: "/jaar/jaarslightroatateview.png" // placeholder — swap for a packaging/cartons photo
+        image: "/images/product-packates.png" // placeholder — swap for a packaging/cartons photo
     },
     {
         num: "07",

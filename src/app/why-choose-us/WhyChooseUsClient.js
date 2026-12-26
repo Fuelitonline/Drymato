@@ -1054,43 +1054,86 @@ export default function WhyChooseUsClient() {
             title: "Fruits",
             subtitle: "Natural & Sweet",
             feature: "Bulk & Retail",
-            image: "/images/categories/dried-fruits.png",
-            hoverImage: "/images/categories/dried-fruits.png",
+            image: "/images/categories/Fresh-fruits.png",
+            hoverImage: "/images/categories/fruit-hover.png",
             href: "/product"
         },
         {
             title: "Vegetables",
             subtitle: "Farm Fresh",
             feature: "Bulk & Retail",
-            image: "/images/categories/vegetable-powder.png",
-            hoverImage: "/images/categories/vegetable-powder.png",
+            image: "/images/categories/Fresh-vegetables.png",
+            hoverImage: "/images/categories/vegetable-hover.png",
             href: "/product"
         },
         {
             title: "Herbs & Greens",
             subtitle: "Aromatic & Pure",
             feature: "Custom MOQ",
-            image: "/images/categories/dried-vegetables.png",
-            hoverImage: "/images/categories/dried-vegetables.png",
+            image: "/images/categories/Herbs.png",
+            hoverImage: "/images/categories/herbs-hover.png",
             href: "/product"
         },
         {
             title: "Food Powders",
             subtitle: "Fine Ground",
             feature: "Custom MOQ",
-            image: "/jaar/jaarFrontView.png",
-            hoverImage: "/dry-tomato-jaarspread.png",
+            image: "/images/categories/Food-Powder.png",
+            hoverImage: "/images/categories/food-powder-hover.png",
             href: "/product"
         }
     ];
 
+    // const galleryImages = [
+    //     "/wholesale_bulk_packaging.png",
+    //     "/process_handpicked.png",
+    //     "/manufacturing/2.png",
+    //     "/process_quality.png",
+    //     "/pasta.png",
+    //     "/spread_tomato.png"
+    // ];
+
     const galleryImages = [
-        "/wholesale_bulk_packaging.png",
-        "/process_handpicked.png",
-        "/manufacturing/2.png",
-        "/process_quality.png",
-        "/pasta.png",
-        "/spread_tomato.png"
+        {
+            src: "/hero-section/guava-farm.png",
+            alt: "farm at sunset",
+            pos: "left-[22.65%] top-[0.46%] w-[54.12%] h-[29.35%] z-10 md:left-[7.5%] md:top-[1.77%] md:w-[27.97%] md:h-[55.58%]",
+        },
+        {
+            src: "/process_handpicked.png",
+            alt: "Hand picking ripe tomatoes",
+            pos: "left-[6.32%] top-[19.07%] w-[24.71%] h-[22.22%] z-30 md:left-[0.94%] md:top-[36.46%] md:w-[12.58%] md:h-[41.24%] md:z-20",
+        },
+        {
+            src: "/images/categories/Fresh-vegetables.png",
+            alt: "fresh vegetables on a farm",
+            pos: "left-[1.47%] top-[64.54%] w-[40.59%] h-[18.15%] z-30 md:left-[15.31%] md:top-[61.06%] md:w-[20.16%] md:h-[32.57%] md:z-20",
+        },
+        {
+            src: "/images/categories/vegetable-hover.png",
+            alt: "vegetable slices on drying racks",
+            pos: "left-[68.38%] top-[14.91%] w-[24.71%] h-[21.94%] z-30 md:left-[30.31%] md:top-[26.37%] md:w-[12.19%] md:h-[40.53%]",
+        },
+        {
+            src: "/images/drymato-lab.png",
+            alt: "drymato foods india lab testing and quality control",
+            pos: "left-[25.29%] top-[31.11%] w-[48.82%] h-[38.52%] z-20 md:left-[38.91%] md:top-[1.77%] md:w-[26.33%] md:h-[77.52%]",
+        },
+        {
+            src: "/images/categories/food-powder-hover.png",
+            alt: "Drymato sun-dried tomatoes jar",
+            pos: "left-[54.12%] top-[67.13%] w-[38.24%] h-[17.13%] z-20 md:left-[63.98%] md:top-[9.38%] md:w-[26.56%] md:h-[42.3%]",
+        },
+        {
+            src: "/images/Strawberry-Jar.png",
+            alt: "Hands packing strawberries into a jar",
+            pos: "left-[69.41%] top-[46.48%] w-[29.41%] h-[21.67%] z-30 md:left-[66.88%] md:top-[55.58%] md:w-[16.02%] md:h-[42.3%]",
+        },
+        {
+            src: "/images/mix-vegetable-flakes.png",
+            alt: "vegetable flakes on a plate",
+            pos: "left-[36.76%] top-[77.59%] w-[25.74%] h-[21.94%] z-40 md:left-[84.61%] md:top-[42.65%] md:w-[14.61%] md:h-[44.96%] md:z-30",
+        },
     ];
 
     const discussionPoints = [
@@ -1235,7 +1278,8 @@ export default function WhyChooseUsClient() {
     ];
 
     return (
-        <main className="flex-1 bg-white min-h-screen relative overflow-hidden font-poppins">
+        // <main className="flex-1 bg-white min-h-screen relative overflow-hidden font-poppins">
+        <main className="flex-1 bg-white min-h-screen relative overflow-clip font-poppins">
             <style dangerouslySetInnerHTML={{
                 __html: `
                 .reveal-fade-up { opacity: 0; transform: translateY(40px); transition: opacity 1.1s cubic-bezier(0.16,1,0.3,1), transform 1.1s cubic-bezier(0.16,1,0.3,1); }
@@ -1377,7 +1421,9 @@ export default function WhyChooseUsClient() {
 
                                 {/* Facebook */}
                                 <Link
-                                    href="#"
+                                    href="https://www.facebook.com/profile.php?id=61593418533694"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
                                     aria-label="Facebook"
                                     className="w-10 h-10 rounded-xl sm:rounded-2xl bg-[#1877F2] text-white flex items-center justify-center shadow-[0_4px_12px_rgba(24,119,242,0.3)] hover:scale-105 active:scale-95 transition-all duration-300"
                                 >
@@ -1473,40 +1519,97 @@ export default function WhyChooseUsClient() {
                 <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-10">
                     <div className="flex items-end justify-between mb-10 reveal-fade-up">
                         <div>
-                            <span className="text-[#a50808] font-extrabold tracking-widest text-xs uppercase bg-red-50 px-3.5 py-1.5 rounded-full inline-block mb-3">WIDE PRODUCT RANGE</span>
-                            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 tracking-tight">Multiple Ingredients. One Supply Partner.</h2>
-                            <p>From fruits and vegetables to herbs and powders, Drymato Foods India is building a growing portfolio of dehydrated ingredients.</p>
+                            <span className="text-[#a50808] font-extrabold tracking-widest text-xs uppercase bg-red-50 px-3.5 py-1.5 rounded-full inline-block mb-3">
+                                WIDE PRODUCT RANGE
+                            </span>
+                            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 tracking-tight">
+                                Multiple Ingredients. One Supply Partner.
+                            </h2>
+                            <p>
+                                From fruits and vegetables to herbs and powders, Drymato Foods India is building a growing portfolio of dehydrated ingredients.
+                            </p>
                         </div>
-                        <Link href="/product" className="hidden sm:inline-flex items-center gap-2 text-[#a50808] font-black text-xs tracking-widest uppercase hover:gap-3 transition-all duration-300">
+                        <Link
+                            href="/product"
+                            className="hidden sm:inline-flex items-center gap-2 text-[#a50808] font-black text-xs tracking-widest uppercase hover:gap-3 transition-all duration-300"
+                        >
                             Explore Our Products <FaArrowRight className="w-3 h-3" />
                         </Link>
                     </div>
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-                        {productRange.map((rp, index) => (
-                            <div key={index} className="group relative bg-white rounded-tl-[48px] rounded-br-[48px] rounded-tr-none rounded-bl-none border border-gray-100 overflow-hidden transition-all duration-500 hover:-translate-y-1.5 flex flex-col h-full shadow-sm hover:shadow-md">
-                                <Link href={rp.href || "#"} className="relative w-full h-64 sm:h-72 bg-[#faf6f0] flex items-center justify-center p-6 overflow-hidden cursor-pointer">
-                                    <Image src={rp.image} alt={rp.title} width={180} height={180} className="absolute max-w-[70%] max-h-[70%] w-auto h-auto object-contain transition-opacity duration-500 ease-in-out opacity-100 group-hover:opacity-0" />
-                                    <Image src={rp.hoverImage || rp.image} alt={`${rp.title} alternate view`} width={180} height={180} className="absolute max-w-[70%] max-h-[70%] w-auto h-auto object-contain transition-opacity duration-500 ease-in-out opacity-0 group-hover:opacity-100" />
+                        {productRange.map((rp) => (
+                            <div
+                                key={rp.title}
+                                className="group relative bg-white rounded-tl-[48px] rounded-br-[48px] rounded-tr-none rounded-bl-none border border-gray-100 overflow-hidden transition-all duration-500 hover:-translate-y-1.5 flex flex-col h-full shadow-sm hover:shadow-md"
+                            >
+                                {/* Product Image */}
+                                <Link
+                                    href={rp.href || "#"}
+                                    className="relative block w-full h-64 sm:h-72 shrink-0 bg-[#faf6f0] overflow-hidden cursor-pointer"
+                                >
+                                    {/* Default Image */}
+                                    <Image
+                                        src={rp.image}
+                                        alt={rp.title}
+                                        fill
+                                        sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, (max-width: 1279px) 25vw, 276px"
+                                        className="object-cover object-center"
+                                    />
+
+                                    {/* Hover Image */}
+                                    {rp.hoverImage && (
+                                        <Image
+                                            src={rp.hoverImage}
+                                            alt=""
+                                            fill
+                                            sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, (max-width: 1279px) 25vw, 276px"
+                                            className="object-cover object-center opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out"
+                                        />
+                                    )}
                                 </Link>
 
+                                {/* Product Details */}
                                 <div className="flex flex-col flex-grow px-5 pt-4 pb-5">
-                                    <Link href={rp.href || "#"} className="min-h-[75px] no-underline cursor-pointer">
-                                        <h4 className="font-poppins text-base sm:text-[17px] font-bold text-gray-900 leading-snug mb-1 group-hover:text-[#a50808] transition-colors duration-300">{rp.title}</h4>
-                                        {rp.subtitle && <p className="text-gray-400 text-xs font-medium mb-2.5">{rp.subtitle}</p>}
+                                    <Link
+                                        href={rp.href || "#"}
+                                        className="min-h-[75px] no-underline cursor-pointer"
+                                    >
+                                        <h4 className="font-poppins text-base sm:text-[17px] font-bold text-gray-900 leading-snug mb-1 group-hover:text-[#a50808] transition-colors duration-300">
+                                            {rp.title}
+                                        </h4>
+
+                                        {rp.subtitle && (
+                                            <p className="text-gray-400 text-xs font-medium mb-2.5">
+                                                {rp.subtitle}
+                                            </p>
+                                        )}
+
                                         <div className="flex items-center gap-1.5 text-[#a50808] text-xs font-semibold">
                                             <FaCheck size={11} className="shrink-0" />
                                             <span>{rp.feature}</span>
                                         </div>
                                     </Link>
 
+                                    {/* Action Buttons */}
                                     <div className="mt-4 flex items-center gap-2.5">
-                                        <Link href="/product" className="flex-1 text-center text-[11px] sm:text-xs font-bold tracking-wide uppercase py-2.5 px-3 rounded-lg border-2 border-gray-900 text-gray-900 hover:bg-gray-900 hover:text-white transition-all duration-300 no-underline cursor-pointer">
+                                        <Link
+                                            href="/product"
+                                            className="flex-1 text-center text-[11px] sm:text-xs font-bold tracking-wide uppercase py-2.5 px-3 rounded-lg border-2 border-gray-900 text-gray-900 hover:bg-gray-900 hover:text-white transition-all duration-300 no-underline cursor-pointer"
+                                        >
                                             View Range
                                         </Link>
-                                        <Link href="/contact" className="group/btn relative overflow-hidden flex-1 bg-[#a50808] border-2 border-[#a50808] text-white py-2.5 pl-4 pr-1.5 rounded-lg text-[11px] sm:text-xs font-bold tracking-wide uppercase flex items-center justify-center gap-2 transition-all duration-300 no-underline cursor-pointer">
+
+                                        <Link
+                                            href="/contact"
+                                            className="group/btn relative overflow-hidden flex-1 bg-[#a50808] border-2 border-[#a50808] text-white py-2.5 pl-4 pr-1.5 rounded-lg text-[11px] sm:text-xs font-bold tracking-wide uppercase flex items-center justify-center gap-2 transition-all duration-300 no-underline cursor-pointer"
+                                        >
                                             <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[125%] aspect-square rounded-t-[50%] bg-white translate-y-full transition-transform duration-[750ms] ease-in-out z-0 group-hover/btn:translate-y-[12%]" />
-                                            <span className="relative z-10 transition-colors duration-300 group-hover/btn:text-[#a50808]">Enquire</span>
+
+                                            <span className="relative z-10 transition-colors duration-300 group-hover/btn:text-[#a50808]">
+                                                Enquire
+                                            </span>
+
                                             <span className="relative z-10 w-5 h-5 bg-white text-[#a50808] rounded-full flex items-center justify-center shrink-0 shadow-sm transform group-hover/btn:translate-x-0.5 group-hover/btn:bg-[#a50808] group-hover/btn:text-white transition-all duration-300">
                                                 <FaArrowRight size={9} />
                                             </span>
@@ -1528,7 +1631,7 @@ export default function WhyChooseUsClient() {
                     <div className="w-full flex flex-col items-center text-center">
                         <div className="flex items-center gap-2 mb-3">
                             <Leaf className="w-4 h-4 text-forest" strokeWidth={2} />
-                            <span className="text-xs font-bold tracking-[0.2em] uppercase text-forest">03. Process-Focused Approach</span>
+                            <span className="text-xs font-bold tracking-[0.2em] uppercase text-forest">Process-Focused Approach</span>
                         </div>
                         <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.4rem] font-medium text-foreground leading-[1.2] tracking-tight mb-4 max-w-3xl">
                             Dehydration Is More Than Drying.
@@ -1648,7 +1751,7 @@ export default function WhyChooseUsClient() {
             </section>
 
             {/* ============ GALLERY GRID ============ */}
-            <section className="relative w-full overflow-hidden bg-[#FBF8F1]">
+            {/* <section className="relative w-full overflow-hidden bg-[#FBF8F1]">
                 <div className="absolute left-0 top-0 z-30 pointer-events-none w-[110px] sm:w-[170px] md:w-[210px] lg:w-[270px] xl:w-[310px] h-[150px] sm:h-[210px] md:h-[250px] lg:h-[300px] xl:h-[340px]">
                     <Image src="/lefttree.png" alt="Decorative left leaf" fill priority className="object-contain object-left-top" />
                 </div>
@@ -1703,10 +1806,56 @@ export default function WhyChooseUsClient() {
                         )}
                     </div>
                 </div>
+            </section> */}
+
+            {/* ============ GALLERY GRID ============ */}
+            <section className="relative w-full overflow-hidden bg-[#FBF8F1] pb-10 md:pb-14">
+                <div className="absolute left-0 top-0 z-0 pointer-events-none w-[110px] sm:w-[170px] md:w-[210px] lg:w-[270px] xl:w-[310px] h-[150px] sm:h-[210px] md:h-[250px] lg:h-[300px] xl:h-[340px]">
+                    <Image src="/lefttree.png" alt="Decorative left leaf" fill priority className="object-contain object-left-top" />
+                </div>
+                <div className="absolute right-0 top-0 z-0 pointer-events-none w-[110px] sm:w-[170px] md:w-[210px] lg:w-[270px] xl:w-[310px] h-[150px] sm:h-[210px] md:h-[250px] lg:h-[300px] xl:h-[340px]">
+                    <Image src="/righttree.png" alt="Decorative right leaf" fill priority className="object-contain object-right-top" />
+                </div>
+
+                <div className="relative w-full">
+                    <div className="text-center pt-12 sm:pt-16 md:pt-18 lg:pt-14 pb-7 sm:pb-9">
+                        <div className="flex items-center justify-center gap-3 sm:gap-5">
+                            <span className="hidden sm:block w-12 md:w-20 lg:w-24 h-[1px] bg-[#D8AAA0]" />
+                            <span className="inline-flex items-center justify-center px-5 sm:px-6 py-2 rounded-full bg-[#F7D8D3] text-[#A50808] text-[10px] sm:text-xs font-extrabold tracking-[0.22em] uppercase">
+                                From Farms To Jars
+                            </span>
+                            <span className="hidden sm:block w-12 md:w-20 lg:w-24 h-[1px] bg-[#D8AAA0]" />
+                        </div>
+                        <h2 className="mt-4 sm:mt-5 text-[30px] sm:text-[40px] md:text-[48px] lg:text-[56px] xl:text-[60px] leading-[1.05] font-bold tracking-tight text-forest">
+                            Our Process, In Photos
+                        </h2>
+                    </div>
+
+                    <div className="px-3 sm:px-6">
+                        <div className="relative mx-auto w-full max-w-[500px] md:max-w-[1280px] aspect-[680/1080] md:aspect-[1280/565]">
+                            {galleryImages.map((img) => (
+                                <div
+                                    key={img.src}
+                                    className={`reveal-fade-up absolute rounded-md bg-white p-[3px] md:p-1.5 shadow-[0_10px_30px_rgba(70,55,30,0.18)] ${img.pos}`}
+                                >
+                                    <div className="relative h-full w-full overflow-hidden rounded-[3px]">
+                                        <Image
+                                            src={img.src}
+                                            alt={img.alt}
+                                            fill
+                                            sizes="(max-width: 767px) 55vw, 30vw"
+                                            className="object-cover object-center"
+                                        />
+                                    </div>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </div>
             </section>
 
             {/* ============ DISCUSSION POINTS ============ */}
-            <section className="relative w-full bg-white py-20 sm:py-24 overflow-hidden">
+            <section className="relative w-full bg-white py-20 sm:py-24 overflow-clip">
                 <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
                     <div className="mb-12 sm:mb-16">
                         <div className="max-w-2xl">
@@ -1724,9 +1873,10 @@ export default function WhyChooseUsClient() {
                     </div>
 
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
-                        <div className="lg:col-span-5 relative">
-                            <div className="relative w-full overflow-hidden rounded-[28px] bg-[#f1f5ef]">
-                                <video src="/logo-vidio.mp4" autoPlay muted loop playsInline preload="metadata" className="block w-full h-auto rounded-[28px]" />
+                        {/* Sticky video on desktop */}
+                        <div className="w-full max-w-md mx-auto lg:max-w-none lg:col-span-5 lg:sticky lg:top-28 lg:self-start">
+                            <div className="relative w-full h-[70vh] lg:h-[min(90vh,calc(100vh-8rem))] overflow-hidden rounded-[28px] bg-[#f1f5ef]">
+                                <video src="/videos/apple-pack-video.mp4" autoPlay muted loop playsInline preload="metadata" className="absolute inset-0 w-full h-full object-cover object-bottom" />
                             </div>
                         </div>
 
@@ -1766,26 +1916,26 @@ export default function WhyChooseUsClient() {
             </section>
 
             {/* ============ PRIVATE LABEL SUPPORT ============ */}
-            <section className="relative w-full bg-white py-20 sm:py-24 lg:py-28 overflow-hidden">
+            <section className="relative w-full bg-white py-16 sm:py-16 lg:py-20 overflow-hidden">
                 <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
                         <div className="lg:col-span-6 relative">
-                            <div className="relative max-w-[560px] mx-auto flex gap-3 sm:gap-4 items-center justify-center">
+                            <div className="relative max-w-[640px] mx-auto flex gap-3 sm:gap-4 items-center justify-center">
                                 <div className="absolute -left-6 -bottom-6 w-28 h-28 rounded-full bg-[#edf6e9] -z-10"></div>
                                 <div className="absolute -right-5 -top-5 w-24 h-24 rounded-full border border-[#d5e5d1] -z-10"></div>
 
                                 <div className="flex flex-col gap-3 sm:gap-4 w-1/2">
-                                    <div className="relative h-[150px] sm:h-[185px] lg:h-[210px] overflow-hidden rounded-[36px_10px_10px_10px] group shadow-sm">
-                                        <Image src="/Mediterranean Sun-Dried Tomato Platter.jpeg" alt="Product sourcing" fill className="object-cover transition-transform duration-700 group-hover:scale-105" />
+                                    <div className="relative h-[190px] sm:h-[240px] lg:h-[300px] overflow-hidden rounded-[36px_10px_10px_10px] group shadow-sm">
+                                        <Image src="/images/Tomato-Soup-2.png" alt="Product sourcing" fill sizes="(max-width: 1023px) 50vw, 300px" className="object-cover transition-transform duration-700 group-hover:scale-105" />
                                     </div>
-                                    <div className="relative h-[150px] sm:h-[185px] lg:h-[210px] overflow-hidden rounded-[10px_10px_10px_36px] group shadow-sm">
-                                        <Image src="/manufacturing/5.png" alt="Food processing" fill className="object-cover transition-transform duration-700 group-hover:scale-105" />
+                                    <div className="relative h-[190px] sm:h-[240px] lg:h-[300px] overflow-hidden rounded-[10px_10px_10px_36px] group shadow-sm">
+                                        <Image src="/manufacturing/5.png" alt="Food processing" fill sizes="(max-width: 1023px) 50vw, 300px" className="object-cover transition-transform duration-700 group-hover:scale-105" />
                                     </div>
                                 </div>
 
                                 <div className="w-1/2">
-                                    <div className="relative h-[314px] sm:h-[384px] lg:h-[434px] overflow-hidden rounded-[12px_36px_36px_12px] bg-[#e8f1e5] group shadow-md">
-                                        <video src="/reviewBackgreound.mp4" autoPlay muted loop playsInline preload="metadata" className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                                    <div className="relative h-[392px] sm:h-[496px] lg:h-[616px] overflow-hidden rounded-[12px_36px_36px_12px] bg-[#e8f1e5] group shadow-md">
+                                        <video src="/videos/mocktail_with_orange.mp4" autoPlay muted loop playsInline preload="metadata" className="absolute inset-0 w-full h-full object-cover object-top origin-top transition-transform duration-700" />
                                         <div className="absolute inset-0 bg-[#1e5428]/15"></div>
                                     </div>
                                 </div>
@@ -1795,7 +1945,7 @@ export default function WhyChooseUsClient() {
                         <div className="lg:col-span-6">
                             <div className="flex items-center gap-3 mb-5">
                                 <span className="w-9 h-[2px] bg-[#34783c]"></span>
-                                <span className="text-[#34783c] font-bold tracking-[0.16em] text-[10px] sm:text-xs uppercase">🏷️ PRIVATE LABEL SUPPORT</span>
+                                <span className="text-[#34783c] font-bold tracking-[0.16em] text-[10px] sm:text-xs uppercase">PRIVATE LABEL SUPPORT</span>
                             </div>
                             <h2 className="text-3xl sm:text-4xl lg:text-[44px] leading-[1.08] font-bold text-[#17361d] tracking-tight max-w-xl">
                                 Your Brand. <br />
@@ -1812,8 +1962,8 @@ export default function WhyChooseUsClient() {
                                         <FaSearch className="w-4 h-4 text-[#34783c] group-hover:text-white transition-colors duration-300" />
                                     </div>
                                     <div>
-                                        <h3 className="text-sm font-bold text-[#24452a] group-hover:text-[#34783c] transition-colors">Product Sourcing</h3>
-                                        <p className="text-[11px] text-gray-400 mt-0.5">Sourcing aligned with your product requirement</p>
+                                        <h3 className="text-base sm:text-lg font-bold text-[#24452a] group-hover:text-[#34783c] transition-colors">Product Sourcing</h3>
+                                        <p className="text-sm sm:text-[15px] text-gray-600 mt-0.5">Sourcing aligned with your product requirement</p>
                                     </div>
                                 </div>
 
@@ -1822,8 +1972,8 @@ export default function WhyChooseUsClient() {
                                         <FaCogs className="w-4 h-4 text-[#34783c] group-hover:text-white transition-colors duration-300" />
                                     </div>
                                     <div>
-                                        <h3 className="text-sm font-bold text-[#24452a] group-hover:text-[#34783c] transition-colors">Processing</h3>
-                                        <p className="text-[11px] text-gray-400 mt-0.5">Processing based on the required specification</p>
+                                        <h3 className="text-base sm:text-lg font-bold text-[#24452a] group-hover:text-[#34783c] transition-colors">Processing</h3>
+                                        <p className="text-sm sm:text-[15px] text-gray-600 mt-0.5">Processing based on the required specification</p>
                                     </div>
                                 </div>
 
@@ -1832,8 +1982,8 @@ export default function WhyChooseUsClient() {
                                         <FaSun className="w-4 h-4 text-[#34783c] group-hover:text-white transition-colors duration-300" />
                                     </div>
                                     <div>
-                                        <h3 className="text-sm font-bold text-[#24452a] group-hover:text-[#34783c] transition-colors">Dehydration</h3>
-                                        <p className="text-[11px] text-gray-400 mt-0.5">Dehydration for your intended product format</p>
+                                        <h3 className="text-base sm:text-lg font-bold text-[#24452a] group-hover:text-[#34783c] transition-colors">Dehydration</h3>
+                                        <p className="text-sm sm:text-[15px] text-gray-600 mt-0.5">Dehydration for your intended product format</p>
                                     </div>
                                 </div>
 
@@ -1842,8 +1992,8 @@ export default function WhyChooseUsClient() {
                                         <FaBoxes className="w-4 h-4 text-[#34783c] group-hover:text-white transition-colors duration-300" />
                                     </div>
                                     <div>
-                                        <h3 className="text-sm font-bold text-[#24452a] group-hover:text-[#34783c] transition-colors">Bulk Supply</h3>
-                                        <p className="text-[11px] text-gray-400 mt-0.5">Bulk quantities prepared for your business</p>
+                                        <h3 className="text-base sm:text-lg font-bold text-[#24452a] group-hover:text-[#34783c] transition-colors">Bulk Supply</h3>
+                                        <p className="text-sm sm:text-[15px] text-gray-600 mt-0.5">Bulk quantities prepared for your business</p>
                                     </div>
                                 </div>
 
@@ -1852,8 +2002,8 @@ export default function WhyChooseUsClient() {
                                         <FaBoxOpen className="w-4 h-4 text-[#34783c] group-hover:text-white transition-colors duration-300" />
                                     </div>
                                     <div>
-                                        <h3 className="text-sm font-bold text-[#24452a] group-hover:text-[#34783c] transition-colors">Packaging</h3>
-                                        <p className="text-[11px] text-gray-400 mt-0.5">Packaging options suited to your project</p>
+                                        <h3 className="text-base sm:text-lg font-bold text-[#24452a] group-hover:text-[#34783c] transition-colors">Packaging</h3>
+                                        <p className="text-sm sm:text-[15px] text-gray-600 mt-0.5">Packaging options suited to your project</p>
                                     </div>
                                 </div>
 
@@ -1862,8 +2012,8 @@ export default function WhyChooseUsClient() {
                                         <FaTag className="w-4 h-4 text-[#34783c] group-hover:text-white transition-colors duration-300" />
                                     </div>
                                     <div>
-                                        <h3 className="text-sm font-bold text-[#24452a] group-hover:text-[#34783c] transition-colors">Custom Label</h3>
-                                        <p className="text-[11px] text-gray-400 mt-0.5">Your brand identity carried through the product</p>
+                                        <h3 className="text-base sm:text-lg font-bold text-[#24452a] group-hover:text-[#34783c] transition-colors">Custom Label</h3>
+                                        <p className="text-sm sm:text-[15px] text-gray-600 mt-0.5">Your brand identity carried through the product</p>
                                     </div>
                                 </div>
                             </div>
@@ -1882,7 +2032,7 @@ export default function WhyChooseUsClient() {
                     <div className="flex flex-col items-center text-center mb-12">
                         <div className="flex items-center gap-3 mb-3">
                             <span className="w-9 h-[2px] bg-[#a50808]"></span>
-                            <span className="text-[#a50808] font-bold tracking-[0.18em] text-[10px] sm:text-xs uppercase">07. FLEXIBLE PACKAGING</span>
+                            <span className="text-[#a50808] font-bold tracking-[0.18em] text-[10px] sm:text-xs uppercase">FLEXIBLE PACKAGING</span>
                             <span className="w-9 h-[2px] bg-[#a50808]"></span>
                         </div>
                         <h2 className="font-serif text-3xl sm:text-4xl lg:text-[46px] font-bold text-gray-900 tracking-tight mb-3">
@@ -1932,7 +2082,7 @@ export default function WhyChooseUsClient() {
                             <div>
                                 <div className="flex items-center gap-3 mb-4">
                                     <span className="w-9 h-[2px] bg-[#a50808]"></span>
-                                    <span className="text-[#a50808] font-bold tracking-[0.18em] text-[10px] sm:text-xs uppercase">08. QUALITY AT EVERY STAGE</span>
+                                    <span className="text-[#a50808] font-bold tracking-[0.18em] text-[10px] sm:text-xs uppercase">QUALITY AT EVERY STAGE</span>
                                 </div>
                                 <h2 className="text-3xl sm:text-4xl lg:text-[42px] leading-[1.1] font-bold text-gray-900 tracking-tight mb-4">
                                     Quality Is a Process, <br />
@@ -1968,10 +2118,10 @@ export default function WhyChooseUsClient() {
                             <div className="absolute w-[320px] sm:w-[420px] h-[320px] sm:h-[420px] bg-[#f2e6d9] rounded-full blur-2xl opacity-60 -z-10"></div>
                             <div className="relative w-full max-w-[480px] h-[450px] sm:h-[520px] flex items-center justify-center">
                                 <div className="relative w-[85%] h-[85%] rounded-[32px] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.12)] bg-white border-4 border-white">
-                                    <Image src="/wholesale_bulk_packaging.png" alt="Drymato Foods India Quality Packaging" fill className="object-cover object-center transform hover:scale-105 transition-transform duration-700" />
+                                    <Image src="/images/categories/food-powder-hover.png" alt="Drymato Foods India Quality Packaging" fill className="object-cover object-center transform hover:scale-105 transition-transform duration-700" />
                                 </div>
                                 <div className="absolute left-2 top-16 sm:top-20 bg-[#24452a] text-white text-[11px] sm:text-xs font-medium px-4 py-2.5 rounded-2xl shadow-xl max-w-[180px] animate-float-slow border border-white/10">
-                                    ✨ 100% Food-Grade Sealed Packaging
+                                    100% Food-Grade Sealed Packaging
                                 </div>
                             </div>
                         </div>
@@ -2064,7 +2214,7 @@ export default function WhyChooseUsClient() {
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                         <div className="lg:col-span-6 space-y-6">
                             <div className="inline-flex items-center gap-2 bg-white px-4 py-1.5 rounded-full text-[#a50808] text-xs font-extrabold uppercase tracking-widest shadow-xs">
-                                10. ONE PARTNER FOR MULTIPLE REQUIREMENTS
+                                ONE PARTNER FOR MULTIPLE REQUIREMENTS
                             </div>
                             <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-bold text-gray-900 tracking-tight leading-tight">
                                 Need More Than One Ingredient?
@@ -2127,7 +2277,6 @@ export default function WhyChooseUsClient() {
             </section>
 
             {/* ============ FINAL SECTION (CLOSING BANNER) ============ */}
-            {/* ============ FINAL SECTION (CLOSING BANNER) ============ */}
             <section className="relative w-full py-20 bg-white">
                 <div className="max-w-5xl mx-auto px-6 sm:px-8 lg:px-10">
                     <div className="relative bg-[#a50808] rounded-[2.5rem] p-10 sm:p-14 overflow-hidden reveal-fade-up shadow-2xl">
@@ -2148,8 +2297,8 @@ export default function WhyChooseUsClient() {
                             </div>
                         </div>
 
-                        <div className="hidden sm:block absolute right-6 bottom-0 w-40 h-40 lg:w-52 lg:h-52 rounded-full overflow-hidden border-4 border-white/20 shadow-xl translate-y-6">
-                            <Image src="/dry-tomato-jaarspread.png" alt="Drymato Foods India product" fill className="object-cover" />
+                        <div className="hidden sm:block absolute right-6 bottom-0 w-40 h-40 lg:w-64 lg:h-64 rounded-full overflow-hidden border-4 border-white/20 shadow-xl translate-y-6">
+                            <Image src="/images/products-img1.png" alt="Drymato Foods India product" fill className="object-cover" />
                         </div>
                     </div>
 

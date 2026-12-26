@@ -183,7 +183,7 @@ export default function WhoWeServeSection() {
 
                                 {/* Image 4: Middle Left - Warehouse Forklift */}
                                 <div className="absolute top-[180px] -left-[2%] w-[180px] h-[165px] shadow-md hover:scale-105 transition-transform duration-300 z-10" style={{ clipPath: "url(#leaf-left)" }}>
-                                    <Image src="/wholesale_hero_banner.png" alt="Warehouse Bulk Storage" fill className="object-cover" />
+                                    <Image src="/images/export.png" alt="Warehouse Bulk Storage" fill className="object-cover" />
                                 </div>
 
                                 {/* Image 5: Bottom Center - Container Ship */}

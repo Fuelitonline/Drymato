@@ -2328,7 +2328,15 @@ const normalizeReview = (r, i) => {
     const fullName = u.name || u.fullName || [u.firstName, u.lastName].filter(Boolean).join(" ");
     return {
         id: r?._id || r?.id || `review-${i}`,
-        name: fullName || r?.userName || r?.customerName || r?.name || nameFromEmail(u.email) || "Customer",
+        // name: fullName || r?.userName || r?.customerName || r?.name || nameFromEmail(u.email) || "Customer",
+        name:
+            r?.authorName?.trim() ||
+            fullName?.trim() ||
+            r?.userName ||
+            r?.customerName ||
+            r?.name ||
+            nameFromEmail(u.email) ||
+            "Anonymous",
         company: r?.company || "",
         title: r?.title || r?.reviewTitle || "",
         rating: Math.max(0, Math.min(5, Math.round(Number(r?.rating) || 0))),

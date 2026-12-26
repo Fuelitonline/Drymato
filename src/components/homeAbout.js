@@ -493,109 +493,161 @@ export default function HomeAbout() {
     const textWrapper2Ref = useRef(null);
     const cards2Ref = useRef([]);
 
+    // useEffect(() => {
+    //     // Register ScrollTrigger inside useEffect to prevent Next.js SSR errors
+    //     gsap.registerPlugin(ScrollTrigger);
+
+    //     // Section 1 Animations
+    //     const container = containerRef.current;
+    //     if (container) {
+    //         const tl = gsap.timeline({
+    //             scrollTrigger: {
+    //                 trigger: container,
+    //                 start: "top 80%",
+    //                 end: "bottom 20%",
+    //                 toggleActions: "play reverse play reverse",
+    //             }
+    //         });
+
+    //         const cards1 = cardsRef.current.filter(Boolean);
+
+    //         // Set initial positions
+    //         gsap.set(videoWrapperRef.current, { x: -150, opacity: 0 });
+    //         gsap.set(spreadTomatoRef.current, { x: 250, opacity: 0 });
+    //         gsap.set(textWrapperRef.current, { x: 100, opacity: 0 });
+    //         gsap.set(cards1, { y: 30, opacity: 0 });
+
+    //         // Animate elements in
+    //         tl.to(videoWrapperRef.current, {
+    //             x: 0,
+    //             opacity: 1,
+    //             duration: 1.2,
+    //             ease: "power4.out",
+    //             force3D: true
+    //         })
+    //             .to(spreadTomatoRef.current, {
+    //                 x: 0,
+    //                 opacity: 0.3,
+    //                 duration: 1.2,
+    //                 ease: "power4.out",
+    //                 force3D: true
+    //             }, "-=0.7")
+    //             .to(textWrapperRef.current, {
+    //                 x: 0,
+    //                 opacity: 1,
+    //                 duration: 1.2,
+    //                 ease: "power4.out",
+    //                 force3D: true
+    //             }, "-=0.6")
+    //             .to(cards1, {
+    //                 y: 0,
+    //                 opacity: 1,
+    //                 duration: 0.8,
+    //                 ease: "power3.out",
+    //                 stagger: 0.08,
+    //                 force3D: true
+    //             }, "-=0.4");
+    //     }
+
+    //     // Section 2 Animations
+    //     const container2 = container2Ref.current;
+    //     if (container2) {
+    //         const tl2 = gsap.timeline({
+    //             scrollTrigger: {
+    //                 trigger: container2,
+    //                 start: "top 80%",
+    //                 end: "bottom 20%",
+    //                 toggleActions: "play reverse play reverse",
+    //             }
+    //         });
+
+    //         const cards2 = cards2Ref.current.filter(Boolean);
+
+    //         // Set initial positions
+    //         gsap.set(videoWrapper2Ref.current, { x: 150, opacity: 0 });
+    //         gsap.set(textWrapper2Ref.current, { x: -100, opacity: 0 });
+    //         gsap.set(cards2, { y: 30, opacity: 0 });
+
+    //         // Animate elements in
+    //         tl2.to(videoWrapper2Ref.current, {
+    //             x: 0,
+    //             opacity: 1,
+    //             duration: 1.2,
+    //             ease: "power4.out",
+    //             force3D: true
+    //         })
+    //             .to(textWrapper2Ref.current, {
+    //                 x: 0,
+    //                 opacity: 1,
+    //                 duration: 1.2,
+    //                 ease: "power4.out",
+    //                 force3D: true
+    //             }, "-=0.8")
+    //             .to(cards2, {
+    //                 y: 0,
+    //                 opacity: 1,
+    //                 duration: 0.8,
+    //                 ease: "power3.out",
+    //                 stagger: 0.08,
+    //                 force3D: true
+    //             }, "-=0.4");
+    //     }
+
+    //     return () => {
+    //         ScrollTrigger.getAll().forEach(trigger => trigger.kill());
+    //     };
+    // }, []);
+
     useEffect(() => {
-        // Register ScrollTrigger inside useEffect to prevent Next.js SSR errors
         gsap.registerPlugin(ScrollTrigger);
+        const mm = gsap.matchMedia();
+        const cards1 = cardsRef.current.filter(Boolean);
+        const cards2 = cards2Ref.current.filter(Boolean);
 
-        // Section 1 Animations
-        const container = containerRef.current;
-        if (container) {
-            const tl = gsap.timeline({
-                scrollTrigger: {
-                    trigger: container,
-                    start: "top 80%",
-                    end: "bottom 20%",
-                    toggleActions: "play reverse play reverse",
-                }
+        // Mobile and tablet: no scroll animation, show everything
+        mm.add("(max-width: 1023px)", () => {
+            gsap.set(
+                [videoWrapperRef.current, textWrapperRef.current, videoWrapper2Ref.current, textWrapper2Ref.current, ...cards1, ...cards2],
+                { opacity: 1 }
+            );
+            gsap.set(spreadTomatoRef.current, { opacity: 0.3 });
+        });
+
+        // Desktop: your original animations
+        mm.add("(min-width: 1024px)", () => {
+            const scroll = (trigger) => ({
+                trigger,
+                start: "top 80%",
+                end: "bottom 20%",
+                toggleActions: "play reverse play reverse",
             });
+            const slide = { x: 0, opacity: 1, duration: 1.2, ease: "power4.out", force3D: true };
+            const rise = { y: 0, opacity: 1, duration: 0.8, ease: "power3.out", stagger: 0.08, force3D: true };
 
-            const cards1 = cardsRef.current.filter(Boolean);
-
-            // Set initial positions
+            // Section 1
             gsap.set(videoWrapperRef.current, { x: -150, opacity: 0 });
             gsap.set(spreadTomatoRef.current, { x: 250, opacity: 0 });
             gsap.set(textWrapperRef.current, { x: 100, opacity: 0 });
             gsap.set(cards1, { y: 30, opacity: 0 });
 
-            // Animate elements in
-            tl.to(videoWrapperRef.current, {
-                x: 0,
-                opacity: 1,
-                duration: 1.2,
-                ease: "power4.out",
-                force3D: true
-            })
-                .to(spreadTomatoRef.current, {
-                    x: 0,
-                    opacity: 0.3,
-                    duration: 1.2,
-                    ease: "power4.out",
-                    force3D: true
-                }, "-=0.7")
-                .to(textWrapperRef.current, {
-                    x: 0,
-                    opacity: 1,
-                    duration: 1.2,
-                    ease: "power4.out",
-                    force3D: true
-                }, "-=0.6")
-                .to(cards1, {
-                    y: 0,
-                    opacity: 1,
-                    duration: 0.8,
-                    ease: "power3.out",
-                    stagger: 0.08,
-                    force3D: true
-                }, "-=0.4");
-        }
+            gsap.timeline({ scrollTrigger: scroll(containerRef.current) })
+                .to(videoWrapperRef.current, slide)
+                .to(spreadTomatoRef.current, { ...slide, opacity: 0.3 }, "-=0.7")
+                .to(textWrapperRef.current, slide, "-=0.6")
+                .to(cards1, rise, "-=0.4");
 
-        // Section 2 Animations
-        const container2 = container2Ref.current;
-        if (container2) {
-            const tl2 = gsap.timeline({
-                scrollTrigger: {
-                    trigger: container2,
-                    start: "top 80%",
-                    end: "bottom 20%",
-                    toggleActions: "play reverse play reverse",
-                }
-            });
-
-            const cards2 = cards2Ref.current.filter(Boolean);
-
-            // Set initial positions
+            // Section 2
             gsap.set(videoWrapper2Ref.current, { x: 150, opacity: 0 });
             gsap.set(textWrapper2Ref.current, { x: -100, opacity: 0 });
             gsap.set(cards2, { y: 30, opacity: 0 });
 
-            // Animate elements in
-            tl2.to(videoWrapper2Ref.current, {
-                x: 0,
-                opacity: 1,
-                duration: 1.2,
-                ease: "power4.out",
-                force3D: true
-            })
-                .to(textWrapper2Ref.current, {
-                    x: 0,
-                    opacity: 1,
-                    duration: 1.2,
-                    ease: "power4.out",
-                    force3D: true
-                }, "-=0.8")
-                .to(cards2, {
-                    y: 0,
-                    opacity: 1,
-                    duration: 0.8,
-                    ease: "power3.out",
-                    stagger: 0.08,
-                    force3D: true
-                }, "-=0.4");
-        }
+            gsap.timeline({ scrollTrigger: scroll(container2Ref.current) })
+                .to(videoWrapper2Ref.current, slide)
+                .to(textWrapper2Ref.current, slide, "-=0.8")
+                .to(cards2, rise, "-=0.4");
+        });
 
-        return () => {
-            ScrollTrigger.getAll().forEach(trigger => trigger.kill());
-        };
+        return () => mm.revert();
     }, []);
 
     return (
@@ -624,7 +676,7 @@ export default function HomeAbout() {
                     {/* LEFT SIDE — Circular Curved Video Container */}
                     <div ref={videoWrapperRef} className="group relative w-full lg:w-[48%] h-[350px] sm:h-[450px] md:h-[520px] rounded-r-[180px] sm:rounded-r-[250px] overflow-hidden border-[6px] border-white border-l-0 shadow-[0_20px_50px_rgba(0,0,0,0.08)] bg-gray-100 flex-shrink-0 opacity-0 will-change-[transform,opacity]">
                         <video
-                            src="/abouthomeVidio.mp4"
+                            src="/videos/abouthomeVideo.webm"
                             autoPlay
                             loop
                             muted
@@ -746,7 +798,7 @@ export default function HomeAbout() {
                     {/* RIGHT SIDE — Circular Curved Video Container (Left curve) */}
                     <div ref={videoWrapper2Ref} className="group relative w-full lg:w-[48%] h-[350px] sm:h-[450px] md:h-[520px] rounded-l-[180px] sm:rounded-l-[250px] overflow-hidden border-[6px] border-white border-r-0 shadow-[0_20px_50px_rgba(0,0,0,0.08)] bg-gray-100 flex-shrink-0 opacity-0 will-change-[transform,opacity]">
                         <video
-                            src="/oiledTomato.webm"
+                            src="/videos/apple-falling-packate.mov"
                             autoPlay
                             loop
                             muted

@@ -80,7 +80,7 @@ const INDUSTRIES = [
         icon: FaIndustry,
         tone: "text-brick",
         title: "FOOD MANUFACTURING",
-        image: "/wholesale_bulk_packaging.png",
+        image: "/images/manufacturing-food-industry.png",
         shape: "diagB",
         sm: "sm:[grid-area:4/2/10/3]",
         xl: "xl:[grid-area:4/1/10/4]",
@@ -108,7 +108,7 @@ const INDUSTRIES = [
         icon: FaGlobeAsia,
         tone: "text-forest",
         title: "EXPORT & INTERNATIONAL BUYERS",
-        image: "/wholesale_private_label.png",
+        image: "/images/export.png",
         shape: "diagA",
         sm: "sm:[grid-area:10/2/16/3]",
         xl: "xl:[grid-area:6/10/12/13]",
@@ -122,7 +122,7 @@ const INDUSTRIES = [
         icon: FaLeaf,
         tone: "text-forest",
         title: "AYURVEDA & HERBAL INDUSTRIES",
-        image: "/hero-section/guava-farm.png",
+        image: "/images/categories/herbs-hover.png",
         shape: "trBig",
         sm: "sm:[grid-area:12/1/18/2]",
         xl: "xl:[grid-area:6/4/12/7]",
@@ -136,7 +136,7 @@ const INDUSTRIES = [
         icon: FaCapsules,
         tone: "text-brick",
         title: "PHARMACEUTICAL & HERBAL PRODUCT INDUSTRIES",
-        image: "/tomatoField1.jpeg",
+        image: "/images/Herbal-Laboratory.png",
         shape: "soft",
         sm: "sm:[grid-area:16/2/23/3]",
         xl: "xl:[grid-area:10/1/17/4]",
@@ -149,7 +149,7 @@ const INDUSTRIES = [
         icon: FaSpa,
         tone: "text-mustard",
         title: "COSMETIC & PERSONAL CARE INDUSTRIES",
-        image: "/spread_tomato.png",
+        image: "/images/cosmetic-industry.png",
         shape: "diagB",
         sm: "sm:[grid-area:18/1/25/2]",
         xl: "xl:[grid-area:5/7/11/10]",
@@ -162,7 +162,7 @@ const INDUSTRIES = [
         icon: FaAppleAlt,
         tone: "text-forest",
         title: "NUTRACEUTICAL & FUNCTIONAL FOOD APPLICATIONS",
-        image: "/images/farm.png",
+        image: "/images/NUTRACEUTICAL.png",
         shape: "trBig",
         sm: "sm:[grid-area:23/2/30/3]",
         xl: "xl:[grid-area:11/7/17/10]",
@@ -175,7 +175,7 @@ const INDUSTRIES = [
         icon: FaPepperHot,
         tone: "text-brick",
         title: "SPICE & SEASONING INDUSTRY",
-        image: "/jaar/spreading powder.png",
+        image: "/images/spice-industry.png",
         shape: "tlBig",
         sm: "sm:[grid-area:25/1/30/2]",
         xl: "xl:[grid-area:12/10/17/13]",
@@ -285,8 +285,7 @@ export default function IndustriesSection() {
                                     />
 
                                     {/* Base gradient: light on top, dark at the bottom */}
-                                    <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/5 pointer-events-none" />
-
+                                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent pointer-events-none" />
                                     {/* Extra darkening when details are open */}
                                     <div
                                         className={`absolute inset-0 pointer-events-none transition-colors duration-500 [@media(hover:hover)]:group-hover:bg-black/35 ${isOpen ? "bg-black/35" : "bg-black/0"}`}

@@ -15,7 +15,7 @@
 //     const handleSubscribe = (e) => {
 //         e.preventDefault();
 //         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-        
+
 //         if (!emailRegex.test(email)) {
 //             setError("Please enter a valid email address.");
 //             setShouldShake(true);
@@ -307,7 +307,7 @@ export default function Footer() {
     const handleSubscribe = (e) => {
         e.preventDefault();
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-        
+
         if (!emailRegex.test(email)) {
             setError("Please enter a valid email address.");
             setShouldShake(true);
@@ -396,7 +396,7 @@ export default function Footer() {
                         {/* Social Icons */}
                         <div className="flex gap-3.5 pt-2">
                             {[
-                                { icon: <FaFacebook className="w-4 h-4" />, color: "hover:bg-[#1877f2] hover:border-[#1877f2] hover:shadow-[0_6px_20px_rgba(24,119,242,0.35)]", label: "Facebook", link: "#" },
+                                { icon: <FaFacebook className="w-4 h-4" />, color: "hover:bg-[#1877f2] hover:border-[#1877f2] hover:shadow-[0_6px_20px_rgba(24,119,242,0.35)]", label: "Facebook", link: "https://www.facebook.com/profile.php?id=61593418533694" },
                                 { icon: <FaInstagram className="w-4 h-4" />, color: "hover:bg-black hover:border-black hover:shadow-[0_6px_20px_rgba(0,0,0,0.25)]", label: "Instagram", link: "https://www.instagram.com/drymato_/" },
                                 { icon: <FaLinkedin className="w-4 h-4" />, color: "hover:bg-[#0a66c2] hover:border-[#0a66c2] hover:shadow-[0_6px_20px_rgba(10,102,194,0.35)]", label: "LinkedIn", link: "https://www.linkedin.com/company/drymato/?viewAsMember=true" },
                                 { icon: <FaYoutube className="w-4 h-4" />, color: "hover:bg-[#ff0000] hover:border-[#ff0000] hover:shadow-[0_6px_20px_rgba(255,0,0,0.35)]", label: "YouTube", link: "#" }
@@ -404,6 +404,8 @@ export default function Footer() {
                                 <a
                                     key={idx}
                                     href={social.link}
+                                    target={social.label === "Facebook" ? "_blank" : undefined}
+                                    rel={social.label === "Facebook" ? "noopener noreferrer" : undefined}
                                     className={`w-9.5 h-9.5 bg-surface border border-sage/20 rounded-full flex items-center justify-center text-foreground/60 hover:text-white ${social.color} hover:-translate-y-1.5 hover:scale-110 active:scale-95 transition-all duration-300 shadow-[0_3px_8px_rgba(0,0,0,0.02)]`}
                                     aria-label={social.label}
                                 >
@@ -475,8 +477,8 @@ export default function Footer() {
                             </p>
 
                             {/* Subscription Input Form */}
-                            <form 
-                                className={`relative flex items-center bg-surface rounded-xl border border-sage/25 focus-within:border-forest focus-within:ring-4 focus-within:ring-forest/5 p-1 transition-all duration-300 shadow-[inset_0_1px_3px_rgba(0,0,0,0.01)] ${shouldShake ? "shake-animation border-brick ring-4 ring-red-100" : ""}`} 
+                            <form
+                                className={`relative flex items-center bg-surface rounded-xl border border-sage/25 focus-within:border-forest focus-within:ring-4 focus-within:ring-forest/5 p-1 transition-all duration-300 shadow-[inset_0_1px_3px_rgba(0,0,0,0.01)] ${shouldShake ? "shake-animation border-brick ring-4 ring-red-100" : ""}`}
                                 onSubmit={handleSubscribe}
                                 noValidate
                             >
@@ -493,11 +495,10 @@ export default function Footer() {
                                 />
                                 <button
                                     type="submit"
-                                    className={`absolute right-1 top-1 bottom-1 px-4.5 rounded-lg flex items-center justify-center shadow-md transition-all duration-300 cursor-pointer ${
-                                        isSubscribed
+                                    className={`absolute right-1 top-1 bottom-1 px-4.5 rounded-lg flex items-center justify-center shadow-md transition-all duration-300 cursor-pointer ${isSubscribed
                                             ? "bg-[#22c55e] text-white hover:scale-100"
                                             : "bg-gradient-to-r from-forest to-forest-light hover:from-forest-light hover:to-forest hover:scale-105 active:scale-95 text-white"
-                                    }`}
+                                        }`}
                                     aria-label="Subscribe"
                                     disabled={isSubscribed}
                                 >
@@ -542,7 +543,8 @@ export default function Footer() {
             <div className="border-t border-sage/15 pt-8 my-4 text-xs relative">
                 <div className="container mx-auto px-6 sm:px-12 lg:px-24 flex flex-col sm:flex-row justify-center items-center gap-4 text-gray-400">
                     <p className="font-semibold select-none">
-                        &copy; 2026 Drymato Foods India. All Rights Reserved. From Farm to Screen, Crafted by Fuel It Online.
+                        {/* &copy; 2025 Drymato Foods India. All Rights Reserved. From Farm to Screen, Crafted by Fuel It Online. */}
+                        &copy; 2025 Drymato Foods India. All Rights Reserved.
                     </p>
                 </div>
             </div>

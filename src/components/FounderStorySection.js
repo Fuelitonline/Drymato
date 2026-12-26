@@ -1,218 +1,3 @@
-// "use client";
-
-// import { useEffect, useRef } from "react";
-// import gsap from "gsap";
-// import { ScrollTrigger } from "gsap/ScrollTrigger";
-// import Image from "next/image";
-// import { useRouter } from "next/navigation";
-
-// export default function FounderStorySection() {
-//     const sectionRef = useRef(null);
-//     const leftColRef = useRef(null);
-//     const rightColRef = useRef(null);
-//     const tomatotreeRef = useRef(null);
-//     const textWrapperRef = useRef(null);
-//     const tomato1Ref = useRef(null);
-//     const tomato2Ref = useRef(null);
-//     const router = useRouter();
-
-
-//     useEffect(() => {
-//         gsap.registerPlugin(ScrollTrigger);
-
-//         const section = sectionRef.current;
-//         if (!section) return;
-
-//         const tl = gsap.timeline({
-//             scrollTrigger: {
-//                 trigger: section,
-//                 start: "top 80%",
-//                 end: "bottom 20%",
-//                 toggleActions: "restart reset restart reset",
-//             }
-//         });
-
-//         // Set initial states
-//         gsap.set(leftColRef.current, { x: -250, y: 250, opacity: 0 });
-//         gsap.set(rightColRef.current, { opacity: 0 });
-//         gsap.set(tomatotreeRef.current, { scale: 0.8, x: 50, opacity: 0 });
-//         gsap.set(textWrapperRef.current, { x: 150, opacity: 0 });
-//         gsap.set(tomato1Ref.current, { x: 0, y: 0, scale: 0.1, opacity: 0 });
-//         gsap.set(tomato2Ref.current, { x: 0, y: 0, scale: 0.1, opacity: 0 });
-
-//         // Build timeline animation sequence
-//         tl.to(leftColRef.current, {
-//             x: 0,
-//             y: 0,
-//             opacity: 1,
-//             duration: 1.2,
-//             ease: "power4.out" // fast to slow speed
-//         })
-//             .to(rightColRef.current, {
-//                 opacity: 1,
-//                 duration: 0.3
-//             }, "-=0.6")
-//             .to(tomatotreeRef.current, {
-//                 scale: 1,
-//                 x: 0,
-//                 opacity: 0.28,
-//                 duration: 1.0,
-//                 ease: "power3.out" // right tree comes
-//             }, "-=0.5")
-//             .to(textWrapperRef.current, {
-//                 x: 0,
-//                 opacity: 1,
-//                 duration: 1.2,
-//                 ease: "power4.out" // text comes fast to slow
-//             }, "-=0.4")
-//             .to(tomato1Ref.current, {
-//                 x: 140,
-//                 y: -120,
-//                 rotation: 35,
-//                 scale: 1.1,
-//                 opacity: 1,
-//                 duration: 0.8,
-//                 ease: "back.out(1.8)"
-//             }, "-=0.8")
-//             .to(tomato2Ref.current, {
-//                 x: 100,
-//                 y: -160,
-//                 rotation: -45,
-//                 scale: 0.95,
-//                 opacity: 1,
-//                 duration: 0.8,
-//                 ease: "back.out(1.8)"
-//             }, "-=0.6");
-
-//         return () => {
-//             if (tl.scrollTrigger) tl.scrollTrigger.kill();
-//             tl.kill();
-//         };
-//     }, []);
-
-//     return (
-//         <section ref={sectionRef} className="w-full bg-white overflow-hidden flex flex-col lg:flex-row relative ">
-
-//             {/* Left Column: Founder/Story Image */}
-//             <div
-//                 ref={leftColRef}
-//                 className="lg:w-[55%] w-full min-h-[400px] lg:min-h-[720px] relative overflow-hidden opacity-0 z-10"
-//             >
-//                 <Image
-//                     src="/poped-out--dried-tomato.png"
-//                     alt="Drymato Founder Story"
-//                     fill
-//                     sizes="(max-width: 1024px) 100vw, 55vw"
-//                     className="absolute inset-y-0 left-[-2%] w-[130%] h-full object-contain object-left-bottom pt-3 lg:pt-5 "
-//                 />
-
-//                 {/* Floating tomatoes designed to look like they are popping out from the jar area */}
-//                 <div
-//                     ref={tomato1Ref}
-//                     className="absolute bottom-[18%] left-[70%] w-14 h-14 pointer-events-none select-none z-20 opacity-0"
-//                 >
-//                     <Image
-//                         src="/tomatoimg.png"
-//                         alt="Popping Tomato 1"
-//                         width={56}
-//                         height={56}
-//                         className="w-full h-full object-contain filter drop-shadow-md"
-//                     />
-//                 </div>
-
-//                 <div
-//                     ref={tomato2Ref}
-//                     className="absolute bottom-[20%] left-[70%] w-12 h-12 pointer-events-none select-none z-20 opacity-0"
-//                 >
-//                     <Image
-//                         src="/tomatoimg.png"
-//                         alt="Popping Tomato 2"
-//                         width={48}
-//                         height={48}
-//                         className="w-full h-full object-contain filter drop-shadow-md"
-//                     />
-//                 </div>
-//             </div>
-
-//             {/* Right Column: Content Container */}
-//             <div
-//                 ref={rightColRef}
-//                 className="lg:w-[45%] w-full bg-white py-20 px-8 sm:py-10 sm:px-16 lg:pr-24 lg:pl-1 flex flex-col justify-center relative overflow-hidden z-10 opacity-0"
-//             >
-//                 {/* Decorative Large Background Tomato Tree (partially hidden offscreen) */}
-//                 <div
-//                     ref={tomatotreeRef}
-//                     className="absolute right-[-60px] bottom-[-40px] w-[450px] sm:w-[600px] h-auto pointer-events-none select-none z-0 opacity-[0.28]"
-//                 >
-//                     <Image
-//                         src="/tomatotree.png"
-//                         alt="Tomato Tree Background"
-//                         width={600}
-//                         height={600}
-//                         className="w-full h-auto object-contain filter saturate-50"
-//                     />
-//                 </div>
-
-//                 {/* Section Content */}
-//                 <div
-//                     ref={textWrapperRef}
-//                     className="relative z-10 flex flex-col items-start max-w-lg"
-//                 >
-
-//                     {/* Category Label */}
-//                     <span className="font-dancing text-[#b0121a] text-[clamp(1.6rem,2.6vw,2.2rem)] font-semibold mb-2 block">
-//                         Our Story
-//                     </span>
-
-//                     {/* Section Title */}
-//                     <h2 className="font-poppins text-3xl sm:text-4xl md:text-[42px] font-bold text-gray-900 leading-[1.25] mb-6">
-//                         Born from a Love for<br className="hidden sm:block" /> Real Tomatoes
-//                     </h2>
-
-//                     {/* Paragraph 1 */}
-//                     <p className="text-[13px] sm:text-[14px] text-gray-500 leading-relaxed font-semibold mb-5">
-//                         At Drymato, we believe real food comes from nature and time. We handpick the freshest tomatoes and naturally sun-dry them to preserve their authentic flavor, texture and nutrition.
-//                     </p>
-
-//                     {/* Paragraph 2 */}
-//                     <p className="text-[13px] sm:text-[14px] text-gray-500 leading-relaxed font-semibold mb-8">
-//                         No shortcuts. No preservatives. Just pure sun-dried goodness, crafted with love.
-//                     </p>
-
-//                     {/* CTA Button */}
-//                     <div>
-//                         <button onClick={() => router.push("/about-us#our-story")} className="group/btn relative overflow-hidden bg-[#b0121a] border-2 border-[#b0121a] text-white px-8 py-3.5 rounded-xl text-xs font-extrabold tracking-widest uppercase shadow-[0_6px_20px_rgba(176,18,26,0.12)] hover:shadow-[0_8px_25px_rgba(176,18,26,0.22)] active:shadow-[0_4px_12px_rgba(176,18,26,0.15)] hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300 cursor-pointer z-10">
-//                             {/* Background bubble shape rising from bottom to top */}
-//                             <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[125%] aspect-square rounded-t-[50%] bg-white translate-y-full transition-transform duration-[750ms] ease-in-out z-0 group-hover/btn:translate-y-[12%]" />
-
-//                             <span className="relative z-10 transition-colors duration-300 group-hover/btn:text-[#b0121a]">
-//                                 READ OUR STORY
-//                             </span>
-//                         </button>
-//                     </div>
-
-//                 </div>
-
-//             </div>
-
-//             {/* Custom Styles */}
-//             <style>{`
-//                 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&family=Dancing+Script:wght@700&display=swap');
-
-//                 .font-poppins {
-//                     font-family: 'Poppins', sans-serif;
-//                 }
-//                 .font-dancing {
-//                     font-family: 'Dancing Script', cursive;
-//                 }
-//             `}</style>
-//         </section>
-//     );
-// }
-
-
-
-
 "use client";
 
 import { useEffect, useRef, useState } from "react";
@@ -274,77 +59,117 @@ export default function FounderStorySection() {
         return () => clearInterval(timer);
     }, []);
 
+    // useEffect(() => {
+    //     gsap.registerPlugin(ScrollTrigger);
+
+    //     const section = sectionRef.current;
+    //     if (!section) return;
+
+    //     const tl = gsap.timeline({
+    //         scrollTrigger: {
+    //             trigger: section,
+    //             start: "top 80%",
+    //             end: "bottom 20%",
+    //             toggleActions: "restart reset restart reset",
+    //         }
+    //     });
+
+    //     // Set initial states
+    //     gsap.set(leftColRef.current, { x: -250, y: 250, opacity: 0 });
+    //     gsap.set(rightColRef.current, { opacity: 0 });
+    //     gsap.set(tomatotreeRef.current, { scale: 0.8, x: 50, opacity: 0 });
+    //     gsap.set(textWrapperRef.current, { x: 150, opacity: 0 });
+    //     gsap.set(tomato1Ref.current, { x: 0, y: 0, scale: 0.1, opacity: 0 });
+    //     gsap.set(tomato2Ref.current, { x: 0, y: 0, scale: 0.1, opacity: 0 });
+
+    //     // Build timeline animation sequence
+    //     tl.to(leftColRef.current, {
+    //         x: 0,
+    //         y: 0,
+    //         opacity: 1,
+    //         duration: 1.2,
+    //         ease: "power4.out" // fast to slow speed
+    //     })
+    //         .to(rightColRef.current, {
+    //             opacity: 1,
+    //             duration: 0.3
+    //         }, "-=0.6")
+    //         .to(tomatotreeRef.current, {
+    //             scale: 1,
+    //             x: 0,
+    //             opacity: 0.28,
+    //             duration: 1.0,
+    //             ease: "power3.out" // right tree comes
+    //         }, "-=0.5")
+    //         .to(textWrapperRef.current, {
+    //             x: 0,
+    //             opacity: 1,
+    //             duration: 1.2,
+    //             ease: "power4.out" // text comes fast to slow
+    //         }, "-=0.4")
+    //         .to(tomato1Ref.current, {
+    //             x: 140,
+    //             y: -120,
+    //             rotation: 35,
+    //             scale: 1.1,
+    //             opacity: 1,
+    //             duration: 0.8,
+    //             ease: "back.out(1.8)"
+    //         }, "-=0.8")
+    //         .to(tomato2Ref.current, {
+    //             x: 100,
+    //             y: -160,
+    //             rotation: -45,
+    //             scale: 0.95,
+    //             opacity: 1,
+    //             duration: 0.8,
+    //             ease: "back.out(1.8)"
+    //         }, "-=0.6");
+
+    //     return () => {
+    //         if (tl.scrollTrigger) tl.scrollTrigger.kill();
+    //         tl.kill();
+    //     };
+    // }, []);
+
     useEffect(() => {
         gsap.registerPlugin(ScrollTrigger);
+        const mm = gsap.matchMedia();
 
-        const section = sectionRef.current;
-        if (!section) return;
-
-        const tl = gsap.timeline({
-            scrollTrigger: {
-                trigger: section,
-                start: "top 80%",
-                end: "bottom 20%",
-                toggleActions: "restart reset restart reset",
-            }
+        // Mobile and tablet: no scroll animation, show everything
+        mm.add("(max-width: 1023px)", () => {
+            gsap.set([leftColRef.current, rightColRef.current], { opacity: 1 });
         });
 
-        // Set initial states
-        gsap.set(leftColRef.current, { x: -250, y: 250, opacity: 0 });
-        gsap.set(rightColRef.current, { opacity: 0 });
-        gsap.set(tomatotreeRef.current, { scale: 0.8, x: 50, opacity: 0 });
-        gsap.set(textWrapperRef.current, { x: 150, opacity: 0 });
-        gsap.set(tomato1Ref.current, { x: 0, y: 0, scale: 0.1, opacity: 0 });
-        gsap.set(tomato2Ref.current, { x: 0, y: 0, scale: 0.1, opacity: 0 });
+        // Desktop: your original animation
+        mm.add("(min-width: 1024px)", () => {
+            const section = sectionRef.current;
+            if (!section) return;
 
-        // Build timeline animation sequence
-        tl.to(leftColRef.current, {
-            x: 0,
-            y: 0,
-            opacity: 1,
-            duration: 1.2,
-            ease: "power4.out" // fast to slow speed
-        })
-            .to(rightColRef.current, {
-                opacity: 1,
-                duration: 0.3
-            }, "-=0.6")
-            .to(tomatotreeRef.current, {
-                scale: 1,
-                x: 0,
-                opacity: 0.28,
-                duration: 1.0,
-                ease: "power3.out" // right tree comes
-            }, "-=0.5")
-            .to(textWrapperRef.current, {
-                x: 0,
-                opacity: 1,
-                duration: 1.2,
-                ease: "power4.out" // text comes fast to slow
-            }, "-=0.4")
-            .to(tomato1Ref.current, {
-                x: 140,
-                y: -120,
-                rotation: 35,
-                scale: 1.1,
-                opacity: 1,
-                duration: 0.8,
-                ease: "back.out(1.8)"
-            }, "-=0.8")
-            .to(tomato2Ref.current, {
-                x: 100,
-                y: -160,
-                rotation: -45,
-                scale: 0.95,
-                opacity: 1,
-                duration: 0.8,
-                ease: "back.out(1.8)"
-            }, "-=0.6");
+            gsap.set(leftColRef.current, { x: -250, y: 250, opacity: 0 });
+            gsap.set(rightColRef.current, { opacity: 0 });
+            gsap.set(tomatotreeRef.current, { scale: 0.8, x: 50, opacity: 0 });
+            gsap.set(textWrapperRef.current, { x: 150, opacity: 0 });
+            gsap.set([tomato1Ref.current, tomato2Ref.current], { x: 0, y: 0, scale: 0.1, opacity: 0 });
 
-        return () => {
-            if (tl.scrollTrigger) tl.scrollTrigger.kill();
-            tl.kill();
-        };
+            const tl = gsap.timeline({
+                scrollTrigger: {
+                    trigger: section,
+                    start: "top 80%",
+                    end: "bottom 20%",
+                    toggleActions: "restart reset restart reset",
+                },
+            });
+
+            tl.to(leftColRef.current, { x: 0, y: 0, opacity: 1, duration: 1.2, ease: "power4.out" })
+                .to(rightColRef.current, { opacity: 1, duration: 0.3 }, "-=0.6")
+                .to(tomatotreeRef.current, { scale: 1, x: 0, opacity: 0.28, duration: 1, ease: "power3.out" }, "-=0.5")
+                .to(textWrapperRef.current, { x: 0, opacity: 1, duration: 1.2, ease: "power4.out" }, "-=0.4")
+                .to(tomato1Ref.current, { x: 140, y: -120, rotation: 35, scale: 1.1, opacity: 1, duration: 0.8, ease: "back.out(1.8)" }, "-=0.8")
+                .to(tomato2Ref.current, { x: 100, y: -160, rotation: -45, scale: 0.95, opacity: 1, duration: 0.8, ease: "back.out(1.8)" }, "-=0.6");
+        });
+
+        return () => mm.revert();
     }, []);
 
     return (
@@ -353,10 +178,10 @@ export default function FounderStorySection() {
             {/* Left Column: Founder/Story Image */}
             <div
                 ref={leftColRef}
-                className="lg:w-[55%] w-full min-h-[400px] lg:min-h-[720px] relative overflow-hidden opacity-0 z-10"
+                className="lg:w-[55%] w-full min-h-[400px] lg:min-h-[680px] relative overflow-hidden opacity-0 z-10"
             >
                 <Image
-                    src="/poped-out--dried-tomato.png"
+                    src="/new-jars/Bursting-dried-tomatoes.png"
                     alt="Drymato Foods India Product Finder"
                     fill
                     sizes="(max-width: 1024px) 100vw, 55vw"

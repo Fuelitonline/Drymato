@@ -729,22 +729,8 @@
 
 
 
-//             {/* FAMOUS PRODUCTS SECTION */}
-//             <section className="relative w-full pt-10 pb-10 md:pt-15 md:pb-20 bg-[#fffaf5] z-10 overflow-hidden">
-//                 {/* Top Wave Divider */}
-//                 <div className="absolute top-0 left-0 w-full overflow-hidden leading-[0] z-20">
-//                     <svg className="relative block w-full h-[40px] md:h-[60px]" viewBox="0 0 1200 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-//                         <path d="M0,0 C150,90 350,20 500,60 C650,100 850,30 1000,70 C1100,90 1150,100 1200,80 L1200,0 L0,0 Z" fill="#ffffff" />
-//                     </svg>
-//                 </div>
-
-//                 {/* Bottom Wave Divider */}
-//                 <div className="absolute bottom-0 left-0 w-full overflow-hidden leading-[0] z-20">
-//                     <svg className="relative block w-full h-[40px] md:h-[60px]" viewBox="0 0 1200 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-//                         <path d="M0,120 C150,30 350,100 500,60 C650,20 850,90 1000,50 C1100,30 1150,20 1200,40 L1200,120 L0,120 Z" fill="#faf6f0" />
-//                     </svg>
-//                 </div>
-
+// //             {/* FAMOUS PRODUCTS SECTION */}
+//             <section className="relative w-full pt-10 pb-10 md:pt-15 md:pb-20 bg-surface z-10 overflow-hidden">
 //                 <div className="reveal-fade-right absolute bottom-10 right-[-100px] w-64 h-64 opacity-15 pointer-events-none">
 //                     <Image src="/tomatotree.png" alt="decoration" width={300} height={300} className="object-contain mix-blend-multiply" />
 //                 </div>
@@ -755,14 +741,12 @@
 //                 <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-10 relative z-10">
 
 //                     {/* Centered Heading */}
-//                     <div className="reveal-fade-up text-center mb-24 max-w-2xl mx-auto space-y-4">
-//                         <span className="text-[#a50808] font-dancing font-extrabold tracking-widest text-xs uppercase bg-red-50 px-3.5 py-1.5 rounded-full inline-block">
-//                             Our Best Sellers
-//                         </span>
-//                         <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 font-poppins tracking-tight">
+//                     <div className="reveal-fade-up flex flex-col items-center text-center mb-24 max-w-2xl mx-auto space-y-4">
+//                         <Eyebrow className="justify-center">Our Best Sellers</Eyebrow>
+//                         <h2 className="text-3xl sm:text-4xl font-bold text-forest tracking-tight">
 //                             Famous Products
 //                         </h2>
-//                         <p className="text-gray-500 font-semibold text-sm sm:text-base leading-relaxed">
+//                         <p className="text-foreground/70 font-medium text-sm sm:text-base leading-relaxed">
 //                             Taste our most loved creations, handcrafted using traditional sun-curing processes and premium ingredients.
 //                         </p>
 //                     </div>
@@ -775,7 +759,7 @@
 //                                 className="reveal-fade-up"
 //                                 style={{ transitionDelay: `${(index % 3) * 150}ms` }}
 //                             >
-//                                 <div className="about-card relative bg-white rounded-tl-[48px] rounded-br-[48px] rounded-tr-none rounded-bl-none shadow-[0_0_10px_rgba(0,0,0,0.08)] px-8 pb-8 pt-32 border border-gray-100 transition-all duration-500 hover:shadow-[0_25px_50px_rgba(165,8,8,0.1)] hover:-translate-y-2 flex flex-col items-center group h-full">
+//                                 <div className="about-card relative bg-white rounded-tl-[48px] rounded-br-[48px] rounded-tr-none rounded-bl-none shadow-[0_0_10px_rgba(36,56,34,0.08)] px-8 pb-8 pt-32 border border-sage/25 transition-all duration-500 hover:shadow-[0_25px_50px_rgba(36,56,34,0.12)] hover:-translate-y-2 flex flex-col items-center group h-full">
 //                                     {/* Image Container (Overlapping Top) */}
 //                                     <div className="absolute -top-28 left-1/2 -translate-x-1/2 w-56 h-56 flex items-center justify-center z-20">
 //                                         {/* Default Product Image */}
@@ -793,20 +777,20 @@
 
 //                                     {/* Title & Subtitle */}
 //                                     <div className="text-center mb-3">
-//                                         <h3 className="text-xl font-poppins font-semibold text-gray-900 leading-tight tracking-tight min-h-[56px] flex items-center justify-center px-2 group-hover:text-[#a50808] transition-colors duration-300">
+//                                         <h3 className="text-2xl font-bold text-forest leading-tight tracking-tight min-h-[56px] flex items-center justify-center px-2 group-hover:text-brick transition-colors duration-300">
 //                                             {product.title}
 //                                         </h3>
 //                                         {/* <p className="text-gray-500 text-sm font-semibold mt-0.5">{product.subtitle}</p> */}
 //                                     </div>
 
 //                                     {/* Product Short Description */}
-//                                     <p className="text-center text-gray-600 text-sm leading-relaxed mb-5 flex-grow">
+//                                     <p className="text-center text-foreground/70 font-medium text-sm leading-relaxed mb-5 flex-grow">
 //                                         {product.description}
 //                                     </p>
 
 //                                     {/* Checkmark Feature */}
-//                                     <div className="flex items-center justify-center gap-2 text-slate-700 font-semibold mb-6 text-sm">
-//                                         <svg className="w-4 h-4 text-[#a50808] shrink-0" fill="none" stroke="currentColor" strokeWidth="3.5" viewBox="0 0 24 24">
+//                                     <div className="flex items-center justify-center gap-2 text-foreground font-semibold mb-6 text-sm">
+//                                         <svg className="w-4 h-4 text-forest shrink-0" fill="none" stroke="currentColor" strokeWidth="3.5" viewBox="0 0 24 24">
 //                                             <path strokeLinecap="round" strokeLinejoin="round" d="m4.5 12.75 6 6 9-13.5" />
 //                                         </svg>
 //                                         <span>{product.feature}</span>
@@ -815,15 +799,15 @@
 //                                     {/* Action Button */}
 //                                     <Link
 //                                         href="/contact"
-//                                         className="group/btn relative overflow-hidden w-fit bg-[#a50808] border-2 border-[#a50808] text-white py-2.5 px-6 rounded-tl-2xl rounded-br-2xl rounded-tr-none rounded-bl-none font-extrabold flex items-center justify-center gap-2.5 transition-all duration-300 shadow-[0_6px_20px_rgba(165,8,8,0.18)] hover:shadow-[0_8px_25px_rgba(165,8,8,0.28)] active:scale-95 cursor-pointer z-10 self-center"
+//                                         className="group/btn relative overflow-hidden w-fit bg-forest border-2 border-forest text-white py-2.5 px-6 rounded-tl-2xl rounded-br-2xl rounded-tr-none rounded-bl-none font-extrabold flex items-center justify-center gap-2.5 transition-all duration-300 shadow-[0_6px_20px_rgba(36,56,34,0.15)] hover:shadow-[0_8px_25px_rgba(36,56,34,0.25)] active:scale-95 cursor-pointer z-10 self-center"
 //                                     >
 //                                         {/* Background bubble shape rising from bottom to top */}
 //                                         <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[125%] aspect-square rounded-t-[50%] bg-white translate-y-full transition-transform duration-[750ms] ease-in-out z-0 group-hover/btn:translate-y-[12%]" />
 
-//                                         <span className="relative z-10 transition-colors duration-300 group-hover/btn:text-[#a50808] text-xs tracking-widest font-black">
+//                                         <span className="relative z-10 transition-colors duration-300 group-hover/btn:text-forest text-xs tracking-widest font-extrabold">
 //                                             SHOP NOW
 //                                         </span>
-//                                         <span className="relative z-10 w-6 h-6 bg-white text-[#a50808] rounded-full flex items-center justify-center font-bold text-xs transition-all duration-300 group-hover/btn:bg-[#a50808] group-hover/btn:text-white transform group-hover/btn:translate-x-1 shadow-sm">
+//                                         <span className="relative z-10 w-6 h-6 bg-white text-forest rounded-full flex items-center justify-center font-bold text-xs transition-all duration-300 group-hover/btn:bg-forest group-hover/btn:text-white transform group-hover/btn:translate-x-1 shadow-sm">
 //                                             →
 //                                         </span>
 //                                     </Link>
@@ -1026,39 +1010,40 @@ import { FaHeart, FaSeedling, FaUtensils, FaArrowRight, FaQuoteLeft, FaShieldAlt
 import PreFooterBanner from "@/components/PreFooterBanner";
 import OurJourneySection from "@/components/OurJourneySection";
 import WhoWeServeSection from "@/components/WhoWeServeSection";
+import FamousProducts from "@/components/FamousProducts";
 
-const FAMOUS_PRODUCTS = [
-    {
-        id: 4,
-        title: "Olive Oil Marinated",
-        subtitle: "(Big Jar)",
-        image: "/jaar/oliver-oil-smalljaar.png",
-        hoverImage: "/jaar/oiled-opened-jaarSpread.png",
-        stars: 5,
-        feature: "Extra Virgin Olive Oil",
-        description: "Our premium olive oil marinated sun-dried tomatoes in a generous sharing big jar."
-    },
-    {
-        id: 2,
-        title: "Dehydrated Tomatoes",
-        subtitle: "(Big Jar)",
-        image: "/jaar/jaarslightroatateview.png",
-        hoverImage: "/dry-tomato-jaarspread.png",
-        stars: 5,
-        feature: "100% Natural",
-        description: "Our signature sun-dried tomatoes cured under the sun, packed in a generous family-sized big jar."
-    },
-    {
-        id: 7,
-        title: "Powdered Tomatoes",
-        subtitle: "(Seasoning Powder)",
-        image: "/jaar/powder-pouch-removebg.png",
-        hoverImage: "/jaar/spreading powder.png",
-        stars: 5,
-        feature: "100% Tomato Powder",
-        description: "Concentrated sun-dried tomato powder, perfect for gourmet kitchen seasoning and cooking."
-    }
-];
+// const FAMOUS_PRODUCTS = [
+//     {
+//         id: 4,
+//         title: "Olive Oil Marinated",
+//         subtitle: "(Big Jar)",
+//         image: "/jaar/oliver-oil-smalljaar.png",
+//         hoverImage: "/jaar/oiled-opened-jaarSpread.png",
+//         stars: 5,
+//         feature: "Extra Virgin Olive Oil",
+//         description: "Our premium olive oil marinated sun-dried tomatoes in a generous sharing big jar."
+//     },
+//     {
+//         id: 2,
+//         title: "Dehydrated Tomatoes",
+//         subtitle: "(Big Jar)",
+//         image: "/jaar/jaarslightroatateview.png",
+//         hoverImage: "/dry-tomato-jaarspread.png",
+//         stars: 5,
+//         feature: "100% Natural",
+//         description: "Our signature sun-dried tomatoes cured under the sun, packed in a generous family-sized big jar."
+//     },
+//     {
+//         id: 7,
+//         title: "Powdered Tomatoes",
+//         subtitle: "(Seasoning Powder)",
+//         image: "/jaar/powder-pouch-removebg.png",
+//         hoverImage: "/jaar/spreading powder.png",
+//         stars: 5,
+//         feature: "100% Tomato Powder",
+//         description: "Concentrated sun-dried tomato powder, perfect for gourmet kitchen seasoning and cooking."
+//     }
+// ];
 
 const TIMELINE = [
     {
@@ -1302,8 +1287,8 @@ export default function AboutUsClient() {
                     <div className="absolute -right-[190px] top-1/2 w-[420px] h-[460px] z-25 pointer-events-none drop-shadow-[0_15px_25px_rgba(0,0,0,0.22)] jar-reveal-left">
                         <div className="w-full h-full relative animate-float-slow">
                             <Image
-                                src="/jaar/sunflower-oil-smalljaar.png"
-                                alt="Drymato Foods India Olive Oil Tomato Jar"
+                                src="/new-jars/Dehydrated-Tomatoes.png"
+                                alt="Drymato Foods India Tomato Jar"
                                 fill
                                 className="object-contain"
                             />
@@ -1325,8 +1310,8 @@ export default function AboutUsClient() {
                     <div className="absolute -left-[150px] top-1/2 w-[280px] h-[420px] z-25 pointer-events-none drop-shadow-[0_15px_25px_rgba(0,0,0,0.22)] jar-reveal-right">
                         <div className="w-full h-full relative animate-float-slow-reverse">
                             <Image
-                                src="/jaar/oliver-oil-smalljaar.png"
-                                alt="Drymato Foods India Sunflower Oil Tomato Jar"
+                                src="/new-jars/Dehydrated-Onion.png"
+                                alt="Drymato Foods India Onion Jar"
                                 fill
                                 className="object-contain"
                             />
@@ -1447,16 +1432,16 @@ export default function AboutUsClient() {
                     {/* Right Column: Visual Mockup (Images) */}
                     <div className="lg:col-span-5 relative flex items-center justify-center h-[350px] sm:h-[480px] lg:h-[580px] xl:h-[650px] w-full reveal-fade-right">
                         {/* Main Image: dryTomato-tiltedLeft.png */}
-                        <div className="absolute right-[-24px] sm:right-[-48px] lg:right-[-96px] xl:right-[-150px] w-[115%] sm:w-[125%] lg:w-[160%] xl:w-[180%] h-[100%] sm:h-[105%] lg:h-[120%] xl:h-[130%] z-10 hover:scale-[1.02] transition-transform duration-500">
+                        <div className="absolute right-[-24px] sm:right-[-48px] lg:right-[-96px] xl:right-[-150px] w-[115%] sm:w-[125%] lg:w-[170%] h-[100%] sm:h-[105%] lg:h-[120%] z-10 hover:scale-[1.02] transition-transform duration-500">
                             <Image
-                                src="/spread_tomato.png"
+                                src="/new-jars/Mixed-Fruit.png"
                                 alt="Drymato Foods India gourmet jar tilted left"
                                 fill
                                 className="object-contain object-right"
                             />
                         </div>
 
-                        {/* Floating Cherry Tomato Sticker */}
+                        {/* Floating Cherry Tomato Sticker
                         <div className="absolute -top-6 right-0 w-16 h-16 sm:w-20 sm:h-20 z-20 opacity-80 pointer-events-none animate-float-slow-reverse">
                             <Image
                                 src="/tomatosticker.png"
@@ -1464,7 +1449,7 @@ export default function AboutUsClient() {
                                 fill
                                 className="object-contain mix-blend-multiply"
                             />
-                        </div>
+                        </div> */}
                     </div>
 
                 </div>
@@ -1654,9 +1639,9 @@ export default function AboutUsClient() {
                         </div>
 
                         {/* Jar 1 */}
-                        <div className="relative z-10 w-44 h-44 sm:w-72 sm:h-72 drop-shadow-[0_15px_30px_rgba(0,0,0,0.1)] hover:scale-105 transition-transform duration-500 -mr-16 animate-float-slow">
+                        <div className="relative z-10 w-44 h-44 sm:w-80 sm:h-80 drop-shadow-[0_15px_30px_rgba(0,0,0,0.1)] hover:scale-105 transition-transform duration-500 -mr-16 animate-float-slow">
                             <Image
-                                src="/jaar/oliver-oil-smalljaar.png"
+                                src="/new-jars/Dehydrated-Tomatoes2.png"
                                 alt="Olive oil marinated sun-dried tomatoes small jar"
                                 fill
                                 className="object-contain"
@@ -1664,9 +1649,9 @@ export default function AboutUsClient() {
                         </div>
 
                         {/* Jar 2 */}
-                        <div className="relative z-20 w-36 h-36 sm:w-56 sm:h-56 drop-shadow-[0_15px_30px_rgba(0,0,0,0.1)] hover:scale-105 transition-transform duration-500 mt-20 animate-float-slow-reverse">
+                        <div className="relative z-20 w-36 h-36 sm:w-60 sm:h-60 drop-shadow-[0_15px_30px_rgba(0,0,0,0.1)] hover:scale-105 transition-transform duration-500 mt-20 animate-float-slow-reverse">
                             <Image
-                                src="/jaar/jaarslightroatateview.png"
+                                src="/new-jars/Dehydrated-Onion-2.png"
                                 alt="Classic sun-dried tomato seasoning jar"
                                 fill
                                 className="object-contain"
@@ -1675,7 +1660,7 @@ export default function AboutUsClient() {
                     </div>
 
                     {/* Right Column: Narrative */}
-                    <div className="lg:col-span-6 space-y-5 reveal-fade-right">
+                    <div className="lg:col-span-6 py-16 md:py-0 space-y-5 reveal-fade-right">
                         <Eyebrow>OUR PRODUCT PHILOSOPHY</Eyebrow>
 
                         {/* Two-color theme heading matching other sections */}
@@ -1686,7 +1671,7 @@ export default function AboutUsClient() {
 
                         <div className="space-y-3 text-foreground/70 text-sm sm:text-base leading-relaxed font-medium">
                             <p>
-                                We don't look at dehydration as simply removing moisture. We look at it as creating an ingredient engineered for specific performance.
+                                We don&apos;t look at dehydration as simply removing moisture. We look at it as creating an ingredient engineered for specific performance.
                             </p>
                             <p className="text-xs sm:text-sm font-semibold text-forest uppercase tracking-wider pt-1">
                                 Whether your application requires:
@@ -1829,94 +1814,7 @@ export default function AboutUsClient() {
             <WhoWeServeSection />
 
             {/* FAMOUS PRODUCTS SECTION */}
-            <section className="relative w-full pt-10 pb-10 md:pt-15 md:pb-20 bg-surface z-10 overflow-hidden">
-                <div className="reveal-fade-right absolute bottom-10 right-[-100px] w-64 h-64 opacity-15 pointer-events-none">
-                    <Image src="/tomatotree.png" alt="decoration" width={300} height={300} className="object-contain mix-blend-multiply" />
-                </div>
-                <div className="reveal-fade-left absolute top-10 left-[-100px] w-64 h-64 opacity-15 pointer-events-none">
-                    <Image src="/lefttree.png" alt="decoration" width={300} height={300} className="object-contain mix-blend-multiply" />
-                </div>
-
-                <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-10 relative z-10">
-
-                    {/* Centered Heading */}
-                    <div className="reveal-fade-up flex flex-col items-center text-center mb-24 max-w-2xl mx-auto space-y-4">
-                        <Eyebrow className="justify-center">Our Best Sellers</Eyebrow>
-                        <h2 className="text-3xl sm:text-4xl font-bold text-forest tracking-tight">
-                            Famous Products
-                        </h2>
-                        <p className="text-foreground/70 font-medium text-sm sm:text-base leading-relaxed">
-                            Taste our most loved creations, handcrafted using traditional sun-curing processes and premium ingredients.
-                        </p>
-                    </div>
-
-                    {/* Products Grid */}
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-y-28 gap-x-8 pt-32 pb-28">
-                        {FAMOUS_PRODUCTS.map((product, index) => (
-                            <div
-                                key={product.id}
-                                className="reveal-fade-up"
-                                style={{ transitionDelay: `${(index % 3) * 150}ms` }}
-                            >
-                                <div className="about-card relative bg-white rounded-tl-[48px] rounded-br-[48px] rounded-tr-none rounded-bl-none shadow-[0_0_10px_rgba(36,56,34,0.08)] px-8 pb-8 pt-32 border border-sage/25 transition-all duration-500 hover:shadow-[0_25px_50px_rgba(36,56,34,0.12)] hover:-translate-y-2 flex flex-col items-center group h-full">
-                                    {/* Image Container (Overlapping Top) */}
-                                    <div className="absolute -top-28 left-1/2 -translate-x-1/2 w-56 h-56 flex items-center justify-center z-20">
-                                        {/* Default Product Image */}
-                                        <Image
-                                            src={product.image}
-                                            alt={product.title}
-                                            width={220}
-                                            height={220}
-                                            className="w-full h-full object-contain transform group-hover:scale-115 transition-transform duration-500"
-                                            style={{
-                                                filter: "drop-shadow(0 12px 20px rgba(0,0,0,0.12))"
-                                            }}
-                                        />
-                                    </div>
-
-                                    {/* Title & Subtitle */}
-                                    <div className="text-center mb-3">
-                                        <h3 className="text-2xl font-bold text-forest leading-tight tracking-tight min-h-[56px] flex items-center justify-center px-2 group-hover:text-brick transition-colors duration-300">
-                                            {product.title}
-                                        </h3>
-                                        {/* <p className="text-gray-500 text-sm font-semibold mt-0.5">{product.subtitle}</p> */}
-                                    </div>
-
-                                    {/* Product Short Description */}
-                                    <p className="text-center text-foreground/70 font-medium text-sm leading-relaxed mb-5 flex-grow">
-                                        {product.description}
-                                    </p>
-
-                                    {/* Checkmark Feature */}
-                                    <div className="flex items-center justify-center gap-2 text-foreground font-semibold mb-6 text-sm">
-                                        <svg className="w-4 h-4 text-forest shrink-0" fill="none" stroke="currentColor" strokeWidth="3.5" viewBox="0 0 24 24">
-                                            <path strokeLinecap="round" strokeLinejoin="round" d="m4.5 12.75 6 6 9-13.5" />
-                                        </svg>
-                                        <span>{product.feature}</span>
-                                    </div>
-
-                                    {/* Action Button */}
-                                    <Link
-                                        href="/contact"
-                                        className="group/btn relative overflow-hidden w-fit bg-forest border-2 border-forest text-white py-2.5 px-6 rounded-tl-2xl rounded-br-2xl rounded-tr-none rounded-bl-none font-extrabold flex items-center justify-center gap-2.5 transition-all duration-300 shadow-[0_6px_20px_rgba(36,56,34,0.15)] hover:shadow-[0_8px_25px_rgba(36,56,34,0.25)] active:scale-95 cursor-pointer z-10 self-center"
-                                    >
-                                        {/* Background bubble shape rising from bottom to top */}
-                                        <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[125%] aspect-square rounded-t-[50%] bg-white translate-y-full transition-transform duration-[750ms] ease-in-out z-0 group-hover/btn:translate-y-[12%]" />
-
-                                        <span className="relative z-10 transition-colors duration-300 group-hover/btn:text-forest text-xs tracking-widest font-extrabold">
-                                            SHOP NOW
-                                        </span>
-                                        <span className="relative z-10 w-6 h-6 bg-white text-forest rounded-full flex items-center justify-center font-bold text-xs transition-all duration-300 group-hover/btn:bg-forest group-hover/btn:text-white transform group-hover/btn:translate-x-1 shadow-sm">
-                                            →
-                                        </span>
-                                    </Link>
-                                </div>
-                            </div>
-                        ))}
-                    </div>
-
-                </div>
-            </section>
+            <FamousProducts />
 
 
             {/* WHAT MAKES OUR MODEL DIFFERENT */}
@@ -1964,120 +1862,120 @@ export default function AboutUsClient() {
 
                         {/* Right: ingredient tiles */}
                         <div className="lg:col-span-7 reveal-fade-right">
-    <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 sm:gap-5">
-        {[
-            {
-                title: "Fruits",
-                icon: FaHeart,
-                accent: "#a50808",
-                bg: "rgba(165,8,8,0.06)",
-                border: "rgba(165,8,8,0.18)",
-                dark: false,
-            },
-            {
-                title: "Vegetables",
-                icon: FaSeedling,
-                accent: "#243822",
-                bg: "rgba(36,56,34,0.06)",
-                border: "rgba(36,56,34,0.18)",
-                dark: false,
-            },
-            {
-                title: "Herbs",
-                icon: FaLeaf,
-                accent: "#7b8f68",
-                bg: "rgba(123,143,104,0.10)",
-                border: "rgba(123,143,104,0.25)",
-                dark: false,
-            },
-            {
-                title: "Powders",
-                icon: FaUtensils,
-                accent: "#b58a3a",
-                bg: "rgba(181,138,58,0.08)",
-                border: "rgba(181,138,58,0.22)",
-                dark: false,
-            },
-            {
-                title: "Custom Formats",
-                icon: FaCog,
-                accent: "#243822",
-                bg: "rgba(36,56,34,0.06)",
-                border: "rgba(36,56,34,0.18)",
-                dark: false,
-            },
-        ].map((item, index) => {
-            const ItemIcon = item.icon;
+                            <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 sm:gap-5">
+                                {[
+                                    {
+                                        title: "Fruits",
+                                        icon: FaHeart,
+                                        accent: "#a50808",
+                                        bg: "rgba(165,8,8,0.06)",
+                                        border: "rgba(165,8,8,0.18)",
+                                        dark: false,
+                                    },
+                                    {
+                                        title: "Vegetables",
+                                        icon: FaSeedling,
+                                        accent: "#243822",
+                                        bg: "rgba(36,56,34,0.06)",
+                                        border: "rgba(36,56,34,0.18)",
+                                        dark: false,
+                                    },
+                                    {
+                                        title: "Herbs",
+                                        icon: FaLeaf,
+                                        accent: "#7b8f68",
+                                        bg: "rgba(123,143,104,0.10)",
+                                        border: "rgba(123,143,104,0.25)",
+                                        dark: false,
+                                    },
+                                    {
+                                        title: "Powders",
+                                        icon: FaUtensils,
+                                        accent: "#b58a3a",
+                                        bg: "rgba(181,138,58,0.08)",
+                                        border: "rgba(181,138,58,0.22)",
+                                        dark: false,
+                                    },
+                                    {
+                                        title: "Custom Formats",
+                                        icon: FaCog,
+                                        accent: "#243822",
+                                        bg: "rgba(36,56,34,0.06)",
+                                        border: "rgba(36,56,34,0.18)",
+                                        dark: false,
+                                    },
+                                ].map((item, index) => {
+                                    const ItemIcon = item.icon;
 
-            const leaf =
-                index % 2 === 0
-                    ? "rounded-tl-[44px] rounded-br-[44px] rounded-tr-[12px] rounded-bl-[12px]"
-                    : "rounded-tr-[44px] rounded-bl-[44px] rounded-tl-[12px] rounded-br-[12px]";
+                                    const leaf =
+                                        index % 2 === 0
+                                            ? "rounded-tl-[44px] rounded-br-[44px] rounded-tr-[12px] rounded-bl-[12px]"
+                                            : "rounded-tr-[44px] rounded-bl-[44px] rounded-tl-[12px] rounded-br-[12px]";
 
-            return (
-                <div
-                    key={item.title}
-                    className={`reveal-card group relative flex flex-col justify-between min-h-[105px] sm:min-h-[115px] p-4 sm:p-5 border shadow-[0_10px_26px_rgba(36,56,34,0.07)] transition-all duration-300 overflow-hidden ${leaf}`}
-                    style={{
-                        backgroundColor: item.bg,
-                        borderColor: item.border,
-                    }}
-                >
-                    {/* Number + Icon */}
-                    <div className="flex items-center justify-between">
-                        <span
-                            className="text-[11px] font-black tracking-[0.2em]"
-                            style={{ color: item.accent }}
-                        >
-                            {String(index + 1).padStart(2, "0")}
-                        </span>
+                                    return (
+                                        <div
+                                            key={item.title}
+                                            className={`reveal-card group relative flex flex-col justify-between min-h-[105px] sm:min-h-[115px] p-4 sm:p-5 border shadow-[0_10px_26px_rgba(36,56,34,0.07)] transition-all duration-300 overflow-hidden ${leaf}`}
+                                            style={{
+                                                backgroundColor: item.bg,
+                                                borderColor: item.border,
+                                            }}
+                                        >
+                                            {/* Number + Icon */}
+                                            <div className="flex items-center justify-between">
+                                                <span
+                                                    className="text-[11px] font-black tracking-[0.2em]"
+                                                    style={{ color: item.accent }}
+                                                >
+                                                    {String(index + 1).padStart(2, "0")}
+                                                </span>
 
-                        <div
-                            className="w-10 h-10 rounded-full flex items-center justify-center transition-transform duration-500 group-hover:scale-110 group-hover:rotate-6"
-                            style={{
-                                backgroundColor: "rgba(255,255,255,0.75)",
-                                color: item.accent,
-                            }}
-                        >
-                            <ItemIcon className="w-4 h-4" />
+                                                <div
+                                                    className="w-10 h-10 rounded-full flex items-center justify-center transition-transform duration-500 group-hover:scale-110 group-hover:rotate-6"
+                                                    style={{
+                                                        backgroundColor: "rgba(255,255,255,0.75)",
+                                                        color: item.accent,
+                                                    }}
+                                                >
+                                                    <ItemIcon className="w-4 h-4" />
+                                                </div>
+                                            </div>
+
+                                            {/* Title */}
+                                            <div>
+                                                <div
+                                                    className="w-8 h-[2px] mb-3 group-hover:w-14 transition-all duration-500"
+                                                    style={{
+                                                        backgroundColor: item.accent,
+                                                    }}
+                                                />
+
+                                                <h3
+                                                    className="font-serif text-base sm:text-lg font-bold leading-snug"
+                                                    style={{
+                                                        color: "#243822",
+                                                    }}
+                                                >
+                                                    {item.title}
+                                                </h3>
+                                            </div>
+
+                                            {/* Arrow */}
+                                            {index < 4 && (
+                                                <span
+                                                    className="hidden sm:flex absolute bottom-4 right-4 text-sm font-bold opacity-50 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-1"
+                                                    style={{
+                                                        color: item.accent,
+                                                    }}
+                                                >
+                                                    →
+                                                </span>
+                                            )}
+                                        </div>
+                                    );
+                                })}
+                            </div>
                         </div>
-                    </div>
-
-                    {/* Title */}
-                    <div>
-                        <div
-                            className="w-8 h-[2px] mb-3 group-hover:w-14 transition-all duration-500"
-                            style={{
-                                backgroundColor: item.accent,
-                            }}
-                        />
-
-                        <h3
-                            className="font-serif text-base sm:text-lg font-bold leading-snug"
-                            style={{
-                                color: "#243822",
-                            }}
-                        >
-                            {item.title}
-                        </h3>
-                    </div>
-
-                    {/* Arrow */}
-                    {index < 4 && (
-                        <span
-                            className="hidden sm:flex absolute bottom-4 right-4 text-sm font-bold opacity-50 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-1"
-                            style={{
-                                color: item.accent,
-                            }}
-                        >
-                            →
-                        </span>
-                    )}
-                </div>
-            );
-        })}
-    </div>
-</div>
                     </div>
                 </div>
             </section>
@@ -2105,7 +2003,7 @@ export default function AboutUsClient() {
                         <div className="absolute -bottom-8 -right-4 sm:-right-10 w-40 h-48 sm:w-52 sm:h-60 z-20 pointer-events-none drop-shadow-[0_15px_25px_rgba(0,0,0,0.22)]">
                             <div className="w-full h-full relative animate-float-slow">
                                 <Image
-                                    src="/jaar/jaarslightroatateview.png"
+                                    src="/new-jars/Dehydrated-Tomatoes2.png"
                                     alt="Drymato Foods India dehydrated tomato jar"
                                     fill
                                     className="object-contain"
@@ -2149,190 +2047,190 @@ export default function AboutUsClient() {
             </section>
 
             {/* OUR PROMISE */}
-         
-<section className="w-full bg-[#fff] py-20 sm:py-24 lg:py-28 px-6 md:px-10 lg:px-14 relative overflow-hidden">
 
-    {/* ================= SOFT BACKGROUND BLOBS ================= */}
-    <div className="absolute left-[3%] top-[8%] w-44 h-44 rounded-full bg-[#f3e8df]/50 blur-3xl pointer-events-none" />
-    <div className="absolute right-[5%] top-[12%] w-52 h-52 rounded-full bg-[#e5eadf]/50 blur-3xl pointer-events-none" />
-    <div className="absolute left-[10%] bottom-[8%] w-48 h-48 rounded-full bg-[#e9e1ed]/40 blur-3xl pointer-events-none" />
-    <div className="absolute right-[12%] bottom-[5%] w-44 h-44 rounded-full bg-[#f0e7d2]/50 blur-3xl pointer-events-none" />
+            <section className="w-full bg-[#fff] py-20 sm:py-24 lg:py-28 px-6 md:px-10 lg:px-14 relative overflow-hidden">
 
-    <div className="max-w-7xl mx-auto relative z-10">
+                {/* ================= SOFT BACKGROUND BLOBS ================= */}
+                <div className="absolute left-[3%] top-[8%] w-44 h-44 rounded-full bg-[#f3e8df]/50 blur-3xl pointer-events-none" />
+                <div className="absolute right-[5%] top-[12%] w-52 h-52 rounded-full bg-[#e5eadf]/50 blur-3xl pointer-events-none" />
+                <div className="absolute left-[10%] bottom-[8%] w-48 h-48 rounded-full bg-[#e9e1ed]/40 blur-3xl pointer-events-none" />
+                <div className="absolute right-[12%] bottom-[5%] w-44 h-44 rounded-full bg-[#f0e7d2]/50 blur-3xl pointer-events-none" />
 
-        {/* ================= HEADER ================= */}
-        <div className="max-w-3xl mx-auto text-center mb-12 sm:mb-14 reveal-fade-up">
+                <div className="max-w-7xl mx-auto relative z-10">
 
-            {/* Eyebrow */}
-            <div className="flex items-center justify-center gap-3 mb-4">
+                    {/* ================= HEADER ================= */}
+                    <div className="max-w-3xl mx-auto text-center mb-12 sm:mb-14 reveal-fade-up">
 
-                <span className="w-8 sm:w-10 h-[2px] bg-[#a50808]" />
+                        {/* Eyebrow */}
+                        <div className="flex items-center justify-center gap-3 mb-4">
 
-                <span className="text-[10px] sm:text-xs font-bold uppercase tracking-[0.22em] text-[#a50808] font-poppins">
-                    OUR PROMISE
-                </span>
+                            <span className="w-8 sm:w-10 h-[2px] bg-[#a50808]" />
 
-                <span className="w-8 sm:w-10 h-[2px] bg-[#a50808]" />
-
-            </div>
-
-            {/* Heading */}
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-[46px] font-bold leading-[1.12] text-[#1e3d2f]">
-                Simple in Principle.{" "}
-                <span className="text-[#a50808]">
-                    Serious in Execution.
-                </span>
-            </h2>
-
-        </div>
-
-
-        {/* ================= PROMISE CARDS ================= */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
-
-            {[
-                {
-                    line: "Source responsibly.",
-                    icon: FaSeedling,
-                    bgColor: "#edf3eb",
-                    iconColor: "#243822",
-                    textColor: "#243822",
-                    descColor: "#53604f",
-                },
-                {
-                    line: "Process carefully.",
-                    icon: FaCog,
-                    bgColor: "#f7ebe8",
-                    iconColor: "#a50808",
-                    textColor: "#243822",
-                    descColor: "#66534f",
-                },
-                {
-                    line: "Maintain consistency.",
-                    icon: FaShieldAlt,
-                    bgColor: "#f7f0df",
-                    iconColor: "#b58a3a",
-                    textColor: "#243822",
-                    descColor: "#665e4d",
-                },
-                {
-                    line: "Pack appropriately.",
-                    icon: FaBoxOpen,
-                    bgColor: "#edf3eb",
-                    iconColor: "#243822",
-                    textColor: "#243822",
-                    descColor: "#53604f",
-                },
-                {
-                    line: "Supply reliably.",
-                    icon: FaHandshake,
-                    bgColor: "#f7ebe8",
-                    iconColor: "#a50808",
-                    textColor: "#243822",
-                    descColor: "#66534f",
-                },
-            ].map((item, index) => {
-
-                const PromiseIcon = item.icon;
-
-                return (
-                    <div
-                        key={item.line}
-                        className="relative group cursor-pointer overflow-hidden transition-all duration-300 hover:-translate-y-2 shadow-sm hover:shadow-xl flex flex-col justify-between min-h-[260px] sm:min-h-[280px] p-6 sm:p-7"
-                        style={{
-                            backgroundColor: item.bgColor,
-                            borderRadius:
-                                index % 2 === 0
-                                    ? "32px 85px 28px 28px"
-                                    : "85px 32px 28px 28px",
-                        }}
-                    >
-
-                        {/* ================= BACKGROUND NUMBER ================= */}
-                        <span
-                            className="absolute right-5 bottom-0 text-[100px] sm:text-[110px] font-bold font-serif leading-none opacity-[0.06] group-hover:opacity-[0.11] transition-opacity duration-500 pointer-events-none select-none"
-                            style={{
-                                color: item.iconColor,
-                            }}
-                        >
-                            {String(index + 1).padStart(2, "0")}
-                        </span>
-
-
-                        {/* ================= TOP CONTENT ================= */}
-                        <div className="relative z-10">
-
-                            {/* Icon */}
-                            <div
-                                className="mb-5 w-12 h-12 rounded-2xl flex items-center justify-center transition-all duration-500 group-hover:scale-110 group-hover:rotate-6"
-                                style={{
-                                    backgroundColor: "rgba(255,255,255,0.72)",
-                                    color: item.iconColor,
-                                }}
-                            >
-                                <PromiseIcon className="w-6 h-6" />
-                            </div>
-
-
-                            {/* Number */}
-                            <span
-                                className="block text-[10px] font-bold tracking-[0.2em] uppercase mb-3"
-                                style={{
-                                    color: item.iconColor,
-                                }}
-                            >
-                                {String(index + 1).padStart(2, "0")}
+                            <span className="text-[10px] sm:text-xs font-bold uppercase tracking-[0.22em] text-[#a50808] font-poppins">
+                                OUR PROMISE
                             </span>
 
-
-                            {/* Heading */}
-                            <h3
-                                className="font-serif font-bold text-xl sm:text-2xl leading-snug transition-colors duration-300 group-hover:text-[#a50808]"
-                                style={{
-                                    color: item.textColor,
-                                }}
-                            >
-                                {item.line}
-                            </h3>
+                            <span className="w-8 sm:w-10 h-[2px] bg-[#a50808]" />
 
                         </div>
 
-
-                        {/* ================= BOTTOM ACCENT ================= */}
-                        <div className="relative z-10 mt-8">
-
-                            <div
-                                className="w-8 h-[3px] rounded-full group-hover:w-16 transition-all duration-500"
-                                style={{
-                                    backgroundColor: item.iconColor,
-                                }}
-                            />
-
-                        </div>
+                        {/* Heading */}
+                        <h2 className="font-serif text-3xl sm:text-4xl lg:text-[46px] font-bold leading-[1.12] text-[#1e3d2f]">
+                            Simple in Principle.{" "}
+                            <span className="text-[#a50808]">
+                                Serious in Execution.
+                            </span>
+                        </h2>
 
                     </div>
-                );
-            })}
-
-        </div>
 
 
-        {/* ================= BOTTOM STATEMENT ================= */}
-        <div className="mt-12 sm:mt-14 flex items-center justify-center gap-5 reveal-fade-up">
+                    {/* ================= PROMISE CARDS ================= */}
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
 
-            <span className="hidden sm:block h-px w-16 sm:w-24 bg-[#243822]/20" />
+                        {[
+                            {
+                                line: "Source responsibly.",
+                                icon: FaSeedling,
+                                bgColor: "#edf3eb",
+                                iconColor: "#243822",
+                                textColor: "#243822",
+                                descColor: "#53604f",
+                            },
+                            {
+                                line: "Process carefully.",
+                                icon: FaCog,
+                                bgColor: "#f7ebe8",
+                                iconColor: "#a50808",
+                                textColor: "#243822",
+                                descColor: "#66534f",
+                            },
+                            {
+                                line: "Maintain consistency.",
+                                icon: FaShieldAlt,
+                                bgColor: "#f7f0df",
+                                iconColor: "#b58a3a",
+                                textColor: "#243822",
+                                descColor: "#665e4d",
+                            },
+                            {
+                                line: "Pack appropriately.",
+                                icon: FaBoxOpen,
+                                bgColor: "#edf3eb",
+                                iconColor: "#243822",
+                                textColor: "#243822",
+                                descColor: "#53604f",
+                            },
+                            {
+                                line: "Supply reliably.",
+                                icon: FaHandshake,
+                                bgColor: "#f7ebe8",
+                                iconColor: "#a50808",
+                                textColor: "#243822",
+                                descColor: "#66534f",
+                            },
+                        ].map((item, index) => {
 
-            <p className="font-serif italic text-[#a50808] text-xl sm:text-2xl lg:text-3xl text-center">
-                That&apos;s the Drymato Foods India way.
-            </p>
+                            const PromiseIcon = item.icon;
 
-            <span className="hidden sm:block h-px w-16 sm:w-24 bg-[#243822]/20" />
+                            return (
+                                <div
+                                    key={item.line}
+                                    className="relative group cursor-pointer overflow-hidden transition-all duration-300 hover:-translate-y-2 shadow-sm hover:shadow-xl flex flex-col justify-between min-h-[260px] sm:min-h-[280px] p-6 sm:p-7"
+                                    style={{
+                                        backgroundColor: item.bgColor,
+                                        borderRadius:
+                                            index % 2 === 0
+                                                ? "32px 85px 28px 28px"
+                                                : "85px 32px 28px 28px",
+                                    }}
+                                >
 
-        </div>
+                                    {/* ================= BACKGROUND NUMBER ================= */}
+                                    <span
+                                        className="absolute right-5 bottom-0 text-[100px] sm:text-[110px] font-bold font-serif leading-none opacity-[0.06] group-hover:opacity-[0.11] transition-opacity duration-500 pointer-events-none select-none"
+                                        style={{
+                                            color: item.iconColor,
+                                        }}
+                                    >
+                                        {String(index + 1).padStart(2, "0")}
+                                    </span>
 
-    </div>
 
-</section>
+                                    {/* ================= TOP CONTENT ================= */}
+                                    <div className="relative z-10">
+
+                                        {/* Icon */}
+                                        <div
+                                            className="mb-5 w-12 h-12 rounded-2xl flex items-center justify-center transition-all duration-500 group-hover:scale-110 group-hover:rotate-6"
+                                            style={{
+                                                backgroundColor: "rgba(255,255,255,0.72)",
+                                                color: item.iconColor,
+                                            }}
+                                        >
+                                            <PromiseIcon className="w-6 h-6" />
+                                        </div>
+
+
+                                        {/* Number */}
+                                        <span
+                                            className="block text-[10px] font-bold tracking-[0.2em] uppercase mb-3"
+                                            style={{
+                                                color: item.iconColor,
+                                            }}
+                                        >
+                                            {String(index + 1).padStart(2, "0")}
+                                        </span>
+
+
+                                        {/* Heading */}
+                                        <h3
+                                            className="font-serif font-bold text-xl sm:text-2xl leading-snug transition-colors duration-300 group-hover:text-[#a50808]"
+                                            style={{
+                                                color: item.textColor,
+                                            }}
+                                        >
+                                            {item.line}
+                                        </h3>
+
+                                    </div>
+
+
+                                    {/* ================= BOTTOM ACCENT ================= */}
+                                    <div className="relative z-10 mt-8">
+
+                                        <div
+                                            className="w-8 h-[3px] rounded-full group-hover:w-16 transition-all duration-500"
+                                            style={{
+                                                backgroundColor: item.iconColor,
+                                            }}
+                                        />
+
+                                    </div>
+
+                                </div>
+                            );
+                        })}
+
+                    </div>
+
+
+                    {/* ================= BOTTOM STATEMENT ================= */}
+                    <div className="mt-12 sm:mt-14 flex items-center justify-center gap-5 reveal-fade-up">
+
+                        <span className="hidden sm:block h-px w-16 sm:w-24 bg-[#243822]/20" />
+
+                        <p className="font-serif italic text-[#a50808] text-xl sm:text-2xl lg:text-3xl text-center">
+                            That&apos;s the Drymato Foods India way.
+                        </p>
+
+                        <span className="hidden sm:block h-px w-16 sm:w-24 bg-[#243822]/20" />
+
+                    </div>
+
+                </div>
+
+            </section>
 
 
             {/* CALL TO ACTION */}

@@ -1650,15 +1650,13 @@ export default function WholesaleClient() {
         <div className="font-poppins relative">
             {toastBanner && (
                 <div className="fixed top-24 right-4 sm:right-8 z-[9999999] w-[92%] max-w-sm sm:max-w-md font-poppins transition-all duration-500 animate-in fade-in slide-in-from-top-4">
-                    <div className={`p-4 sm:p-5 rounded-2xl border-2 shadow-2xl flex items-center justify-between gap-3 ${
-                        toastBanner.type === "success"
-                            ? "bg-emerald-50 border-emerald-300 text-emerald-950 shadow-emerald-600/30"
-                            : "bg-red-50 border-red-300 text-red-950 shadow-red-600/30"
-                    }`}>
+                    <div className={`p-4 sm:p-5 rounded-2xl border-2 shadow-2xl flex items-center justify-between gap-3 ${toastBanner.type === "success"
+                        ? "bg-emerald-50 border-emerald-300 text-emerald-950 shadow-emerald-600/30"
+                        : "bg-red-50 border-red-300 text-red-950 shadow-red-600/30"
+                        }`}>
                         <div className="flex items-center gap-3">
-                            <div className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 ${
-                                toastBanner.type === "success" ? "bg-emerald-600 text-white" : "bg-red-600 text-white"
-                            }`}>
+                            <div className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 ${toastBanner.type === "success" ? "bg-emerald-600 text-white" : "bg-red-600 text-white"
+                                }`}>
                                 {toastBanner.type === "success" ? <FaCheckCircle className="w-4 h-4" /> : <FaExclamationCircle className="w-4 h-4" />}
                             </div>
                             <p className="text-xs sm:text-sm font-extrabold leading-snug">{toastBanner.message}</p>
@@ -1825,10 +1823,10 @@ export default function WholesaleClient() {
                         <div className="relative w-full h-[380px] sm:h-[440px] rounded-tl-[5rem] rounded-br-[5rem] overflow-hidden shadow-2xl border-4 border-white group">
 
                             <Image
-                                src="/wholesale_bulk_packaging.png"
+                                src="/images/bulk-export.png"
                                 alt="Drymato Foods India Wholesale Bulk Vacuum Packaging"
                                 fill
-                                className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                                className="object-cover scale-110 group-hover:scale-120 transition-transform duration-700 ease-out"
                             />
 
                             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
@@ -1986,7 +1984,7 @@ export default function WholesaleClient() {
                     {/* ================= CTA ================= */}
                     <div className="flex justify-center mt-10 sm:mt-12 reveal-fade-up">
 
-                        <a
+                        <Link
                             href="/product"
                             className="group inline-flex items-center justify-center gap-3 px-8 py-3.5 rounded-full bg-[#243822] text-white text-xs sm:text-sm font-bold uppercase tracking-widest font-poppins shadow-lg shadow-green-900/10 hover:-translate-y-1 hover:bg-[#1e301d] transition-all duration-300"
                         >
@@ -1997,177 +1995,177 @@ export default function WholesaleClient() {
                             <span className="transition-transform duration-300 group-hover:translate-x-1">
                                 →
                             </span>
-                        </a>
+                        </Link>
 
                     </div>
 
                 </div>
             </section>
 
-   {/* =========================================================
+            {/* =========================================================
     SECTION 4: BULK REQUIREMENTS
 ========================================================= */}
-<section
-    ref={bulkSectionRef}
-    className="relative z-10 py-16 sm:py-20 lg:py-24 font-poppins overflow-hidden bg-[#faf7f1]"
->
-    {/* Decorative Background */}
-    <div className="absolute -top-32 -right-32 w-80 h-80 rounded-full bg-[#a50808]/5 blur-3xl pointer-events-none" />
-    <div className="absolute -bottom-32 -left-32 w-80 h-80 rounded-full bg-[#243822]/5 blur-3xl pointer-events-none" />
+            <section
+                ref={bulkSectionRef}
+                className="relative z-10 py-16 sm:py-20 lg:py-24 font-poppins overflow-hidden bg-[#faf7f1]"
+            >
+                {/* Decorative Background */}
+                <div className="absolute -top-32 -right-32 w-80 h-80 rounded-full bg-[#a50808]/5 blur-3xl pointer-events-none" />
+                <div className="absolute -bottom-32 -left-32 w-80 h-80 rounded-full bg-[#243822]/5 blur-3xl pointer-events-none" />
 
-    <div className="max-w-7xl mx-auto px-6 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+                <div className="max-w-7xl mx-auto px-6 relative z-10">
+                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
 
-            {/* ================= LEFT: IMAGE ================= */}
-            <div ref={bulkLeftRef} className="lg:col-span-5 relative flex items-center justify-center opacity-0">
+                        {/* ================= LEFT: IMAGE ================= */}
+                        <div ref={bulkLeftRef} className="lg:col-span-5 relative flex items-center justify-center opacity-0">
 
-                {/* Organic back shape */}
-                <div className="absolute w-[88%] h-[88%] rounded-[45%_55%_50%_50%/50%_45%_55%_50%] bg-[#e5eadf] rotate-[-6deg]" />
+                            {/* Organic back shape */}
+                            <div className="absolute w-[88%] h-[88%] rounded-[45%_55%_50%_50%/50%_45%_55%_50%] bg-[#e5eadf] rotate-[-6deg]" />
 
-                {/* Image */}
-                <div className="relative z-10 w-full max-w-[460px] aspect-[4/5] rounded-tl-[6rem] rounded-br-[6rem] rounded-tr-[1.5rem] rounded-bl-[1.5rem] overflow-hidden border-4 border-white shadow-2xl">
-                    <Image
-                        src="/hero-section/dehydrated-food.png"
-                        alt="Drymato Foods India bulk dehydrated ingredients"
-                        fill
-                        sizes="(max-width: 1024px) 100vw, 460px"
-                        className="object-cover"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
-                </div>
-
-                {/* Floating badge */}
-                <div className="absolute z-20 bottom-6 -right-1 sm:right-2 lg:-right-4 bg-white px-4 py-3 rounded-2xl shadow-[0_10px_25px_rgba(36,56,34,0.15)] border border-[#243822]/10 flex items-center gap-3">
-                    <div className="w-9 h-9 rounded-full bg-[#a50808]/10 text-[#a50808] flex items-center justify-center">
-                        <FaBoxes className="w-4 h-4" />
-                    </div>
-                    <div>
-                        <p className="text-[9px] uppercase tracking-[0.16em] font-bold text-[#a50808]">
-                            Bulk Supply
-                        </p>
-                        <p className="text-xs font-semibold text-[#243822]">
-                            Built for Commercial Quantities
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-            {/* ================= RIGHT: CONTENT ================= */}
-            <div ref={bulkRightRef} className="lg:col-span-7">
-
-                {/* Label */}
-                <div className="bulk-item flex items-center gap-2 mb-4 text-[#243822] opacity-0">
-                    <FaBoxes className="w-4 h-4" />
-                    <span className="text-xs sm:text-sm font-extrabold tracking-[0.2em] uppercase">
-                         Bulk Requirements
-                    </span>
-                </div>
-
-                {/* Title */}
-                <h2 className="bulk-item font-serif text-3xl sm:text-4xl lg:text-[44px] font-bold text-[#243822] leading-[1.15] mb-5 opacity-0">
-                    Built for{" "}
-                    <span className="text-[#a50808]">Commercial Quantities</span>
-                </h2>
-
-                {/* Paragraph */}
-                <p className="bulk-item text-sm sm:text-base text-[#4f5b4b] leading-7 max-w-xl mb-8 opacity-0">
-                    Whether you need ingredients for resale, distribution, food
-                    manufacturing or commercial kitchens, we can discuss quantities
-                    and packaging according to your requirement.
-                </p>
-
-                {/* Feature rows */}
-                <div className="space-y-4 mb-8">
-
-                    {/* 01 */}
-                    <div className="bulk-item group flex items-start gap-4 bg-white rounded-2xl border border-[#243822]/10 p-4 sm:p-5 shadow-[0_10px_30px_rgba(36,56,34,0.05)] hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(36,56,34,0.10)] transition-all duration-300 opacity-0">
-                        <div className="w-12 h-12 rounded-2xl bg-[#f3e8df] text-[#a50808] flex items-center justify-center shrink-0 transition-transform duration-500 group-hover:scale-110 group-hover:rotate-3">
-                            <FaBoxes className="text-lg" />
-                        </div>
-                        <div>
-                            <div className="flex items-center gap-2 mb-1">
-                                <span className="text-[11px] font-black tracking-[0.2em] text-[#a50808]">01</span>
-                                <h3 className="text-lg sm:text-xl font-extrabold text-[#243822]">Bulk Supply</h3>
+                            {/* Image */}
+                            <div className="relative z-10 w-full max-w-[460px] aspect-[4/5] rounded-tl-[6rem] rounded-br-[6rem] rounded-tr-[1.5rem] rounded-bl-[1.5rem] overflow-hidden border-4 border-white shadow-2xl">
+                                <Image
+                                    src="/hero-section/dehydrated-food.png"
+                                    alt="Drymato Foods India bulk dehydrated ingredients"
+                                    fill
+                                    sizes="(max-width: 1024px) 100vw, 460px"
+                                    className="object-cover"
+                                />
+                                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
                             </div>
-                            <p className="text-sm text-[#4f5b4b] leading-6">
-                                For wholesalers, distributors and institutional buyers.
-                            </p>
-                        </div>
-                    </div>
 
-                    {/* 02 */}
-                    <div className="bulk-item group flex items-start gap-4 bg-white rounded-2xl border border-[#243822]/10 p-4 sm:p-5 shadow-[0_10px_30px_rgba(36,56,34,0.05)] hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(36,56,34,0.10)] transition-all duration-300 opacity-0">
-                        <div className="w-12 h-12 rounded-2xl bg-[#e5eadf] text-[#5f6b3f] flex items-center justify-center shrink-0 transition-transform duration-500 group-hover:scale-110 group-hover:rotate-3">
-                            <FaBoxOpen className="text-lg" />
-                        </div>
-                        <div>
-                            <div className="flex items-center gap-2 mb-1">
-                                <span className="text-[11px] font-black tracking-[0.2em] text-[#5f6b3f]">02</span>
-                                <h3 className="text-lg sm:text-xl font-extrabold text-[#243822]">Multiple Products</h3>
+                            {/* Floating badge */}
+                            <div className="absolute z-20 bottom-6 -right-1 sm:right-2 lg:-right-4 bg-white px-4 py-3 rounded-2xl shadow-[0_10px_25px_rgba(36,56,34,0.15)] border border-[#243822]/10 flex items-center gap-3">
+                                <div className="w-9 h-9 rounded-full bg-[#a50808]/10 text-[#a50808] flex items-center justify-center">
+                                    <FaBoxes className="w-4 h-4" />
+                                </div>
+                                <div>
+                                    <p className="text-[9px] uppercase tracking-[0.16em] font-bold text-[#a50808]">
+                                        Bulk Supply
+                                    </p>
+                                    <p className="text-xs font-semibold text-[#243822]">
+                                        Built for Commercial Quantities
+                                    </p>
+                                </div>
                             </div>
-                            <p className="text-sm text-[#4f5b4b] leading-6">
-                                Source different dehydrated ingredients through one supply relationship.
-                            </p>
                         </div>
-                    </div>
 
-                    {/* 03 */}
-                    <div className="bulk-item group flex items-start gap-4 bg-white rounded-2xl border border-[#243822]/10 p-4 sm:p-5 shadow-[0_10px_30px_rgba(36,56,34,0.05)] hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(36,56,34,0.10)] transition-all duration-300 opacity-0">
-                        <div className="w-12 h-12 rounded-2xl bg-[#f0e7d2] text-[#8b7040] flex items-center justify-center shrink-0 transition-transform duration-500 group-hover:scale-110 group-hover:rotate-3">
-                            <FaTags className="text-lg" />
-                        </div>
-                        <div>
-                            <div className="flex items-center gap-2 mb-1">
-                                <span className="text-[11px] font-black tracking-[0.2em] text-[#8b7040]">03</span>
-                                <h3 className="text-lg sm:text-xl font-extrabold text-[#243822]">Custom Quantities</h3>
+                        {/* ================= RIGHT: CONTENT ================= */}
+                        <div ref={bulkRightRef} className="lg:col-span-7">
+
+                            {/* Label */}
+                            <div className="bulk-item flex items-center gap-2 mb-4 text-[#243822] opacity-0">
+                                <FaBoxes className="w-4 h-4" />
+                                <span className="text-xs sm:text-sm font-extrabold tracking-[0.2em] uppercase">
+                                    Bulk Requirements
+                                </span>
                             </div>
-                            <p className="text-sm text-[#4f5b4b] leading-6">
-                                Requirements can be discussed based on product availability
-                                and processing feasibility.
+
+                            {/* Title */}
+                            <h2 className="bulk-item font-serif text-3xl sm:text-4xl lg:text-[44px] font-bold text-[#243822] leading-[1.15] mb-5 opacity-0">
+                                Built for{" "}
+                                <span className="text-[#a50808]">Commercial Quantities</span>
+                            </h2>
+
+                            {/* Paragraph */}
+                            <p className="bulk-item text-sm sm:text-base text-[#4f5b4b] leading-7 max-w-xl mb-8 opacity-0">
+                                Whether you need ingredients for resale, distribution, food
+                                manufacturing or commercial kitchens, we can discuss quantities
+                                and packaging according to your requirement.
                             </p>
+
+                            {/* Feature rows */}
+                            <div className="space-y-4 mb-8">
+
+                                {/* 01 */}
+                                <div className="bulk-item group flex items-start gap-4 bg-white rounded-2xl border border-[#243822]/10 p-4 sm:p-5 shadow-[0_10px_30px_rgba(36,56,34,0.05)] hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(36,56,34,0.10)] transition-all duration-300 opacity-0">
+                                    <div className="w-12 h-12 rounded-2xl bg-[#f3e8df] text-[#a50808] flex items-center justify-center shrink-0 transition-transform duration-500 group-hover:scale-110 group-hover:rotate-3">
+                                        <FaBoxes className="text-lg" />
+                                    </div>
+                                    <div>
+                                        <div className="flex items-center gap-2 mb-1">
+                                            <span className="text-[11px] font-black tracking-[0.2em] text-[#a50808]">01</span>
+                                            <h3 className="text-lg sm:text-xl font-extrabold text-[#243822]">Bulk Supply</h3>
+                                        </div>
+                                        <p className="text-sm text-[#4f5b4b] leading-6">
+                                            For wholesalers, distributors and institutional buyers.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                {/* 02 */}
+                                <div className="bulk-item group flex items-start gap-4 bg-white rounded-2xl border border-[#243822]/10 p-4 sm:p-5 shadow-[0_10px_30px_rgba(36,56,34,0.05)] hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(36,56,34,0.10)] transition-all duration-300 opacity-0">
+                                    <div className="w-12 h-12 rounded-2xl bg-[#e5eadf] text-[#5f6b3f] flex items-center justify-center shrink-0 transition-transform duration-500 group-hover:scale-110 group-hover:rotate-3">
+                                        <FaBoxOpen className="text-lg" />
+                                    </div>
+                                    <div>
+                                        <div className="flex items-center gap-2 mb-1">
+                                            <span className="text-[11px] font-black tracking-[0.2em] text-[#5f6b3f]">02</span>
+                                            <h3 className="text-lg sm:text-xl font-extrabold text-[#243822]">Multiple Products</h3>
+                                        </div>
+                                        <p className="text-sm text-[#4f5b4b] leading-6">
+                                            Source different dehydrated ingredients through one supply relationship.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                {/* 03 */}
+                                <div className="bulk-item group flex items-start gap-4 bg-white rounded-2xl border border-[#243822]/10 p-4 sm:p-5 shadow-[0_10px_30px_rgba(36,56,34,0.05)] hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(36,56,34,0.10)] transition-all duration-300 opacity-0">
+                                    <div className="w-12 h-12 rounded-2xl bg-[#f0e7d2] text-[#8b7040] flex items-center justify-center shrink-0 transition-transform duration-500 group-hover:scale-110 group-hover:rotate-3">
+                                        <FaTags className="text-lg" />
+                                    </div>
+                                    <div>
+                                        <div className="flex items-center gap-2 mb-1">
+                                            <span className="text-[11px] font-black tracking-[0.2em] text-[#8b7040]">03</span>
+                                            <h3 className="text-lg sm:text-xl font-extrabold text-[#243822]">Custom Quantities</h3>
+                                        </div>
+                                        <p className="text-sm text-[#4f5b4b] leading-6">
+                                            Requirements can be discussed based on product availability
+                                            and processing feasibility.
+                                        </p>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            {/* CTA card */}
+                            <div className="bulk-item relative overflow-hidden rounded-[1.75rem] bg-[#243822] px-6 py-7 sm:px-8 sm:py-8 opacity-0">
+                                <div className="absolute -top-10 -right-10 w-40 h-40 rounded-full bg-white/5 blur-2xl pointer-events-none" />
+
+                                <div className="relative z-10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
+                                    <div className="max-w-sm">
+                                        <span className="text-[#f0e7d2] text-[10px] sm:text-xs font-black uppercase tracking-[0.2em]">
+                                            Need Multiple Products?
+                                        </span>
+                                        <p className="mt-2 text-sm sm:text-base text-white/80 leading-6">
+                                            Share your complete requirement — product, quantity,
+                                            format and packaging.
+                                        </p>
+                                    </div>
+
+                                    <button
+                                        type="button"
+                                        onClick={(e) =>
+                                            scrollToQuoteForm(e, {
+                                                productInterest: "Multiple Products / Bulk Requirement",
+                                            })
+                                        }
+                                        className="group/btn shrink-0 relative overflow-hidden bg-white text-[#243822] border-2 border-white px-6 py-3.5 rounded-tl-2xl rounded-br-2xl font-black flex items-center justify-center gap-3 transition-all duration-300 hover:bg-[#a50808] hover:border-[#a50808] hover:text-white active:scale-95 shadow-lg cursor-pointer"
+                                    >
+                                        <span className="text-xs tracking-widest uppercase">
+                                            Request Wholesale Quote
+                                        </span>
+                                        <span className="w-7 h-7 rounded-full bg-[#a50808] text-white flex items-center justify-center text-sm font-bold transition-all duration-300 group-hover/btn:bg-white group-hover/btn:text-[#a50808] group-hover/btn:translate-x-1">
+                                            →
+                                        </span>
+                                    </button>
+                                </div>
+                            </div>
+
                         </div>
                     </div>
-
                 </div>
-
-                {/* CTA card */}
-                <div className="bulk-item relative overflow-hidden rounded-[1.75rem] bg-[#243822] px-6 py-7 sm:px-8 sm:py-8 opacity-0">
-                    <div className="absolute -top-10 -right-10 w-40 h-40 rounded-full bg-white/5 blur-2xl pointer-events-none" />
-
-                    <div className="relative z-10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
-                        <div className="max-w-sm">
-                            <span className="text-[#f0e7d2] text-[10px] sm:text-xs font-black uppercase tracking-[0.2em]">
-                                Need Multiple Products?
-                            </span>
-                            <p className="mt-2 text-sm sm:text-base text-white/80 leading-6">
-                                Share your complete requirement — product, quantity,
-                                format and packaging.
-                            </p>
-                        </div>
-
-                        <button
-                            type="button"
-                            onClick={(e) =>
-                                scrollToQuoteForm(e, {
-                                    productInterest: "Multiple Products / Bulk Requirement",
-                                })
-                            }
-                            className="group/btn shrink-0 relative overflow-hidden bg-white text-[#243822] border-2 border-white px-6 py-3.5 rounded-tl-2xl rounded-br-2xl font-black flex items-center justify-center gap-3 transition-all duration-300 hover:bg-[#a50808] hover:border-[#a50808] hover:text-white active:scale-95 shadow-lg cursor-pointer"
-                        >
-                            <span className="text-xs tracking-widest uppercase">
-                                Request Wholesale Quote
-                            </span>
-                            <span className="w-7 h-7 rounded-full bg-[#a50808] text-white flex items-center justify-center text-sm font-bold transition-all duration-300 group-hover/btn:bg-white group-hover/btn:text-[#a50808] group-hover/btn:translate-x-1">
-                                →
-                            </span>
-                        </button>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </div>
-</section>
+            </section>
 
 
             {/* =========================================================
@@ -2305,139 +2303,166 @@ export default function WholesaleClient() {
             {/* =========================================================
                 SECTION 6: CUSTOM REQUIREMENTS
             ========================================================= */}
+
             <section
                 id="send-requirement"
                 ref={customSectionRef}
-                className="w-full bg-[#fff8f0] overflow-hidden flex flex-col lg:flex-row relative font-poppins"
+                className="relative w-full overflow-hidden bg-[#fff8f0] font-poppins py-10 sm:py-12 lg:py-14 xl:py-16"
             >
 
-                {/* ================= LEFT: IMAGE ================= */}
+                {/* Background Tree */}
                 <div
-                    ref={customLeftRef}
-                    className="lg:w-[55%] w-full min-h-[400px] lg:min-h-[720px] relative overflow-hidden opacity-0 z-10"
+                    ref={customTreeRef}
+                    className="absolute -right-16 -bottom-8 w-[300px] sm:w-[420px] lg:w-[500px] xl:w-[580px] h-auto pointer-events-none select-none z-0 opacity-[0.28]"
                 >
                     <Image
-                        src="/poped-out--dried-tomato.png"
-                        alt="Drymato Foods India custom requirements"
-                        fill
-                        sizes="(max-width: 1024px) 100vw, 55vw"
-                        className="absolute inset-y-0 left-[-2%] w-[130%] h-full object-contain object-left-bottom pt-3 lg:pt-5"
+                        src="/tomatotree.png"
+                        alt=""
+                        width={600}
+                        height={600}
+                        sizes="(max-width: 640px) 300px, (max-width: 1024px) 420px, 580px"
+                        className="w-full h-auto object-contain saturate-50"
                     />
-
-                    {/* Floating tomatoes */}
-                    <div
-                        ref={customTomato1Ref}
-                        className="absolute bottom-[18%] left-[70%] w-14 h-14 pointer-events-none select-none z-20 opacity-0"
-                    >
-                        <Image
-                            src="/tomatoimg.png"
-                            alt=""
-                            width={56}
-                            height={56}
-                            className="w-full h-full object-contain filter drop-shadow-md"
-                        />
-                    </div>
-
-                    <div
-                        ref={customTomato2Ref}
-                        className="absolute bottom-[20%] left-[70%] w-12 h-12 pointer-events-none select-none z-20 opacity-0"
-                    >
-                        <Image
-                            src="/tomatoimg.png"
-                            alt=""
-                            width={48}
-                            height={48}
-                            className="w-full h-full object-contain filter drop-shadow-md"
-                        />
-                    </div>
                 </div>
 
-                {/* ================= RIGHT: CONTENT ================= */}
-                <div
-                    ref={customRightRef}
-                    className="lg:w-[45%] w-full bg-[#fff8f0] py-20 px-8 sm:py-10 sm:px-16 lg:pr-24 lg:pl-1 flex flex-col justify-center relative overflow-hidden z-10 opacity-0"
-                >
-                    {/* Background tree */}
-                    <div
-                        ref={customTreeRef}
-                        className="absolute right-[-60px] bottom-[-40px] w-[450px] sm:w-[600px] h-auto pointer-events-none select-none z-0 opacity-[0.28]"
-                    >
-                        <Image
-                            src="/tomatotree.png"
-                            alt=""
-                            width={600}
-                            height={600}
-                            className="w-full h-auto object-contain filter saturate-50"
-                        />
-                    </div>
+                <div className="relative z-10 mx-auto w-full max-w-[1500px] grid grid-cols-1 lg:grid-cols-[49fr_51fr] items-center gap-y-7 sm:gap-y-9 lg:gap-x-8 xl:gap-x-12 px-5 sm:px-8 lg:px-12 xl:px-16">
 
+                    {/* ================= LEFT: PRODUCT IMAGE ================= */}
                     <div
-                        ref={customTextRef}
-                        className="relative z-10 flex flex-col items-start max-w-lg"
+                        ref={customLeftRef}
+                        className="relative flex w-full items-center justify-center opacity-0"
                     >
 
-                        {/* Label */}
-                        <div className="flex items-center gap-2 mb-4 text-[#243822]">
-                            <Leaf className="w-4 h-4" strokeWidth={2.5} />
-                            <span className="text-xs sm:text-sm font-extrabold tracking-[0.2em] uppercase">
-                           Custom Requirements
-                            </span>
-                        </div>
+                        {/* Product Pouch */}
+                        <div className="relative w-[88%] max-w-[340px] sm:max-w-[440px] lg:w-full lg:max-w-[520px] xl:max-w-[540px] 2xl:max-w-[620px] lg:-left-8 xl:-left-12 lg:top-4">
 
-                        {/* Title */}
-                        <h2 className="font-serif text-3xl sm:text-4xl md:text-[42px] font-bold text-gray-900 leading-[1.25] mb-6">
-                            Not Every Business Needs a{" "}
-                            <span className="text-[#a50808]">Standard Product.</span>
-                        </h2>
+                            <Image
+                                src="/new-jars/Bursting-dried-tomatoes.png"
+                                alt="Drymato Foods India dehydrated tomato product pouch"
+                                width={1536}
+                                height={1024}
+                                sizes="(max-width: 640px) 85vw, (max-width: 1023px) 440px, (max-width: 1440px) 43vw, 640px"
+                                className="block w-full h-auto object-contain object-center select-none"
+                            />
 
-                        {/* Paragraph */}
-                        <p className="text-base sm:text-lg text-gray-500 leading-relaxed mb-6">
-                            We can discuss requirements around:
-                        </p>
-
-                        {/* Requirement Chips */}
-                        <div className="flex flex-wrap gap-2.5 mb-8">
-                            {CUSTOM_REQUIREMENT_ITEMS.map((item, index) => (
-                                <span
-                                    key={item}
-                                    className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border-2 border-[#243822]/20 bg-white text-xs sm:text-sm font-bold text-gray-800 h-fit transition-all duration-300 hover:border-[#243822] hover:-translate-y-0.5"
-                                >
-                                    <span className="text-[10px] font-black tracking-[0.15em] text-[#a50808]">
-                                        {String(index + 1).padStart(2, "0")}
-                                    </span>
-                                    {item}
-                                </span>
-                            ))}
-                        </div>
-
-                        {/* Note */}
-                        <div className="flex items-start gap-3 rounded-2xl border border-[#243822]/10 bg-white/70 px-4 py-3.5 mb-8 max-w-md">
-                            <div className="w-7 h-7 rounded-full bg-[#243822]/10 text-[#243822] flex items-center justify-center shrink-0 mt-0.5">
-                                <FaInfoCircle className="w-3.5 h-3.5" />
+                            {/* Floating Tomato 1 */}
+                            <div
+                                ref={customTomato1Ref}
+                                className="absolute hidden lg:block bottom-[8%] left-[60%] w-10 h-10 xl:w-12 xl:h-12 pointer-events-none select-none z-20 opacity-0"
+                            >
+                                <Image
+                                    src="/tomatoimg.png"
+                                    alt=""
+                                    width={56}
+                                    height={56}
+                                    className="w-full h-full object-contain drop-shadow-md"
+                                />
                             </div>
-                            <p className="text-xs sm:text-[13px] text-[#4f5b4b] leading-6 font-medium">
-                                All requirements are subject to product feasibility and raw
-                                material availability.
-                            </p>
+
+                            {/* Floating Tomato 2 */}
+                            <div
+                                ref={customTomato2Ref}
+                                className="absolute hidden lg:block bottom-[4%] left-[55%] w-9 h-9 xl:w-10 xl:h-10 pointer-events-none select-none z-20 opacity-0"
+                            >
+                                <Image
+                                    src="/tomatoimg.png"
+                                    alt=""
+                                    width={48}
+                                    height={48}
+                                    className="w-full h-full object-contain drop-shadow-md"
+                                />
+                            </div>
+
                         </div>
+                    </div>
 
-                        {/* CTA */}
-                        <button
-                            type="button"
-                            onClick={(e) => scrollToQuoteForm(e)}
-                            className="group/btn relative overflow-hidden bg-[#243822] border-2 border-[#243822] text-white px-8 py-3.5 rounded-xl text-xs font-extrabold tracking-widest uppercase shadow-[0_6px_20px_rgba(36,56,34,0.12)] hover:shadow-[0_8px_25px_rgba(36,56,34,0.22)] hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300 cursor-pointer z-10"
+                    {/* ================= RIGHT: CONTENT ================= */}
+                    <div
+                        ref={customRightRef}
+                        className="relative z-10 flex w-full flex-col justify-center opacity-0"
+                    >
+
+                        <div
+                            ref={customTextRef}
+                            className="relative z-10 mx-auto flex w-full max-w-[560px] flex-col items-start lg:mx-0"
                         >
-                            {/* Bubble rising from bottom */}
-                            <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[125%] aspect-square rounded-t-[50%] bg-white translate-y-full transition-transform duration-[750ms] ease-in-out z-0 group-hover/btn:translate-y-[12%]" />
 
-                            <span className="relative z-10 transition-colors duration-300 group-hover/btn:text-[#243822]">
-                                Discuss Requirement
-                            </span>
-                        </button>
+                            {/* Label */}
+                            <div className="flex items-center gap-2 mb-3 sm:mb-4 text-[#243822]">
+                                <Leaf
+                                    className="w-3.5 h-3.5 sm:w-4 sm:h-4"
+                                    strokeWidth={2.5}
+                                />
 
+                                <span className="text-[11px] sm:text-xs lg:text-sm font-extrabold tracking-[0.2em] uppercase">
+                                    Custom Requirements
+                                </span>
+                            </div>
+
+                            {/* Title */}
+                            <h2 className="font-serif text-[30px] sm:text-4xl lg:text-[36px] xl:text-[42px] font-bold text-gray-900 leading-[1.16] mb-4 sm:mb-5">
+                                Not Every Business Needs a{" "}
+                                <span className="text-[#a50808]">
+                                    Standard Product.
+                                </span>
+                            </h2>
+
+                            {/* Description */}
+                            <p className="text-sm sm:text-base xl:text-lg text-gray-500 leading-relaxed mb-4 sm:mb-5">
+                                We can discuss requirements around:
+                            </p>
+
+                            {/* Requirement Chips */}
+                            <div className="flex flex-wrap gap-2 sm:gap-2.5 mb-5 sm:mb-6">
+
+                                {CUSTOM_REQUIREMENT_ITEMS.map((item, index) => (
+                                    <span
+                                        key={item}
+                                        className="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1.5 rounded-full border-2 border-[#243822]/20 bg-white text-[12px] sm:text-sm font-bold text-gray-800 h-fit transition-all duration-300 hover:border-[#243822] hover:-translate-y-0.5"
+                                    >
+                                        <span className="text-[9px] sm:text-[10px] font-black tracking-[0.15em] text-[#a50808]">
+                                            {String(index + 1).padStart(2, "0")}
+                                        </span>
+
+                                        {item}
+                                    </span>
+                                ))}
+
+                            </div>
+
+                            {/* Information Note */}
+                            <div className="flex w-full max-w-md items-start gap-2.5 sm:gap-3 rounded-2xl border border-[#243822]/10 bg-white/75 px-3.5 sm:px-4 py-3 sm:py-3.5 mb-5 sm:mb-6">
+
+                                <div className="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-[#243822]/10 text-[#243822] flex items-center justify-center shrink-0 mt-0.5">
+                                    <FaInfoCircle className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
+                                </div>
+
+                                <p className="text-xs sm:text-[13px] text-[#4f5b4b] leading-[1.75] font-medium">
+                                    All requirements are subject to product feasibility
+                                    and raw material availability.
+                                </p>
+
+                            </div>
+
+                            {/* CTA Button */}
+                            <button
+                                type="button"
+                                onClick={(e) => scrollToQuoteForm(e)}
+                                className="group/btn relative overflow-hidden bg-[#243822] border-2 border-[#243822] text-white px-7 sm:px-8 py-3.5 rounded-xl text-xs font-extrabold tracking-widest uppercase shadow-[0_6px_20px_rgba(36,56,34,0.12)] hover:shadow-[0_8px_25px_rgba(36,56,34,0.22)] hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300 cursor-pointer z-10"
+                            >
+
+                                {/* Bubble Hover Animation */}
+                                <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[125%] aspect-square rounded-t-[50%] bg-white translate-y-full transition-transform duration-[750ms] ease-in-out z-0 group-hover/btn:translate-y-[12%]" />
+
+                                <span className="relative z-10 transition-colors duration-300 group-hover/btn:text-[#243822]">
+                                    Discuss Requirement
+                                </span>
+
+                            </button>
+
+                        </div>
                     </div>
                 </div>
-
             </section>
 
         </div>
