@@ -1078,7 +1078,7 @@ export default function WhyChooseUsClient() {
             title: "Food Powders",
             subtitle: "Fine Ground",
             feature: "Custom MOQ",
-            image: "/images/categories/Food-Powder.png",
+            image: "/images/categories/Food-powder.png",
             hoverImage: "/images/categories/food-powder-hover.png",
             href: "/product"
         }
